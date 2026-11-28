@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ART-CN-ANPING-TAVERN-01",
+    "path": "game/art/ART-CN-ANPING-TAVERN-01.png",
+    "sha256": "5610b475ec9f89d8541510dc50fd2dcc67ac9268547c60235768a8bfed91737d",
+    "status": "candidate; historical review pending",
+    "origin": "AI generated"
+  },
+  {
+    "id": "ART-CN-CN14-portrait-01",
+    "path": "game/art/ART-CN-CN14-portrait-01.png",
+    "sha256": "8e57803ae39f421c95eb10ad2d6b071090e4fc4d493629671d9c72e721bb0f2b",
+    "status": "candidate; historical review pending",
+    "origin": "AI generated"
+  },
+  {
+    "id": "ART-CN-CN15-portrait-01",
+    "path": "game/art/ART-CN-CN15-portrait-01.png",
+    "sha256": "92bee372a38df4fcf4f68e7022845fb7b9d1f7ef5fb366152d10a13052782537",
+    "status": "candidate; historical review pending",
+    "origin": "AI generated"
+  },
+  {
+    "id": "ART-CN-P01-portrait-01",
+    "path": "game/art/ART-CN-P01-portrait-01.png",
+    "sha256": "6999cbdcddceee1b268f28126814d8b3456ee484f941a43ccf6e49b1d1f7dce1",
+    "status": "candidate; historical review pending",
+    "origin": "AI generated"
+  },
+  {
+    "id": "ART-CN-PORT-ANPING-USER-01",
+    "path": "game/art/ART-CN-PORT-ANPING-USER-01.png",
+    "sha256": "6b7780f67d36ebda9abfca5bb210d28e376f1ad192e79b02542cebcbcca9373f",
+    "status": "candidate; historical review pending",
+    "origin": "user provided"
+  },
+  {
+    "id": "ART-CN-PORT-MACAU-01",
+    "path": "game/art/ART-CN-PORT-MACAU-01.png",
+    "sha256": "5918dd00b11bec56addbfc269c104189d4ee9dfb094e4cda4ddc7d51178253a6",
+    "status": "candidate; historical review pending",
+    "origin": "AI generated R27"
+  }
+]
