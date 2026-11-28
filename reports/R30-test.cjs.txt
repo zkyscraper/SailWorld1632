@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "count": 22,
+  "results": [
+    "reject depart: PASS",
+    "reject contract: PASS",
+    "intro: PASS",
+    "debt: PASS",
+    "permit: PASS",
+    "contract: PASS",
+    "load: PASS",
+    "reject sell: PASS",
+    "reject hire: PASS",
+    "buy: PASS",
+    "reject buy: PASS",
+    "depart: PASS",
+    "reject depart: PASS",
+    "reject sell: PASS",
+    "arrive: PASS",
+    "sell: PASS",
+    "deliver: PASS",
+    "reject deliver: PASS",
+    "hire: PASS",
+    "reject hire: PASS",
+    "letter: PASS",
+    "save roundtrip, malformed save rejection: PASS"
+  ],
+  "final": {
+    "schema": 1,
+    "shipId": "FUCHUAN",
+    "freight": null,
+    "freightCount": 0,
+    "cash": 331,
+    "own": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "entrusted": 0,
+    "stock": {
+      "ANPING": [
+        21,
+        18,
+        40,
+        18
+      ],
+      "MACAU": [
+        15,
+        18,
+        32,
+        30
+      ],
+      "YUEGANG": [
+        18,
+        30,
+        30,
+        12
+      ],
+      "HAIMEN": [
+        12,
+        12,
+        25,
+        20
+      ]
+    },
+    "permit": true,
+    "stage": 8,
+    "crew": [
+      "CN15",
+      "CN19"
+    ],
+    "day": 2,
+    "food": 28,
+    "hull": 100,
+    "upgrade": 0,
+    "debt": 90,
+    "ledger": [
+      {
+        "day": 1,
+        "text": "确认沈月娘经手的商号旧债 90 银值",
+        "amount": 0
+      },
+      {
+        "day": 1,
+        "text": "申报费用",
+        "amount": -8
+      },
+      {
+        "day": 1,
+        "text": "接受郑氏商业委托",
+        "amount": 0
+      },
+      {
+        "day": 1,
+        "text": "受托瓷器6箱（非自有货）",
+        "amount": 0
+      },
+      {
+        "day": 1,
+        "text": "购买瓷器",
+        "amount": -36
+      },
+      {
+        "day": 1,
+        "text": "本航次预付工资",
+        "amount": -5
+      },
+      {
+        "day": 2,
+        "text": "出售瓷器",
+        "amount": 60
+      },
+      {
+        "day": 2,
+        "text": "受托货物交付报酬",
+        "amount": 72
+      },
+      {
+        "day": 2,
+        "text": "雇佣梁小川",
+        "amount": -12
+      },
+      {
+        "day": 2,
+        "text": "获得父亲旧账线索 LINK-01（候选）",
+        "amount": 0
+      }
+    ],
+    "lastArrival": "MACAU",
+    "port": "MACAU",
+    "x": null,
+    "z": null,
+    "angle": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "count": 14,
+  "checks": [
+    "four ships and valid initial state",
+    "invalid move and enemy control rejected",
+    "legal move and direction",
+    "one attack per ship per turn",
+    "enemy moves and player reset",
+    "practice retreat no reward",
+    "boarding, duel state, turn lock",
+    "defeat remains recoverable",
+    "begin once",
+    "save JSON round trip",
+    "campaign avoid fee once",
+    "invalid practice state rejected",
+    "ship type affects battle",
+    "no duplicate result and no consignment loss"
+  ]
+}

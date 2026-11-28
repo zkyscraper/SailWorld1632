@@ -1,0 +1,1 @@
+4 scene registry assertions PASS

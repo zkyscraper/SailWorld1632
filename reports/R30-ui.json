@@ -1,0 +1,22 @@
+{
+  "method": "Chromium memory-loaded production HTML and actual JS; image paths inlined, world repaint paused after first frame; real UI clicks; voyage uses fixed-step production physics. Local file blocked by browser policy.",
+  "status": "PASS",
+  "checks": [
+    "initial port loaded",
+    "port art, navigation and story layout",
+    "batch buy and sell via input",
+    "practice 2v2 and four geometry-rendered ship previews",
+    "cannon damage feedback rendered",
+    "practice victory and no campaign mutation",
+    "practice retreat unchanged",
+    "world-space wake visible while under way",
+    "turning wake captured in production renderer",
+    "original eight-stage story regression via UI and fixed-step sailing",
+    "real campaign encounter triggered en route",
+    "campaign victory +80 and hull damage, consignment intact",
+    "return to port and repair",
+    "original freight delivered after combat",
+    "second voyage encounter avoidance"
+  ],
+  "errors": []
+}
