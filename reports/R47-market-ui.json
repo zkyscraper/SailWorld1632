@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checks": [
+    "先参观只能获得见闻，无法悟道",
+    "正式画舫图加载，原R45委托可完成",
+    "问题+旧见闻复盘方可悟道，领悟不等于开业",
+    "试点许可和资本支付后开办，不能重复",
+    "真实扣费、兑付和库存限制",
+    "换期、供给与报价变化",
+    "重载恢复悟道及试办状态"
+  ],
+  "errors": [],
+  "method": "Chromium memory-loaded production source; mocked localStorage with JSON reload, RAF disabled for performance, seeded stage8 save; no Windows/GPU/physical sailing."
+}
