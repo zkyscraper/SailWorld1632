@@ -1,0 +1,5 @@
+const assert=require('node:assert/strict'), I=require('./insight.js');
+let s={stage:8,port:'MACAU',day:1,cash:500,ledger:[]};
+const go=(a)=>{let r=I.act(s,a);assert(r.ok,r.error);s=r.state;};const no=a=>{let old=JSON.stringify(s);assert(!I.act(s,a).ok);assert.equal(JSON.stringify(s),old);};
+no('悟道');no('reflect');go('visit');assert.equal(s.cash,410);assert.equal(s.day,361);no('visit');no('reflect');no('悟道');no('problem');s.jiangnan={trip:{origin:'MACAU'},delivered:false};no('problem');s.jiangnan.delivered=true;go('problem');no('problem');no('悟道');go('reflect');assert.equal(s.day,362);go('悟道');no('悟道');no('trial');go('permit');assert.equal(s.cash,390);go('trial');assert.equal(s.cash,330);assert.equal(s.day,369);no('trial');assert(I.valid(JSON.parse(JSON.stringify(s))));assert(!I.valid({...s,insight:{...s.insight,problemDay:null}}));console.log('PASS insight order, early visit, duplicate, cash, time, permit and invalid save');
+let p={stage:8,port:'MACAU',day:1,cash:89,ledger:[]};assert(!I.act(p,'visit').ok);p.cash=500;p.port='ANPING';assert(!I.act(p,'visit').ok);console.log('PASS funds and location');
