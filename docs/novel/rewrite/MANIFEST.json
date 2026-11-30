@@ -1,37 +1,57 @@
 {
-  "ch0003.txt": {
-    "bytes": 4551,
-    "sha256": "69ad725ec337b4bab1014a480299ef91c222e0b3f345390a7b66e6a5ea1cd2ef",
-    "blob_sha": "5ed3843e139d656dde38cc04cc6869e19f48c633"
-  },
   "CONTINUITY.md": {
-    "bytes": 1813,
-    "sha256": "29c1385176478828414e3309098e7149d65d31b33e2245182391138d4898d44f",
-    "blob_sha": "8639200d0cb9a18fa32ea59ac5aaf7fc4d32f3c3"
-  },
-  "ch0002.txt": {
-    "bytes": 4499,
-    "sha256": "1dbb089d6971ba780e836eb2dbe6daac175b547974d0326cf2b4d59309df0bbf",
-    "blob_sha": "1bb285e9aea740aa045808f1f32e07df3829688e"
-  },
-  "INDEX.md": {
-    "bytes": 392,
-    "sha256": "56a0e4fb5cc86fe96130310f18277df48f250c5a59d9bb3a2cb3cc679dcef733",
-    "blob_sha": "13cd00be319229b3b80ea9d4d1aac07078cb0619"
+    "bytes": 3456,
+    "sha256": "baf3b17ae2955ba171e7ad704a7d5b440311b883d5e4cb6cf5532f72ed3120f6",
+    "blob_sha": "ff88dca98d5cfdc2c7031da6f9ac8a21a16f6a4a"
   },
   "CUMULATIVE.txt": {
-    "bytes": 13760,
-    "sha256": "f428973648c909f079f300849b7d8cab8382823d47cd0b9ea6c68f217dbf65c8",
-    "blob_sha": "ce91f2625cc9b21655e2900f882a3c911d6d53c0"
+    "bytes": 30228,
+    "sha256": "02f6702ce1dbce601bcb9b7cef4a50b83dcfb3e71205d42bb4719f6eec190541",
+    "blob_sha": "8a9f16aa7580d0beffbc2bc84e0255afd60c1e1c"
+  },
+  "INDEX.md": {
+    "bytes": 466,
+    "sha256": "8761be207c3adc1112fd2c3b7b8635ed0c244d896a4f49d3b379b94adac38cba",
+    "blob_sha": "fcfeeef69082050d8c1aa19fa38c4d0856ef564d"
   },
   "REWRITE-R001-ch01-03.txt": {
     "bytes": 13760,
     "sha256": "f428973648c909f079f300849b7d8cab8382823d47cd0b9ea6c68f217dbf65c8",
     "blob_sha": "ce91f2625cc9b21655e2900f882a3c911d6d53c0"
   },
+  "REWRITE-R002-ch04-06.txt": {
+    "bytes": 16467,
+    "sha256": "025c384e3e86cbbc5d5fcf4124c8973de4a85e18ed4a365b0a7cb3ff63fbb4cf",
+    "blob_sha": "f7481b1eb87e4ba21190582fa3c7df2c667bac51"
+  },
   "ch0001.txt": {
     "bytes": 4666,
     "sha256": "01ebc4bb8868127bca744062f2accfb16f9847bebfd042201376dfa689d204da",
     "blob_sha": "0e2063d733288ebc9b2492044356d018f94e8628"
+  },
+  "ch0002.txt": {
+    "bytes": 4499,
+    "sha256": "1dbb089d6971ba780e836eb2dbe6daac175b547974d0326cf2b4d59309df0bbf",
+    "blob_sha": "1bb285e9aea740aa045808f1f32e07df3829688e"
+  },
+  "ch0003.txt": {
+    "bytes": 4551,
+    "sha256": "69ad725ec337b4bab1014a480299ef91c222e0b3f345390a7b66e6a5ea1cd2ef",
+    "blob_sha": "5ed3843e139d656dde38cc04cc6869e19f48c633"
+  },
+  "ch0004.txt": {
+    "bytes": 4761,
+    "sha256": "43b8a341dce3e43b85f96067c8779a34b2c37cdcaa944cc6d9226070ab49632e",
+    "blob_sha": "7bfcbee161cec88e65dac8d1376d8ab2ae87308d"
+  },
+  "ch0005.txt": {
+    "bytes": 5806,
+    "sha256": "d5356581192fcb7fc8e380963ea0c2604c196a02750ef7a486718e926061f5b7",
+    "blob_sha": "0667b2536b00d9ed878a51e59080eab77724bf6e"
+  },
+  "ch0006.txt": {
+    "bytes": 5898,
+    "sha256": "3889c30690f8205c7ea4fd621e2a05f42a5ded3a3c6234bcad22de6a5dbd3aba",
+    "blob_sha": "de3b9e1ba397787634767133d996d4437566f8eb"
   }
 }
