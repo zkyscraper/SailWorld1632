@@ -1,0 +1,37 @@
+{
+  "ch0003.txt": {
+    "bytes": 4551,
+    "sha256": "69ad725ec337b4bab1014a480299ef91c222e0b3f345390a7b66e6a5ea1cd2ef",
+    "blob_sha": "5ed3843e139d656dde38cc04cc6869e19f48c633"
+  },
+  "CONTINUITY.md": {
+    "bytes": 1813,
+    "sha256": "29c1385176478828414e3309098e7149d65d31b33e2245182391138d4898d44f",
+    "blob_sha": "8639200d0cb9a18fa32ea59ac5aaf7fc4d32f3c3"
+  },
+  "ch0002.txt": {
+    "bytes": 4499,
+    "sha256": "1dbb089d6971ba780e836eb2dbe6daac175b547974d0326cf2b4d59309df0bbf",
+    "blob_sha": "1bb285e9aea740aa045808f1f32e07df3829688e"
+  },
+  "INDEX.md": {
+    "bytes": 392,
+    "sha256": "56a0e4fb5cc86fe96130310f18277df48f250c5a59d9bb3a2cb3cc679dcef733",
+    "blob_sha": "13cd00be319229b3b80ea9d4d1aac07078cb0619"
+  },
+  "CUMULATIVE.txt": {
+    "bytes": 13760,
+    "sha256": "f428973648c909f079f300849b7d8cab8382823d47cd0b9ea6c68f217dbf65c8",
+    "blob_sha": "ce91f2625cc9b21655e2900f882a3c911d6d53c0"
+  },
+  "REWRITE-R001-ch01-03.txt": {
+    "bytes": 13760,
+    "sha256": "f428973648c909f079f300849b7d8cab8382823d47cd0b9ea6c68f217dbf65c8",
+    "blob_sha": "ce91f2625cc9b21655e2900f882a3c911d6d53c0"
+  },
+  "ch0001.txt": {
+    "bytes": 4666,
+    "sha256": "01ebc4bb8868127bca744062f2accfb16f9847bebfd042201376dfa689d204da",
+    "blob_sha": "0e2063d733288ebc9b2492044356d018f94e8628"
+  }
+}
