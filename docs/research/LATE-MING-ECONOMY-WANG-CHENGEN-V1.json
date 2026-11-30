@@ -1,0 +1,107 @@
+{
+  "version": "V1",
+  "baseline": "R45",
+  "status": "design_only",
+  "historical_span": [
+    1632,
+    1662
+  ],
+  "rules": {
+    "narrator": "neutral",
+    "interior": "2D",
+    "exterior": "3D",
+    "official_art": "ChatGPT",
+    "trade": "legal and restricted trade distinct",
+    "industry": "historically verified stages; divergence explicit"
+  },
+  "items": [
+    {
+      "research_id": "ECO-YZ-01",
+      "title": "盐业及盐引",
+      "type": "经济",
+      "status": "planned",
+      "canonical_id": null,
+      "verification": "historical and implementation review required"
+    },
+    {
+      "research_id": "ECO-YZ-02",
+      "title": "海贸许可与私盐抽象玩法",
+      "type": "经济",
+      "status": "planned",
+      "canonical_id": null,
+      "verification": "historical and implementation review required"
+    },
+    {
+      "research_id": "ECO-YZ-03",
+      "title": "运河货运与账本",
+      "type": "经济",
+      "status": "planned",
+      "canonical_id": null,
+      "verification": "historical and implementation review required"
+    },
+    {
+      "research_id": "ECO-YZ-04",
+      "title": "消费与文化赞助",
+      "type": "经济",
+      "status": "planned",
+      "canonical_id": null,
+      "verification": "historical and implementation review required"
+    },
+    {
+      "research_id": "ECO-YZ-05",
+      "title": "工坊生产力",
+      "type": "经济",
+      "status": "planned",
+      "canonical_id": null,
+      "verification": "historical and implementation review required"
+    },
+    {
+      "research_id": "ECO-YZ-06",
+      "title": "技术与人才保护",
+      "type": "经济",
+      "status": "planned",
+      "canonical_id": null,
+      "verification": "historical and implementation review required"
+    },
+    {
+      "research_id": "WCE-Q01",
+      "title": "京师来信",
+      "type": "剧情",
+      "status": "planned",
+      "canonical_id": null,
+      "verification": "historical and implementation review required"
+    },
+    {
+      "research_id": "WCE-Q02",
+      "title": "宫门之外",
+      "type": "剧情",
+      "status": "planned",
+      "canonical_id": null,
+      "verification": "historical and implementation review required"
+    },
+    {
+      "research_id": "WCE-Q03",
+      "title": "灯下账册",
+      "type": "剧情",
+      "status": "planned",
+      "canonical_id": null,
+      "verification": "historical and implementation review required"
+    },
+    {
+      "research_id": "WCE-Q04",
+      "title": "煤山之前",
+      "type": "剧情",
+      "status": "planned",
+      "canonical_id": null,
+      "verification": "historical and implementation review required"
+    },
+    {
+      "research_id": "WCE-Q05",
+      "title": "故主旧事",
+      "type": "剧情",
+      "status": "planned",
+      "canonical_id": null,
+      "verification": "historical and implementation review required"
+    }
+  ]
+}
