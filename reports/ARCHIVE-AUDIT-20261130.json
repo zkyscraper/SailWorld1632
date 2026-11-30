@@ -1,0 +1,236 @@
+{
+  "scope": "本轮容器实际可读文件；非所有历史心跳成果全集",
+  "files": [
+    {
+      "name": "R47_text_source.zip",
+      "bytes": 1266685,
+      "sha256": "435754954dce8470ef19cbb1ba98711429d1337a50d6fbb1663d8739a5d99158"
+    },
+    {
+      "name": "SailWorld1632_R44_GitHub_IMPORT.zip",
+      "bytes": 157021108,
+      "sha256": "0198d0bda236e171f25853a802bef206c9f83175ca3e3d725051faa75a7b487e"
+    },
+    {
+      "name": "大航海1632_R42_300港历史探索台账.json",
+      "bytes": 96254,
+      "sha256": "dbd87cf02b7943775cb454d0ce9cc4bd49dfcb68d6f8568cfc565ffd745465da"
+    },
+    {
+      "name": "大航海1632_R42_港口地标与探索任务.md",
+      "bytes": 3038,
+      "sha256": "a7b6a957bc8bdf6a33ccdb8e3c155f4f25259ee41e45fda100dcb27a5ac8e92c"
+    },
+    {
+      "name": "大航海1632_R42_港口地标与探索任务_DEMO.zip",
+      "bytes": 145609739,
+      "sha256": "baad64776582baceda0e70db062bb377fc5fcfc0f7dffc360c42a9161b4d31ed"
+    },
+    {
+      "name": "大航海1632_R42_港口探索增量包.zip",
+      "bytes": 1026748,
+      "sha256": "455799c2cba5eb67ccf9babc35dd9be564b39ac49e80eae14ab7cbdafc132223"
+    },
+    {
+      "name": "大航海1632_R43_300港历史探索台账.json",
+      "bytes": 104514,
+      "sha256": "1c7a2ea3e8e4a767871aa9813e044263bc5af02fe33dfe1cc85376c220709c69"
+    },
+    {
+      "name": "大航海1632_R43_环球港口实景探索.md",
+      "bytes": 5175,
+      "sha256": "3d5889431931aef3ed891a3af2115d1931df91c2a50ed30fb1087a354034d25e"
+    },
+    {
+      "name": "大航海1632_R43_环球港口实景探索_DEMO.zip",
+      "bytes": 151075854,
+      "sha256": "b180c4a18d296a73b91b3c3edc5b1c12d947db0edc068b6e09c4c315791518f8"
+    },
+    {
+      "name": "大航海1632_R44_开发报告.md",
+      "bytes": 2446,
+      "sha256": "5c27da189037b8c5df5945affe62320143db6c3dc3deeb06159d7179a8184cb9"
+    },
+    {
+      "name": "大航海1632_R44_环球见闻录_DEMO.zip",
+      "bytes": 156724070,
+      "sha256": "ff9d9fc50b843584fb4e9842be09749fdb5a33c92da47dc5231b5522beafb7c9"
+    },
+    {
+      "name": "大航海1632_R45_开发报告.md",
+      "bytes": 1872,
+      "sha256": "7d68209c5916738988710b395de2126c7ff7bef7d2263fab4bcf968bea0e7f04"
+    },
+    {
+      "name": "大航海1632_R45_扬州原画资产.zip",
+      "bytes": 6393037,
+      "sha256": "c35c848c9233e9248a63235cb9bff98a4e18bb0f3ba8f9db3ea77b468d8be943"
+    },
+    {
+      "name": "大航海1632_R45_烟花三月_DEMO.zip",
+      "bytes": 165603816,
+      "sha256": "921501fadf3bbbdc38dfafe5ad5ef611792ba9e3df01b0aeda368a5123227d9a"
+    },
+    {
+      "name": "大航海1632_R46_天下之信_DEMO.zip",
+      "bytes": 169513826,
+      "sha256": "1d9e73e38f6b67364f33e1f0525bef185cbb62118b1fe8ff87d8515a61b4c5fc"
+    },
+    {
+      "name": "大航海1632_R46_开发报告.md",
+      "bytes": 1327,
+      "sha256": "a26f68a4bf3c4b65fd0f2927169ee601548b1290555a2b536395f2136d3bd2e0"
+    },
+    {
+      "name": "大航海1632_R46_画舫原画.zip",
+      "bytes": 2729874,
+      "sha256": "386494cb7d0ee55f2e1816b4d9d5b7e95a07740cb8ba588d614f61047c8a667b"
+    },
+    {
+      "name": "大航海1632_R47_两淮引市_DEMO.zip",
+      "bytes": 173283594,
+      "sha256": "6ee9d18cc9f45b5d3336a007e20409f7e544590f667878f8d8e672cff2753eb2"
+    },
+    {
+      "name": "大航海1632_R47_开发报告.md",
+      "bytes": 1732,
+      "sha256": "f32bffc2775a8f82a72e6db49793a689664110d9a53e32aaf87cbed8e202acf7"
+    },
+    {
+      "name": "大航海1632_R47_扬州人物立绘.zip",
+      "bytes": 5504528,
+      "sha256": "06ba624a792b9281dd645a96ddb43005841bf73fdfd29d4e9e6bea41d73339bc"
+    },
+    {
+      "name": "大航海1632_REWRITE-R001_小说存档.zip",
+      "bytes": 23688,
+      "sha256": "de75fa7c0d8569ec1b2b302566d05636e1d46e6222eb1054e6d33f4494ca55b0"
+    },
+    {
+      "name": "大航海1632_外部AI协作任务书_V2.md",
+      "bytes": 11574,
+      "sha256": "217c00f0236022e03bb2b370073ecf7591388cd98fbe0a1031cb34f1595129b5"
+    },
+    {
+      "name": "大航海1632_小说原稿恢复包.zip",
+      "bytes": 12255,
+      "sha256": "7d3bd2ace96a2ccfa0b7ca6ccacd34a013584fb3bc5be52af1c8ec5d41cf9724"
+    },
+    {
+      "name": "大航海1632_小说已恢复原稿_第19至21章.txt",
+      "bytes": 10210,
+      "sha256": "6b09d491a8f03bf33c80ace774db798b54a706a22e1bbca3630fced5de406eec"
+    },
+    {
+      "name": "大航海1632_小说缺章与恢复说明.md",
+      "bytes": 944,
+      "sha256": "4df07e5c8b07e66f858cfbc0771ed2e9d6129e02ffd39bcffd13c42a73a3e69d"
+    },
+    {
+      "name": "大航海1632_悟道系统与盐引交易_V1.md",
+      "bytes": 6468,
+      "sha256": "cf13475cb78f87c6aacd26192d11a6f209f8aadeca766043a520549d37678c0b"
+    },
+    {
+      "name": "大航海1632_晚明经济与王承恩专项_V1.md",
+      "bytes": 10533,
+      "sha256": "b879aceff51ef68f286cf81d758b61938d8693e50354b642b093e4ce9f526bdc"
+    },
+    {
+      "name": "大航海1632_江南风云专项_V1.md",
+      "bytes": 8877,
+      "sha256": "4f542e648f93c6a1af55b81f88d1b29f23203e50be1f16de09f30bbe33da0366"
+    },
+    {
+      "name": "大航海1632_环球文明名录_外部AI任务_V1.md",
+      "bytes": 8357,
+      "sha256": "42b3314fc9898fb43d6c40298deb8be6340ed5609919592b1932b98ebf9b875a"
+    },
+    {
+      "name": "大航海1632_环球文明名录_完整分工_V1.md",
+      "bytes": 13302,
+      "sha256": "89a4a0c0a0466fcc6f877f19623d0d06a1e2b2eccfe636214c65cc0ab7431625"
+    },
+    {
+      "name": "大航海1632_环球文明名录_本方心跳_V1.md",
+      "bytes": 7995,
+      "sha256": "559aca2ea5ff1a928ffa2516d6585af772eea928c39d53b7272f8125246a3045"
+    },
+    {
+      "name": "大航海1632_重写版_第1至3章.txt",
+      "bytes": 13760,
+      "sha256": "f428973648c909f079f300849b7d8cab8382823d47cd0b9ea6c68f217dbf65c8"
+    },
+    {
+      "name": "HIST-R044_300港累计历史台账.json",
+      "bytes": 114002,
+      "sha256": "0d077ef2feb013b150403fef55cbaf71086d8d15918830046b24517f786ea8ca"
+    },
+    {
+      "name": "HIST-R044_六港历史研究.md",
+      "bytes": 7196,
+      "sha256": "6a288360cb1286a4cf3ca08aba58a57c27045fdf470b9065133b4a97968b4a92"
+    },
+    {
+      "name": "HIST-R046_300港累计历史台账.json",
+      "bytes": 137462,
+      "sha256": "b96f71dd49276ed351a60c8516ddc453d276341b96975b17e4b48afafd18003d"
+    },
+    {
+      "name": "HIST-R046_十二港研究分册.md",
+      "bytes": 13872,
+      "sha256": "765ab1683008e2c78db156da183f35db91b7856581b2e0297764900492afb5e4"
+    },
+    {
+      "name": "HIST-R049_300港累计历史台账.json",
+      "bytes": 158090,
+      "sha256": "6d4fb118e48da68d5cd940fece9d4348a449306d33e246bd75754edeaba88a34"
+    },
+    {
+      "name": "HIST-R049_十二港研究分册.md",
+      "bytes": 10921,
+      "sha256": "2d9cfbbbe08135ca15ab1ed53aae8837962eda18a2a80a6bfb21f82822929fc3"
+    },
+    {
+      "name": "HIST-R050_300港累计历史台账.json",
+      "bytes": 171532,
+      "sha256": "77fdd03fadb76f5443f1f7cbed66164aeeebbcef9da375f6cde4591275b4c8f3"
+    },
+    {
+      "name": "HIST-R050_六港研究分册.md",
+      "bytes": 8427,
+      "sha256": "a0cc88cad3ee23493b8f0cf72ed2d4b5db992e44efc0a5415489e3bb6d7c31c9"
+    },
+    {
+      "name": "NOVEL-R007_接续台账.md",
+      "bytes": 1425,
+      "sha256": "652968410952a5f220ffe436439ac95e0d54863245b3c4551a0106c665bdd80e"
+    },
+    {
+      "name": "NOVEL-R007_第19至21章.md",
+      "bytes": 10218,
+      "sha256": "e367e2c74427714c89c6cecc60840f4d20cfb05692906da07046d92c5235bac3"
+    },
+    {
+      "name": "NOVEL-R007_第19至21章.txt",
+      "bytes": 10210,
+      "sha256": "6b09d491a8f03bf33c80ace774db798b54a706a22e1bbca3630fced5de406eec"
+    },
+    {
+      "name": "大航海1632_晚明经济与王承恩任务台账_V1.json",
+      "bytes": 2915,
+      "sha256": "a87c650a0382e4fa0711667b9b4f79f0689b30f4f4bb7daca6586740bdeda036"
+    },
+    {
+      "name": "大航海1632_环球文明分工台账_V1.json",
+      "bytes": 55504,
+      "sha256": "2703bb70541b85b6e7768fab9b105f774eb9048f3d6d406641ca202b6cec5778"
+    }
+  ],
+  "gaps": [
+    "旧小说除R007第19-21章外未恢复；用户决定重写",
+    "完整游戏R47及大型美术/Word未全部入GitHub",
+    "Word累计母版仍R38",
+    "后续HIST及WORLD独立台账未找到"
+  ]
+}
