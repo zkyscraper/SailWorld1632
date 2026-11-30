@@ -1,0 +1,1931 @@
+{
+  "version": "V1",
+  "scope": "1632–1662",
+  "counts": {
+    "A": 120,
+    "B": 120,
+    "total": 240
+  },
+  "records": [
+    {
+      "research_id": "W1632-POL-001",
+      "category": "君主名臣与政治人物",
+      "candidate": "崇祯帝",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-002",
+      "category": "君主名臣与政治人物",
+      "candidate": "皇太极",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-003",
+      "category": "君主名臣与政治人物",
+      "candidate": "顺治帝",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-004",
+      "category": "君主名臣与政治人物",
+      "candidate": "郑芝龙",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-005",
+      "category": "君主名臣与政治人物",
+      "candidate": "郑成功",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-006",
+      "category": "君主名臣与政治人物",
+      "candidate": "洪承畴",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-007",
+      "category": "君主名臣与政治人物",
+      "candidate": "孙传庭",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-008",
+      "category": "君主名臣与政治人物",
+      "candidate": "史可法",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-009",
+      "category": "君主名臣与政治人物",
+      "candidate": "李定国",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-010",
+      "category": "君主名臣与政治人物",
+      "candidate": "多尔衮",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-011",
+      "category": "君主名臣与政治人物",
+      "candidate": "范文程",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-012",
+      "category": "君主名臣与政治人物",
+      "candidate": "德川家光",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-013",
+      "category": "君主名臣与政治人物",
+      "candidate": "德川家纲",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-014",
+      "category": "君主名臣与政治人物",
+      "candidate": "明正天皇",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-015",
+      "category": "君主名臣与政治人物",
+      "candidate": "朝鲜仁祖",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-016",
+      "category": "君主名臣与政治人物",
+      "candidate": "朝鲜孝宗",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-017",
+      "category": "君主名臣与政治人物",
+      "candidate": "沙贾汗",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-018",
+      "category": "君主名臣与政治人物",
+      "candidate": "奥朗则布",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-019",
+      "category": "君主名臣与政治人物",
+      "candidate": "巴萨通王",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-020",
+      "category": "君主名臣与政治人物",
+      "candidate": "伊斯坎达尔·穆达",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-021",
+      "category": "君主名臣与政治人物",
+      "candidate": "查理一世",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-022",
+      "category": "君主名臣与政治人物",
+      "candidate": "查理二世",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-023",
+      "category": "君主名臣与政治人物",
+      "candidate": "奥利弗·克伦威尔",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-024",
+      "category": "君主名臣与政治人物",
+      "candidate": "路易十三",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-025",
+      "category": "君主名臣与政治人物",
+      "candidate": "路易十四",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-026",
+      "category": "君主名臣与政治人物",
+      "candidate": "黎塞留",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-027",
+      "category": "君主名臣与政治人物",
+      "candidate": "马扎然",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-028",
+      "category": "君主名臣与政治人物",
+      "candidate": "腓力四世（西班牙）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-029",
+      "category": "君主名臣与政治人物",
+      "candidate": "若昂四世",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-030",
+      "category": "君主名臣与政治人物",
+      "candidate": "弗雷德里克·亨德里克",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-031",
+      "category": "君主名臣与政治人物",
+      "candidate": "约翰·德·维特",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-032",
+      "category": "君主名臣与政治人物",
+      "candidate": "弗朗切斯科·埃里佐",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-033",
+      "category": "君主名臣与政治人物",
+      "candidate": "古斯塔夫二世·阿道夫",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-034",
+      "category": "君主名臣与政治人物",
+      "candidate": "克里斯蒂娜女王",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-035",
+      "category": "君主名臣与政治人物",
+      "candidate": "奥克森谢纳",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-036",
+      "category": "君主名臣与政治人物",
+      "candidate": "米哈伊尔一世（俄国）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-037",
+      "category": "君主名臣与政治人物",
+      "candidate": "穆拉德四世",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-038",
+      "category": "君主名臣与政治人物",
+      "candidate": "科普鲁律·穆罕默德帕夏",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-039",
+      "category": "君主名臣与政治人物",
+      "candidate": "萨菲一世",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-POL-040",
+      "category": "君主名臣与政治人物",
+      "candidate": "恩津加（恩东戈与马坦巴）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-001",
+      "category": "科学家、发明家与探索者",
+      "candidate": "徐光启",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-002",
+      "category": "科学家、发明家与探索者",
+      "candidate": "王徵",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-003",
+      "category": "科学家、发明家与探索者",
+      "candidate": "宋应星",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-004",
+      "category": "科学家、发明家与探索者",
+      "candidate": "徐霞客",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-005",
+      "category": "科学家、发明家与探索者",
+      "candidate": "汤若望",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-006",
+      "category": "科学家、发明家与探索者",
+      "candidate": "方以智",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-007",
+      "category": "科学家、发明家与探索者",
+      "candidate": "薛凤祚",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-008",
+      "category": "科学家、发明家与探索者",
+      "candidate": "陈子龙",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-009",
+      "category": "科学家、发明家与探索者",
+      "candidate": "梅文鼎",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-010",
+      "category": "科学家、发明家与探索者",
+      "candidate": "穆尼阁",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-011",
+      "category": "科学家、发明家与探索者",
+      "candidate": "费尔迪南德·南怀仁",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-012",
+      "category": "科学家、发明家与探索者",
+      "candidate": "利类思",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-013",
+      "category": "科学家、发明家与探索者",
+      "candidate": "安文思",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-014",
+      "category": "科学家、发明家与探索者",
+      "candidate": "马丁·马蒂尼",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-015",
+      "category": "科学家、发明家与探索者",
+      "candidate": "卜弥格",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-016",
+      "category": "科学家、发明家与探索者",
+      "candidate": "阿贝尔·塔斯曼",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-017",
+      "category": "科学家、发明家与探索者",
+      "candidate": "郭怀一",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-018",
+      "category": "科学家、发明家与探索者",
+      "candidate": "亨德里克·哈默尔",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-019",
+      "category": "科学家、发明家与探索者",
+      "candidate": "安东尼·范·迪门",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-020",
+      "category": "科学家、发明家与探索者",
+      "candidate": "扬·扬松",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-021",
+      "category": "科学家、发明家与探索者",
+      "candidate": "伽利略",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-022",
+      "category": "科学家、发明家与探索者",
+      "candidate": "笛卡尔",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-023",
+      "category": "科学家、发明家与探索者",
+      "candidate": "帕斯卡",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-024",
+      "category": "科学家、发明家与探索者",
+      "candidate": "托里拆利",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-025",
+      "category": "科学家、发明家与探索者",
+      "candidate": "惠更斯",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-026",
+      "category": "科学家、发明家与探索者",
+      "candidate": "波义耳",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-027",
+      "category": "科学家、发明家与探索者",
+      "candidate": "牛顿",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-028",
+      "category": "科学家、发明家与探索者",
+      "candidate": "费马",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-029",
+      "category": "科学家、发明家与探索者",
+      "candidate": "梅森",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-030",
+      "category": "科学家、发明家与探索者",
+      "candidate": "威廉·哈维",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-031",
+      "category": "科学家、发明家与探索者",
+      "candidate": "罗伯特·胡克",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-032",
+      "category": "科学家、发明家与探索者",
+      "candidate": "约翰·威尔金斯",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-033",
+      "category": "科学家、发明家与探索者",
+      "candidate": "约翰·沃利斯",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-034",
+      "category": "科学家、发明家与探索者",
+      "candidate": "皮埃尔·伽桑狄",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-035",
+      "category": "科学家、发明家与探索者",
+      "candidate": "奥托·冯·格里克",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-036",
+      "category": "科学家、发明家与探索者",
+      "candidate": "约翰内斯·赫维留",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-037",
+      "category": "科学家、发明家与探索者",
+      "candidate": "阿塔纳修斯·基歇尔",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-038",
+      "category": "科学家、发明家与探索者",
+      "candidate": "约翰·布劳",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-039",
+      "category": "科学家、发明家与探索者",
+      "candidate": "威廉·布劳",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-SCI-040",
+      "category": "科学家、发明家与探索者",
+      "candidate": "扬·巴普蒂斯塔·范·赫尔蒙特",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-001",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "董其昌",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-002",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "陈洪绶",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-003",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "王铎",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-004",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "张岱",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-005",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "冯梦龙",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-006",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "凌濛初",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-007",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "顾炎武",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-008",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "黄宗羲",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-009",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "王夫之",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-010",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "傅山",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-011",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "柳如是",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-012",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "钱谦益",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-013",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "李渔",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-014",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "冒襄",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-015",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "龚贤",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-016",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "八大山人",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-017",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "石涛",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-018",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "本阿弥光悦",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-019",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "俵屋宗达",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-020",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "松尾芭蕉",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-021",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "伦勃朗",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-022",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "鲁本斯",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-023",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "贝尼尼",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-024",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "委拉斯开兹",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-025",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "维米尔",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-026",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "阿尔泰米西娅·真蒂莱斯基",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-027",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "凡·戴克",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-028",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "弗兰斯·哈尔斯",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-029",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "普桑",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-030",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "克洛德·洛兰",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-031",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "波洛米尼",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-032",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "蒙特威尔第",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-033",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "许茨",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-034",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "莫里哀",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-035",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "弥尔顿",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-036",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "高乃依",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-037",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "格劳秀斯",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-038",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "霍布斯",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-039",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "朱迪思·莱斯特",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-ART-040",
+      "category": "艺术、文学、音乐与思想名人",
+      "candidate": "安娜·玛丽亚·范·舒尔曼",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-001",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "清明上河图（张择端传本）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-002",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "千里江山图",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-003",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "富春山居图（1650年代分卷事件）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-004",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "兰亭序（唐摹本及刻本）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-005",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "祭侄文稿",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-006",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "寒食帖",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-007",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "韩熙载夜宴图（现存传本）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-008",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "洛神赋图（传世摹本）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-009",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "五牛图",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-010",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "步辇图（传本）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-011",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "永乐大典",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-012",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "坤舆万国全图（1602版）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-013",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "几何原本（1607中译本）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-014",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "远西奇器图说",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-015",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "远镜说",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-016",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "天工开物（1637）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-017",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "农政全书（1639）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-018",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "本草纲目",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-019",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "金瓶梅（早期版本）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-020",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "源氏物语绘卷（存世传本）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-021",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "蒙娜丽莎",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-022",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "维纳斯的诞生",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-023",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "春（波提切利）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-024",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "最后的晚餐（达·芬奇壁画）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-025",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "大卫（米开朗基罗）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-026",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "西斯廷教堂天顶画",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-027",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "雅典学院",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-028",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "达·芬奇大西洋古抄本",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-029",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "丢勒《犀牛》版画",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-030",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "提香《圣母升天》",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-031",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "卡拉瓦乔《圣马太蒙召》",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-032",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "鲁本斯《下十字架》",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-033",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "伦勃朗《杜普教授的解剖学课》",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-034",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "夜巡（1642）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-035",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "宫娥（1656）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-036",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "代尔夫特风景（约1660–61）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-037",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "贝尼尼《阿波罗与达芙妮》",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-038",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "莎士比亚第一对开本（1623）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-039",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "论矿冶（1556）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-TRE-040",
+      "category": "艺术名作、古籍与珍宝",
+      "candidate": "伽利略《关于两种世界体系的对话》（1632）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-001",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "红薯",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-002",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "玉米",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-003",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "苏勃泥青/苏麻离青",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-004",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "乌兹钢与大马士革钢（关联工艺簇）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-005",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "佛郎机炮（仅史料与抽象游戏数据）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-006",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "红夷大炮（仅史料与抽象游戏数据）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-007",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "鸟铳（仅史料与抽象游戏数据）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-008",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "千里镜",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-009",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "中国航海罗盘",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-010",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "牵星板",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-011",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "景德镇青花瓷",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-012",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "德化白瓷",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-013",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "日本莳绘漆器",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-014",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "日本刀（历史工艺收藏）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-015",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "印度彩绘棉布",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-016",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "胡椒",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-017",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "肉豆蔻",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-018",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "龙脑香",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-019",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "人参",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-020",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "茶",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-021",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "土豆",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-022",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "木薯",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-023",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "辣椒",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-024",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "番茄",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-025",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "花生",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-026",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "可可",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-027",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "咖啡",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-028",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "甘蔗",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-029",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "天然橡胶（原住民用途）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-030",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "金鸡纳树皮（传播年代待核）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-031",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "靛蓝",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-032",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "胭脂虫红",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-033",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "航海星盘",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-034",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "戴维斯象限仪",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-035",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "波托兰海图",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-036",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "机械计算器（帕斯卡1640年代）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-037",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "摆钟（1656后）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-038",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "水银气压计（1640年代）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-039",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "荷兰水力或风力锯木机械（分别核验）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-OBJ-040",
+      "category": "地方风物、重要物产及奇器",
+      "candidate": "穆拉诺玻璃工艺",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-001",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "马萨索伊特（Ousamequin）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-002",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "奥佩昌卡诺（Opechancanough）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-003",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "卡农尼库斯（Canonicus）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-004",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "米安托诺莫（Miantonomo）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-005",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "萨萨库斯（Sassacus）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-006",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "温卡斯（Uncas）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-007",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "豪德诺索尼五族联盟",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-008",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "温达特联盟",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-009",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "米克马克民族",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-010",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "因努民族",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-011",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "阿尼希纳贝相关共同体",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-012",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "伦纳佩共同体",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-013",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "普韦布洛诸共同体",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-014",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "阿帕拉契民族",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-015",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "蒂穆夸诸共同体",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-016",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "加利福尼亚奥隆尼相关共同体",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-017",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "楚马什诸共同体",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-018",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "詹姆斯敦",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-019",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "圣奥古斯丁",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-020",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "圣菲（内陆）",
+      "owner": "A",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-021",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "塞缪尔·德·尚普兰",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-022",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "约翰·温斯罗普",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-023",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "威廉·布拉德福德",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-024",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "约翰·哈维",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-025",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "罗杰·威廉斯",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-026",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "彼得·斯泰弗森特",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-027",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "安妮·哈钦森",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-028",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "玛丽·德·兰卡纳西翁（Marie de l’Incarnation）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-029",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "伦纳德·卡尔弗特",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-030",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "塞西尔·卡尔弗特",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-031",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "新阿姆斯特丹",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-032",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "波士顿",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-033",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "普利茅斯",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-034",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "魁北克",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-035",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "塔杜萨克",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-036",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "皇家港（Port-Royal，阿卡迪亚）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-037",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "三河城（1634）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-038",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "蒙特利尔（1642）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-039",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "圣玛丽城（1634）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    },
+    {
+      "research_id": "W1632-NAM-040",
+      "category": "北美人物、政体、港口与探索地点",
+      "candidate": "克里斯蒂娜堡（新瑞典，1638）",
+      "owner": "B",
+      "status": "候选待核验",
+      "canonical_id": null
+    }
+  ]
+}
