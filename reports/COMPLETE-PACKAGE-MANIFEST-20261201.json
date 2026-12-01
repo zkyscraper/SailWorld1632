@@ -1,68 +1,41 @@
 {
   "package": "大航海1632完整项目资料包",
   "date": "2026-12-01",
-  "delivery": "three-volume ZIP package + GitHub text/source archive",
+  "version": "R47 baseline + R48.1 candidate + V3.3/HIST-R052/REWRITE-R004",
   "volumes": [
     {
-      "file": "大航海1632_完整项目资料包_20261201_分卷01_R47基线.zip",
-      "size_bytes": 173283802,
-      "sha256": "4edba70f9262871afdfed0f03412cbf267a3790fa7185cd07a6494a822681d7c",
-      "github_binary_uploaded": false,
-      "reason": "GitHub regular Git 100 MB per-file limit; no binary release/LFS upload action exposed in this session."
+      "file": "大航海1632_R47_两淮引市_DEMO.zip",
+      "label": "分卷01 · R47已验收基线",
+      "size_bytes": 173283594,
+      "sha256": "6ee9d18cc9f45b5d3336a007e20409f7e544590f667878f8d8e672cff2753eb2",
+      "github_binary_uploaded": false
     },
     {
-      "file": "大航海1632_完整项目资料包_20261201_分卷02_R48候选.zip",
-      "size_bytes": 173470160,
-      "sha256": "ac1dfe8eea96ef538766dc7930e075c24ca544bbff4c5c261175bdb90a6a4f35",
-      "github_binary_uploaded": false,
-      "reason": "GitHub regular Git 100 MB per-file limit; no binary release/LFS upload action exposed in this session."
+      "file": "大航海1632_R48.1_存档修复与果阿港口原画_DEMO.zip",
+      "label": "分卷02 · R48.1完整候选工程",
+      "size_bytes": 176747224,
+      "sha256": "f8d90927d82f4ec87167dbc0b392251e9b7cd4c0fb9362f653d4610b31854d75",
+      "github_binary_uploaded": false
     },
     {
-      "file": "大航海1632_完整项目资料包_20261201_分卷03_历史策划美术小说.zip",
-      "size_bytes": 59726322,
-      "sha256": "88e0af6b642d37b2347ade1d08ee692c282459a6e4c29de17675440d3ffb0360",
-      "github_binary_uploaded": false,
-      "reason": "Below 100 MB but this session's GitHub connector has text Contents/Git Data APIs only and no binary file or release asset upload operation."
+      "file": "大航海1632_完整项目资料包_20261201_分卷03_R39-R48.1_HIST-R052_REWRITE-R004.zip",
+      "label": "分卷03 · V3.3策划、历史、小说和增量源码",
+      "size_bytes": 51219517,
+      "sha256": "ecc2328e4ff593e4440d7cc2f557eaa33d26c51afdf115a3cfc819bd6656db81",
+      "github_binary_uploaded": false
     }
   ],
-  "full_archive": {
-    "file": "大航海1632_完整项目资料包_20261201.zip",
-    "size_bytes": 406300524,
-    "sha256": "bb16982a7620b9f9f40cc56f22e4c88f4df0d75df273be3c57aba5b80afb3d74",
-    "github_binary_uploaded": false,
-    "reason": "Full archive not uploaded as a binary; see three-volume checksums and source artifacts committed to main."
-  },
   "github_binary_status": "NOT_UPLOADED_AS_BINARY",
-  "github_binary_note": "GitHub main contains the archive manifest, checksums, source diffs, R48 code/tests, HIST-R051 data, and REWRITE-R003 novel. The ZIP binaries themselves remain in the ChatGPT file workspace; no binary release/LFS upload endpoint is available through the connected GitHub tools in this session. Do not treat a manifest or source snapshot as the ZIP archive.",
-  "source_artifacts_pushed": [
-    "docs/history/HIST-R051-ledger.json",
-    "docs/history/HIST-R051-research-booklet.md",
-    "docs/history/HIST-R051-summary.json",
-    "docs/history/WORLD-GOODS-R051.json",
-    "docs/history/WORLD-PEOPLE-R051.json",
-    "docs/history/WORLD-RULERS-R051.json",
-    "docs/history/WORLD-TREASURES-R051.json",
-    "docs/novel/rewrite/CUMULATIVE.txt",
-    "docs/novel/rewrite/CONTINUITY.md",
-    "docs/novel/rewrite/INDEX.md",
-    "docs/novel/rewrite/MANIFEST.json",
-    "docs/novel/rewrite/REWRITE-R003-ch07-09.txt",
-    "reports/R48-report.md",
-    "reports/R48_TEST_RESULTS.txt",
-    "snapshots/R48/R48_R47_GAME_DIFF.patch",
-    "snapshots/R48/industry-insight.js",
-    "snapshots/R48/wine-market.js",
-    "snapshots/R48/industry-insight-test.cjs"
-  ],
-  "game_status": "R47 is the verified baseline; R48 is a candidate, not yet human-tested or release-approved.",
-  "history_status": "HIST-R051: 86 of 300 ports have research records (28.7%); six new ports are preliminary research, not final dossiers.",
-  "novel_status": "REWRITE-R003 chapters 1-9; next chapter is 10. NOVEL-R007 is archived separately.",
-  "github": "https://github.com/zkyscraper/SailWorld1632",
-  "binary_upload_helper": {
-    "github_path": "tools/UPLOAD_GITHUB_LFS_ARCHIVES.ps1",
-    "local_sha256": "655e1c5fce0014fd8c68a1d6ca8214f074d432524eb2d61faf52721741c825e7",
-    "purpose": "Windows PowerShell script to verify the three ZIP checksums and push them to GitHub LFS",
-    "requires": "Git for Windows, Git LFS, GitHub write authentication and sufficient LFS quota",
-    "verification": "The script performs an independent fresh clone, git lfs pull, and remote SHA256 comparison for all three volumes."
+  "github_binary_note": "GitHub main同步源码/文本/校验清单；三个ZIP本体尚未上传为LFS对象。当前执行环境无PowerShell、Git LFS，且github.com DNS不可用。Windows脚本需在有Git LFS、网络和仓库写权限的机器运行，完成独立克隆回读与SHA256一致后才能标记成功。",
+  "project_status": {
+    "history": "HIST-R052: 86 research records / 300 ports; six existing ports deepened; 7 goods, 6 people, 4 political figures, 7 works/curiosities added.",
+    "game": "R48.1 candidate: 19 Node test files pass; JS syntax checks pass; browser E2E/Windows/human test not done.",
+    "novel": "REWRITE-R004 chapters 1-12; cumulative 21,144 non-whitespace chars; next chapter 13.",
+    "planning": "V3.3 mother document merges R39-R48.1 available increment documents plus HIST-R052."
+  },
+  "next_work": {
+    "history": "R053: at least six further ports not in R052; start with CHAOZHOU, DENGZHOU and other unresearched roster entries.",
+    "game": "R49: browser E2E, save/restore, Windows test; then merchant credit/contract risk/dynamic multi-merchant pricing.",
+    "novel": "REWRITE-R005: chapters 13-15."
   }
 }
