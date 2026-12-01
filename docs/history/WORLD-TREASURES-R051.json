@@ -1,0 +1,86 @@
+{
+  "version": "WORLD-TREASURES-R051",
+  "items": [
+    {
+      "id": "TREASURE-PADSHAHNAMA-RCT-1656",
+      "name": "《Padshahnama》皇家抄本",
+      "type": "宫廷编年史/绘画手稿",
+      "created": "1656—1657",
+      "1632_status": "尚未创作；不得在1632出现",
+      "known_modern_collection": "Royal Collection Trust",
+      "historical_use": "可在1656—1662时间线后段作为宫廷文化与帝王宣传作品的寻访线索",
+      "provenance_caution": "现代收藏地不代表1632或1656原始保管地；玩家取得原作需独立架空分支",
+      "sources": [
+        "https://www.rct.uk/collection/1005025/padshahnamah-padshahnamh-book-of-the-emperor",
+        "https://www.rct.uk/articles/the-padshahnamah-in-the-royal-library"
+      ]
+    },
+    {
+      "id": "TREASURE-QUTBSHAHI-CHRONICLE-LACMA",
+      "name": "库特布沙希王朝史手稿（LACMA藏本）",
+      "type": "波斯文历史手稿",
+      "created": "文本抄写于1610—1611；现存插图可能约1700年添加",
+      "1632_status": "文本手稿已存在的可能性高；不得把约1700年插图作为1632原貌",
+      "known_modern_collection": "Los Angeles County Museum of Art",
+      "historical_use": "宫廷史学、书法与王朝记忆的研究对象",
+      "provenance_caution": "现存收藏地与1632流传路径不明；原作不可重复生成",
+      "sources": [
+        "https://collections.lacma.org/object/224367"
+      ]
+    },
+    {
+      "id": "TREASURE-ROTTERDAM-DEVENTER-MAP",
+      "name": "鹿特丹城市地图（Jacob van Deventer地图系列）",
+      "type": "城市地图/测绘图",
+      "created": "约1575—1578",
+      "1632_status": "作品年代早于1632；当时具体保管地点待查",
+      "known_modern_collection": "Biblioteca Nacional de España（相关地图图像来源说明）",
+      "historical_use": "用于复原旧城三角形水系、港池和城墙；不可直接照搬1733年以后的城市扩张",
+      "provenance_caution": "地图系列的具体单幅、收藏号及1632流传史需核验",
+      "sources": [
+        "https://portusonline.org/rotterdam-a-historical-perspective-for-the-future/",
+        "https://stadsarchief.rotterdam.nl/en/rotterdam-en"
+      ]
+    },
+    {
+      "id": "TREASURE-KUSTANTINUHATANA",
+      "name": "《Kustantinuhaṭana》诗歌/颂诗传统",
+      "type": "僧伽罗语宫廷诗歌文本",
+      "created": "归于Senarat时期；现存汇编包含不同时期诗节",
+      "1632_status": "相关作品传统在Senarat时期形成；具体文本层次与抄本年代需细分",
+      "known_modern_collection": "丹麦皇家图书馆锡兰手稿目录所记录的相关文献传统",
+      "historical_use": "可用于康提宫廷文学、政治赞颂与葡萄牙战争记忆研究",
+      "provenance_caution": "不能将现代目录中的汇编本视为1632唯一原稿；具体抄本位置需查目录原条目",
+      "sources": [
+        "https://www.kb.dk/e-mat/dod/130022081838-bw.pdf"
+      ]
+    },
+    {
+      "id": "TREASURE-MQ-QUTBSHAHI-DIVAN",
+      "name": "穆罕默德·库特布沙的Dakhni诗集/Kulliyat传统",
+      "type": "诗集/宫廷文学手稿",
+      "created": "约1590—1595年相关诗作与抄本传统",
+      "1632_status": "作品传统早于1632；单件原稿保管地未确认",
+      "known_modern_collection": "不同目录与研究提及相关手稿；具体原件归属待核",
+      "historical_use": "体现戈尔康达宫廷语言、节庆、音乐与爱情诗歌文化",
+      "provenance_caution": "不得将后世插图或现代出版本冒充1632在场原件",
+      "sources": [
+        "https://www.academia.edu/12095735/Sultans_of_Deccan_India_1500_1700_Opulence_and_Fantasy"
+      ]
+    },
+    {
+      "id": "TREASURE-COROMANDEL-PAINTED-COTTON-SAMPLE",
+      "name": "科罗曼德尔印花棉布样本（类型藏品）",
+      "type": "纺织工艺品/贸易样本",
+      "created": "17世纪持续生产；具体单件年代须逐件确认",
+      "1632_status": "类型在1632可作为商品和样本出现；不得凭空指定唯一原作",
+      "known_modern_collection": "须逐件检索博物馆藏品号与来源",
+      "historical_use": "展示印染技术、图案传播、贸易样本与商人订货关系",
+      "provenance_caution": "本条为类型对象而非已确认单件；取得方式按具体样本来源与所有权决定",
+      "sources": [
+        "https://iias.asia/the-newsletter/article/european-private-trade-masulipatnam-intercultural-dynamics-pre-modern",
+        "https://www.cambridge.org/core/journals/modern-asian-studies/article/persians-pilgrims-and-portuguese-the-travails-of-masulipatnam-shipping-in-the-western-indian-ocean-15901665/BF0FEC112B138DFB6A5A8E50FF5B0B71"
+      ]
+    }
+  ]
+}
