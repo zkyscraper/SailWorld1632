@@ -1,0 +1,63 @@
+{
+  "version": "WORLD-PEOPLE-R051",
+  "people": [
+    {
+      "id": "PER-SHAH-JAHAN",
+      "name": "沙贾汗（Shah Jahan）",
+      "born": 1592,
+      "died": 1666,
+      "role": "莫卧儿皇帝，1628—1658在位",
+      "location_1632": "阿格拉宫廷；1648后迁往沙贾汗纳巴德",
+      "availability": "1632可作为高门槛宫廷会见对象；不得提前安排1648迁都后新城",
+      "game_access": "通过商人/使节引荐、朝廷许可和礼物；会见不保证成功",
+      "sources": [
+        "https://www.cambridge.org/core/books/abs/mughal-empire/shah-jahan-16281658/DD136646A76FA3C7C356A9B524A03C63",
+        "https://www.rct.uk/articles/the-padshahnamah-in-the-royal-library"
+      ]
+    },
+    {
+      "id": "PER-ABDULLAH-QUTB-SHAH",
+      "name": "阿卜杜拉·库特布沙（Abdullah Qutb Shah）",
+      "born": 1614,
+      "died": 1672,
+      "role": "戈尔康达苏丹，1626—1672在位",
+      "location_1632": "戈尔康达/海得拉巴宫廷及其行政网络",
+      "availability": "1632在位；1635年莫卧儿施压与臣服变化尚未发生",
+      "game_access": "需通过戈尔康达商人、宫廷官员或正式使节引荐；不把后世绘像当1632肖像",
+      "sources": [
+        "https://www.islam.museum/en/person/abdullah-qutb-shah/",
+        "https://collections.lacma.org/object/224367",
+        "https://teluguhistory.org/en/people/abdullah-qutb-shah/"
+      ]
+    },
+    {
+      "id": "PER-HAYAT-BAKHSH-BEGUM",
+      "name": "Hayat Bakhsh Begum（海亚特·巴赫什·贝古姆）",
+      "born": null,
+      "died": 1667,
+      "role": "戈尔康达王太后；阿卜杜拉幼年早期摄政，具有重要政治影响",
+      "location_1632": "戈尔康达/海得拉巴宫廷；1632实际决策权范围待同期材料核定",
+      "availability": "可作为宫廷政治人物候选；不可简单写成1632仍完全摄政",
+      "game_access": "需宫廷女性网络、家族关系或官员引荐；对话应体现独立政治判断",
+      "sources": [
+        "https://teluguhistory.org/en/people/abdullah-qutb-shah/",
+        "https://dergipark.org.tr/en/pub/kademkad/article/1840178"
+      ]
+    },
+    {
+      "id": "PER-SENARAT-KANDY",
+      "name": "Senarat（锡兰康提王）",
+      "born": null,
+      "died": 1635,
+      "role": "康提王，常见年代为1604—1635；部分旧研究将起始年份记为1627，需保留异说",
+      "location_1632": "康提王国山地宫廷；与葡萄牙控制的沿海地区对峙",
+      "availability": "1632在位；不能把其继任者Rajasinha II（1635—1687）提前",
+      "game_access": "须经地方贵族、僧侣、商贸或外交使节引荐；内陆路线与战事构成门槛",
+      "sources": [
+        "https://www.kb.dk/e-mat/dod/130022081838-bw.pdf",
+        "https://sapri.lk/wp-content/uploads/2023/12/ALOKA-4-17th-Century-Kandy.pdf",
+        "https://upload.wikimedia.org/wikipedia/commons/6/6b/Journal_of_the_Ceylon_Branch_of_the_Royal_Asiatic_Society_%28IA_journalofceylonb10roya%29.pdf"
+      ]
+    }
+  ]
+}
