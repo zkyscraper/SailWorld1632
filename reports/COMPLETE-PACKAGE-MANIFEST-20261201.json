@@ -60,8 +60,9 @@
   "github": "https://github.com/zkyscraper/SailWorld1632",
   "binary_upload_helper": {
     "github_path": "tools/UPLOAD_GITHUB_LFS_ARCHIVES.ps1",
-    "local_sha256": "3a108dd190139717ec7a9e55c75fcf839deb0f668e10508ba4d4048f124477b1",
+    "local_sha256": "655e1c5fce0014fd8c68a1d6ca8214f074d432524eb2d61faf52721741c825e7",
     "purpose": "Windows PowerShell script to verify the three ZIP checksums and push them to GitHub LFS",
-    "requires": "Git for Windows, Git LFS, GitHub write authentication and sufficient LFS quota"
+    "requires": "Git for Windows, Git LFS, GitHub write authentication and sufficient LFS quota",
+    "verification": "The script performs an independent fresh clone, git lfs pull, and remote SHA256 comparison for all three volumes."
   }
 }
