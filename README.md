@@ -37,3 +37,22 @@ GitHub main备份源码、研究数据、测试和小说正文；大型完整DEM
 - [机器可读清单与GitHub二进制上传状态](reports/COMPLETE-PACKAGE-MANIFEST-20261201.json)
 - 已提交源码/文本：R48候选增量、HIST-R051与WORLD台账、REWRITE-R003第1—9章累计正文。
 - **重要：三个ZIP二进制目前尚未上传GitHub**；需要Git LFS或Release资产上传，不能把清单当成ZIP本体。
+## 最新心跳基线（2026-12-01｜R48.1 / HIST-R052 / REWRITE-R004）
+- **历史**：HIST-R052，86/300条港口研究记录；本轮深化果阿、苏拉特、科钦、马六甲、马尼拉、巴达维亚六港；新增7项物产、6位人物、4条政治人物记录、7件作品/奇物。
+- **游戏**：R48.1候选，新增行业悟道/酒业存档守卫；19个Node测试文件通过，浏览器E2E、Windows实机和真人试玩未完成。
+- **小说**：REWRITE-R004，第1—12章累计21,144字（去空白计），下一章第13章。
+- **策划**：V3.3母版合并R39—R48.1可检索增量与HIST-R052。
+
+### 最新资料
+- [HIST-R052六港深化报告](docs/history/HIST-R052_REPORT.md)
+- [HIST-R052累计港口研究台账](docs/history/HIST-R052-ledger.json)
+- [REWRITE-R004累计正文](docs/novel/rewrite/CUMULATIVE.txt)
+- [REWRITE-R004接续台账](docs/novel/rewrite/CONTINUITY.md)
+- [R48.1开发报告](reports/R48.1_REPORT.md)
+- [R48.1存档校验源码](snapshots/R48.1/r48-save-guard.js)
+- [R48.1测试结果](reports/R48.1_TEST_RESULTS.txt)
+- [完整项目包清单](reports/COMPLETE-PACKAGE-MANIFEST-20261201.json)
+- [Windows Git LFS上传脚本](tools/UPLOAD_GITHUB_LFS_R004_R052_R48.1.ps1)
+- [完整存档目录](archives/2026-12-01/R004-R052-R48.1/README.md)
+
+**二进制状态：**三个ZIP尚未上传为Git LFS对象。main分支已同步文本/源码/测试/台账；请使用分卷03中的Windows脚本上传后，从远端独立克隆回读并比对SHA256，方可标记完整备份。
