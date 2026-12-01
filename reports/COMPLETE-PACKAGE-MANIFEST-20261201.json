@@ -37,5 +37,37 @@
     "history": "R053: at least six further ports not in R052; start with CHAOZHOU, DENGZHOU and other unresearched roster entries.",
     "game": "R49: browser E2E, save/restore, Windows test; then merchant credit/contract risk/dynamic multi-merchant pricing.",
     "novel": "REWRITE-R005: chapters 13-15."
+  },
+  "github_text_artifacts": [
+    "docs/history/HIST-R052-ledger.json",
+    "docs/history/HIST-R052-ports.json",
+    "docs/history/HIST-R052_REPORT.md",
+    "docs/history/WORLD-GOODS-R052.json",
+    "docs/history/WORLD-PEOPLE-R052.json",
+    "docs/history/WORLD-RULERS-R052.json",
+    "docs/history/WORLD-TREASURES-R052.json",
+    "docs/novel/rewrite/CUMULATIVE.txt",
+    "docs/novel/rewrite/CONTINUITY.md",
+    "docs/novel/rewrite/INDEX.md",
+    "docs/novel/rewrite/MANIFEST.json",
+    "docs/novel/rewrite/REWRITE-R004-ch10-12.txt",
+    "docs/novel/rewrite/ch0010.txt",
+    "docs/novel/rewrite/ch0011.txt",
+    "docs/novel/rewrite/ch0012.txt",
+    "reports/R48.1_REPORT.md",
+    "reports/R48.1_TEST_RESULTS.txt",
+    "reports/R48.1_CHANGELOG.md",
+    "snapshots/R48.1/r48-save-guard.js",
+    "snapshots/R48.1/r48-save-guard-test.cjs",
+    "snapshots/R48.1/R48.1_INDEX_PATCH.diff",
+    "snapshots/R48.1/ART-MANIFEST-R052.json",
+    "reports/HEARTBEAT-STATUS-20261201-R004-R052-R48.1.md",
+    "tools/UPLOAD_GITHUB_LFS_R004_R052_R48.1.ps1"
+  ],
+  "binary_upload_helper": {
+    "github_path": "tools/UPLOAD_GITHUB_LFS_R004_R052_R48.1.ps1",
+    "sha256": "9c08c555f7d553223de1f1bb2ad50a0e7b535a4e447ae2585953e069e0a3fb7a",
+    "purpose": "Verify and upload all three current package volumes to GitHub LFS; then fresh-clone and compare remote SHA256.",
+    "requires": "Windows PowerShell, Git for Windows, Git LFS, GitHub write access and sufficient LFS quota."
   }
 }
