@@ -1,99 +1,61 @@
 {
-  "version": "REWRITE-R004",
+  "version": "REWRITE-R005",
   "date": "2026-12-01",
-  "base": "REWRITE-R003",
-  "chapters": 12,
+  "base": "REWRITE-R004",
+  "chapters": 15,
   "new_chapters": [
-    10,
-    11,
-    12
+    13,
+    14,
+    15
   ],
-  "new_non_whitespace_chars": 5858,
-  "cumulative_non_whitespace_chars": 21144,
-  "cumulative_bytes": 65379,
-  "next_chapter": 13,
+  "chapter_non_whitespace_chars": {
+    "13": 3870,
+    "14": 4093,
+    "15": 4390
+  },
+  "new_non_whitespace_chars": 12353,
+  "cumulative_non_whitespace_chars": 33497,
+  "next_chapter": 16,
+  "per_chapter_target": "约4000字；3500—4500个非空白字符",
   "user_approved_final": false,
+  "canonical_base": "R002 ch1-6 + R003 ch7-9 + R004 ch10-12 + R005 ch13-15",
   "legacy_archive": "NOVEL-R007 remains separate; never merge into rewrite canon.",
-  "files": [
-    {
-      "name": "CONTINUITY.md",
-      "bytes": 4375,
-      "sha256": "50b7018961e2a472aef676afd43d852b3962e0878137778cce710cfb8e3c7482"
+  "files": {
+    "CONTINUITY.md": {
+      "bytes": 5698,
+      "sha256": "ac430d2739e9587ef3b1732ee7017697b6c0eee33f9094f060dfad28c4fb3467"
     },
-    {
-      "name": "CUMULATIVE.txt",
-      "bytes": 65379,
-      "sha256": "a432486a04ce7849ff4fe93523e175dfd6db6a5f187b4a359e96a1fb6ea29caf"
+    "CUMULATIVE.txt": {
+      "bytes": 103213,
+      "sha256": "7a186249aea0fa3e866ee96b9a4e608b9a79bc87eb40c9dc5749d4c089d98958"
     },
-    {
-      "name": "INDEX.md",
-      "bytes": 963,
-      "sha256": "4c7c32ba7ce18b424faf7193e8c3095a91b361ec53dbdf7c82eefe0324d3d8af"
+    "INDEX.md": {
+      "bytes": 1122,
+      "sha256": "3f8bce0366f96f37eb8fa988fdf64dd7589ac70c97e190af76f020db90e0f7d8"
     },
-    {
-      "name": "REWRITE-R004-ch10-12.txt",
-      "bytes": 18072,
-      "sha256": "3f65022738b580051136da58281541f2477189c5091468da14710bcfdbc5e80d"
+    "README.md": {
+      "bytes": 576,
+      "sha256": "0be6af215ea4201e93ceda26f9949d93a92cb619650ea3370b930ad4e9966bb8"
     },
-    {
-      "name": "ch0001.txt",
-      "bytes": 4666,
-      "sha256": "01ebc4bb8868127bca744062f2accfb16f9847bebfd042201376dfa689d204da"
+    "REPORT.md": {
+      "bytes": 1490,
+      "sha256": "9a7cc3d867c52593481d526cd17678ac7529e6546bdec21d542a1c9dc735864d"
     },
-    {
-      "name": "ch0002.txt",
-      "bytes": 4499,
-      "sha256": "1dbb089d6971ba780e836eb2dbe6daac175b547974d0326cf2b4d59309df0bbf"
+    "REWRITE-R005-ch13-15.txt": {
+      "bytes": 37833,
+      "sha256": "4e8a0a6c014f66fa6e44b563fef5d2aba2c50531080d1dc428e6e334f7fa70fa"
     },
-    {
-      "name": "ch0003.txt",
-      "bytes": 4551,
-      "sha256": "69ad725ec337b4bab1014a480299ef91c222e0b3f345390a7b66e6a5ea1cd2ef"
+    "ch0013.txt": {
+      "bytes": 11836,
+      "sha256": "cfe19bed971b4849d99781bff53f59e337736ac5313e61f550c41bd43ab78e1d"
     },
-    {
-      "name": "ch0004.txt",
-      "bytes": 4761,
-      "sha256": "43b8a341dce3e43b85f96067c8779a34b2c37cdcaa944cc6d9226070ab49632e"
+    "ch0014.txt": {
+      "bytes": 12547,
+      "sha256": "0124d3f3820e40e3aaa69a6574d968c2beab292142e37a5e484ddcb2aff05ca3"
     },
-    {
-      "name": "ch0005.txt",
-      "bytes": 5806,
-      "sha256": "d5356581192fcb7fc8e380963ea0c2604c196a02750ef7a486718e926061f5b7"
-    },
-    {
-      "name": "ch0006.txt",
-      "bytes": 5898,
-      "sha256": "3889c30690f8205c7ea4fd621e2a05f42a5ded3a3c6234bcad22de6a5dbd3aba"
-    },
-    {
-      "name": "ch0007.txt",
-      "bytes": 4288,
-      "sha256": "92c7f9cacb559b07f6b307c1df04eb6935975d4864115bb9506e5920a52efe93"
-    },
-    {
-      "name": "ch0008.txt",
-      "bytes": 5514,
-      "sha256": "1c3775fbb6b53406e014f397136a932dcf71cb40cdf9a17552f2c3bb60728781"
-    },
-    {
-      "name": "ch0009.txt",
-      "bytes": 7273,
-      "sha256": "3daa78ee6fa75880103dbee72ebb35dbdad8065f4982ebbcd7881180bd62db91"
-    },
-    {
-      "name": "ch0010.txt",
-      "bytes": 5923,
-      "sha256": "cb689a09ae8806dfd17087a7d7368b94c3cf94d2457aa1531e99cd0901fbc744"
-    },
-    {
-      "name": "ch0011.txt",
-      "bytes": 6034,
-      "sha256": "991f1eb120b28696a8a324620780c52eba2be399ad055c966d38187796904834"
-    },
-    {
-      "name": "ch0012.txt",
-      "bytes": 6119,
-      "sha256": "ffe641e573f5f08f885f125bb8850b309bb4baa0ed2de0534b693960a6ea0274"
+    "ch0015.txt": {
+      "bytes": 13448,
+      "sha256": "8232145f09f4b5515c80fc513651a204f9f88a707a6910d993656fe462c6bb75"
     }
-  ]
+  }
 }
