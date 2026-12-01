@@ -1,0 +1,29 @@
+{
+  "package": "大航海1632完整项目资料包",
+  "date": "2026-12-01",
+  "delivery": "three-volume ZIP package",
+  "volumes": [
+    {
+      "file": "大航海1632_完整项目资料包_20261201_分卷01_R47基线.zip",
+      "size_bytes": 173283802,
+      "sha256": "4edba70f9262871afdfed0f03412cbf267a3790fa7185cd07a6494a822681d7c",
+      "contents": "R47 full offline demo rollback baseline"
+    },
+    {
+      "file": "大航海1632_完整项目资料包_20261201_分卷02_R48候选.zip",
+      "size_bytes": 173470160,
+      "sha256": "ac1dfe8eea96ef538766dc7930e075c24ca544bbff4c5c261175bdb90a6a4f35",
+      "contents": "R48 full candidate demo with alcohol insight and wine batch business"
+    },
+    {
+      "file": "大航海1632_完整项目资料包_20261201_分卷03_历史策划美术小说.zip",
+      "size_bytes": 59726322,
+      "sha256": "88e0af6b642d37b2347ade1d08ee692c282459a6e4c29de17675440d3ffb0360",
+      "contents": "300-port roster, HIST-R044/R046/R049/R050/R051, 240 civilization assignments, planning Word V3.2 R38, art packs R45-R47, novel REWRITE-R001-R003, archived NOVEL-R007, reports, source increments and checksums"
+    }
+  ],
+  "game_status": "R47 is the verified baseline; R48 is a candidate, not yet human-tested or release-approved.",
+  "history_status": "HIST-R051: 86 of 300 ports have research records (28.7%); six new ports are preliminary research, not final dossiers.",
+  "novel_status": "REWRITE-R003 chapters 1-9; next chapter is 10. NOVEL-R007 is archived separately.",
+  "github": "https://github.com/zkyscraper/SailWorld1632"
+}
