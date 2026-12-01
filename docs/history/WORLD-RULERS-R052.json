@@ -1,0 +1,100 @@
+{
+  "version": "WORLD-RULERS-R052",
+  "rulers": [
+    {
+      "id": "POL-MUGHAL-SHAHJAHAN",
+      "person_id": "PER-SHAH-JAHAN",
+      "polity": "莫卧儿帝国",
+      "title": "皇帝",
+      "reign": "1628—1658",
+      "capital_1632": "阿格拉",
+      "later_change": "1648迁往新建的沙贾汗纳巴德",
+      "1632_context": "新君主巩固帝国权力，南方德干局势持续变化",
+      "sources": [
+        "https://www.cambridge.org/core/books/abs/mughal-empire/shah-jahan-16281658/DD136646A76FA3C7C356A9B524A03C63"
+      ]
+    },
+    {
+      "id": "POL-GOLCONDA-ABDULLAH",
+      "person_id": "PER-ABDULLAH-QUTB-SHAH",
+      "polity": "戈尔康达库特布沙希苏丹国",
+      "title": "苏丹",
+      "reign": "1626—1672",
+      "capital_1632": "海得拉巴/戈尔康达政治中心",
+      "1632_context": "1635年与莫卧儿关系发生重要变化；此前不可套用保护国状态",
+      "sources": [
+        "https://www.islam.museum/en/person/abdullah-qutb-shah/",
+        "https://collections.lacma.org/object/224367"
+      ]
+    },
+    {
+      "id": "POL-KANDY-SENARAT",
+      "person_id": "PER-SENARAT-KANDY",
+      "polity": "康提王国",
+      "title": "国王",
+      "reign": "约1604/1627—1635（史料年代存在差异）",
+      "capital_1632": "康提/山地宫廷",
+      "1632_context": "与葡萄牙控制的沿海据点持续冲突，庇护来自沿海低地的部分穆斯林群体等政策可供外交剧情考据",
+      "sources": [
+        "https://www.kb.dk/e-mat/dod/130022081838-bw.pdf",
+        "https://sapri.lk/wp-content/uploads/2023/12/ALOKA-4-17th-Century-Kandy.pdf"
+      ]
+    },
+    {
+      "id": "POL-ACEH-ISKANDAR-MUDA",
+      "person_id": "PER-ISKANDAR-MUDA",
+      "polity": "亚齐苏丹国",
+      "title": "苏丹",
+      "reign": "1607—1636",
+      "capital_1632": "亚齐王都",
+      "later_change": "1636年由Iskandar Thani继位；1641年后马六甲易手改变海峡格局。",
+      "1632_context": "1629年亚齐曾大举围攻葡萄牙马六甲但未能攻克；1632年仍是海峡地区重要强权。",
+      "sources": [
+        "https://www.cambridge.org/core/journals/journal-of-southeast-asian-history/article/abs/changes-in-the-pattern-of-malay-politics-1629c-1655/CB3135AA69F1D16CA968AE2D6469E4C7"
+      ]
+    },
+    {
+      "id": "POL-PORTUGUESE-GOA-LINHARES",
+      "person_id": "PER-MIGUEL-DE-NORONHA",
+      "polity": "葡萄牙Estado da Índia",
+      "title": "印度副王/总督",
+      "reign": "1629—1635",
+      "capital_1632": "果阿",
+      "later_change": "1635年由Pedro da Silva继任。",
+      "1632_context": "统辖葡萄牙在印度洋和亚洲的行政、海军、贸易与外交网络；实际权力受财政、地方商人和海上竞争制约。",
+      "sources": [
+        "https://eve.fcsh.unl.pt/en/people/d-miguel-de-noronha-1585-1647",
+        "https://eve.fcsh.unl.pt/index.php/en/lists/india-governors-and-vice-roys-1505-1821"
+      ]
+    },
+    {
+      "id": "POL-VOC-GOVERNOR-GENERAL-BROUWER",
+      "person_id": "PER-HENDRIK-BROUWER",
+      "polity": "荷兰东印度公司（VOC）",
+      "title": "总督（公司最高亚洲行政长官）",
+      "reign": "1632年9月（交接日存在7日/27日史料差异）—1636-01-01",
+      "capital_1632": "巴达维亚",
+      "later_change": "1636年由Antonio van Diemen接任。",
+      "1632_context": "1632年4月18日自欧洲启航，9月抵达并接任；与Jacques Specx的具体交接日存在不同记载，游戏按月切换并在档案中保留差异。",
+      "sources": [
+        "https://ignca.gov.in/Asi_data/4524.pdf",
+        "https://www.nationaalarchief.nl/onderzoeken/archief/1.10.78/beschrijving/context",
+        "https://www.vocsite.nl/geschiedenis/biografie/49/"
+      ]
+    },
+    {
+      "id": "POL-SPANISH-PHILIPPINES-TABORA",
+      "person_id": "PER-JUAN-NINO-DE-TABORA",
+      "polity": "西班牙菲律宾总督辖区",
+      "title": "总督兼都督",
+      "reign": "1626-06-29—1632-07-22",
+      "capital_1632": "马尼拉",
+      "later_change": "1632年7月22日去世后由王室审问院临时代行，1633年Juan Cerezo de Salamanca到任。",
+      "1632_context": "重视马尼拉湾防务、甲米地舰队、帕西格河桥和对华/东南亚海上交通。",
+      "sources": [
+        "https://dev.gutenberg.org/cache/epub/39010/pg39010-images.html",
+        "https://epa.culturalcenter.gov.ph/3/82/2248/"
+      ]
+    }
+  ]
+}
