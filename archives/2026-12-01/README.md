@@ -26,3 +26,7 @@ GitHub main 已存入可直接版本控制的文本、源码增量、测试、HI
 ## 二进制上传后续
 
 需要在有 Git LFS 凭据与上传权限的 Git 客户端环境中执行 git lfs track '*.zip'、提交 LFS pointer，并将对应 LFS objects 推送；或建立 GitHub Release 并上传三个分卷资产。上传完成后必须通过下载回读并比对上述 SHA256，方可把状态改为已上传。
+
+## Windows Git LFS上传脚本
+
+仓库内提供 tools/UPLOAD_GITHUB_LFS_ARCHIVES.ps1。下载脚本及三个分卷ZIP到同一Windows目录，安装Git for Windows与Git LFS，并登录拥有仓库写权限的GitHub账号后运行。脚本先核验SHA256，再克隆/更新main、配置LFS、提交并推送二进制对象，最后执行LFS对象校验。LFS配额或权限不足时会明确报错，不会误报上传成功。
