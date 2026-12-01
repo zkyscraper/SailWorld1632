@@ -57,5 +57,11 @@
   "game_status": "R47 is the verified baseline; R48 is a candidate, not yet human-tested or release-approved.",
   "history_status": "HIST-R051: 86 of 300 ports have research records (28.7%); six new ports are preliminary research, not final dossiers.",
   "novel_status": "REWRITE-R003 chapters 1-9; next chapter is 10. NOVEL-R007 is archived separately.",
-  "github": "https://github.com/zkyscraper/SailWorld1632"
+  "github": "https://github.com/zkyscraper/SailWorld1632",
+  "binary_upload_helper": {
+    "github_path": "tools/UPLOAD_GITHUB_LFS_ARCHIVES.ps1",
+    "local_sha256": "3a108dd190139717ec7a9e55c75fcf839deb0f668e10508ba4d4048f124477b1",
+    "purpose": "Windows PowerShell script to verify the three ZIP checksums and push them to GitHub LFS",
+    "requires": "Git for Windows, Git LFS, GitHub write authentication and sufficient LFS quota"
+  }
 }
