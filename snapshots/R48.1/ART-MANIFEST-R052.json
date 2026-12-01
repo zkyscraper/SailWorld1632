@@ -1,0 +1,24 @@
+{
+  "version": "ART-R052",
+  "assets": [
+    {
+      "id": "ART-GOA-RIBEIRA-GRANDE-1632-001",
+      "file": "GOA_RIBEIRA_GRANDE_1632_CONCEPT.png",
+      "size_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "sha256": "3376f08629c2ee39784bcc42be6e33b5ef37406e79e660862a2e2901fd0fcabe",
+      "purpose": "果阿Ribeira Grande船厂与旧果阿河湾港口的环境概念原画；供港口外景3D灰盒、建筑分区、船型和色调参考。",
+      "status": "concept_reference_not_final_game_asset",
+      "historical_scope": "1632旧果阿；不得把现代旅游设施、1640年后完成的Se Cathedral祝圣形态或后世城貌倒灌。",
+      "art_direction": "低饱和、半写实、古典浪漫主义；港口外景3D，室内宫廷/教会空间仍使用独立原画。",
+      "notes": [
+        "画面含葡萄牙远洋船与印度沿岸小船，可用于船型比例和港口气氛参考。",
+        "需根据历史平面资料进一步拆分河湾、东侧旧堡区、西侧船厂与Rua Direita街区。",
+        "不能直接作为可玩3D模型或已验收地图。"
+      ]
+    }
+  ]
+}
