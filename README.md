@@ -30,3 +30,10 @@
 GitHub main备份源码、研究数据、测试和小说正文；大型完整DEMO ZIP及高分辨率美术/模型资源保存在文件库和完整项目离线包。不得把未上传的二进制说成已同步。每轮更新main、回读验证，并报告失败项。
 ## 完整项目离线包（2026-12-01）
 - 本次完整交付分为三卷：R47回滚基线、R48候选工程、历史/策划/美术/小说资料。大型ZIP未直接放入GitHub仓库；请从ChatGPT对话下载分卷，校验值见 [完整包清单](reports/COMPLETE-PACKAGE-MANIFEST-20261201.json)。
+
+## 完整项目存档（2026-12-01）
+- [完整存档说明](archives/2026-12-01/README.md)
+- [ZIP分卷与全量包SHA256](archives/2026-12-01/SHA256SUMS.txt)
+- [机器可读清单与GitHub二进制上传状态](reports/COMPLETE-PACKAGE-MANIFEST-20261201.json)
+- 已提交源码/文本：R48候选增量、HIST-R051与WORLD台账、REWRITE-R003第1—9章累计正文。
+- **重要：三个ZIP二进制目前尚未上传GitHub**；需要Git LFS或Release资产上传，不能把清单当成ZIP本体。
