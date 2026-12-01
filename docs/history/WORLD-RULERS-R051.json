@@ -1,0 +1,44 @@
+{
+  "version": "WORLD-RULERS-R051",
+  "rulers": [
+    {
+      "id": "POL-MUGHAL-SHAHJAHAN",
+      "person_id": "PER-SHAH-JAHAN",
+      "polity": "莫卧儿帝国",
+      "title": "皇帝",
+      "reign": "1628—1658",
+      "capital_1632": "阿格拉",
+      "later_change": "1648迁往新建的沙贾汗纳巴德",
+      "1632_context": "新君主巩固帝国权力，南方德干局势持续变化",
+      "sources": [
+        "https://www.cambridge.org/core/books/abs/mughal-empire/shah-jahan-16281658/DD136646A76FA3C7C356A9B524A03C63"
+      ]
+    },
+    {
+      "id": "POL-GOLCONDA-ABDULLAH",
+      "person_id": "PER-ABDULLAH-QUTB-SHAH",
+      "polity": "戈尔康达库特布沙希苏丹国",
+      "title": "苏丹",
+      "reign": "1626—1672",
+      "capital_1632": "海得拉巴/戈尔康达政治中心",
+      "1632_context": "1635年与莫卧儿关系发生重要变化；此前不可套用保护国状态",
+      "sources": [
+        "https://www.islam.museum/en/person/abdullah-qutb-shah/",
+        "https://collections.lacma.org/object/224367"
+      ]
+    },
+    {
+      "id": "POL-KANDY-SENARAT",
+      "person_id": "PER-SENARAT-KANDY",
+      "polity": "康提王国",
+      "title": "国王",
+      "reign": "约1604/1627—1635（史料年代存在差异）",
+      "capital_1632": "康提/山地宫廷",
+      "1632_context": "与葡萄牙控制的沿海据点持续冲突，庇护来自沿海低地的部分穆斯林群体等政策可供外交剧情考据",
+      "sources": [
+        "https://www.kb.dk/e-mat/dod/130022081838-bw.pdf",
+        "https://sapri.lk/wp-content/uploads/2023/12/ALOKA-4-17th-Century-Kandy.pdf"
+      ]
+    }
+  ]
+}
