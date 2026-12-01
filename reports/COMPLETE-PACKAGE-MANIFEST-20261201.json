@@ -1,26 +1,58 @@
 {
   "package": "大航海1632完整项目资料包",
   "date": "2026-12-01",
-  "delivery": "three-volume ZIP package",
+  "delivery": "three-volume ZIP package + GitHub text/source archive",
   "volumes": [
     {
       "file": "大航海1632_完整项目资料包_20261201_分卷01_R47基线.zip",
       "size_bytes": 173283802,
       "sha256": "4edba70f9262871afdfed0f03412cbf267a3790fa7185cd07a6494a822681d7c",
-      "contents": "R47 full offline demo rollback baseline"
+      "github_binary_uploaded": false,
+      "reason": "GitHub regular Git 100 MB per-file limit; no binary release/LFS upload action exposed in this session."
     },
     {
       "file": "大航海1632_完整项目资料包_20261201_分卷02_R48候选.zip",
       "size_bytes": 173470160,
       "sha256": "ac1dfe8eea96ef538766dc7930e075c24ca544bbff4c5c261175bdb90a6a4f35",
-      "contents": "R48 full candidate demo with alcohol insight and wine batch business"
+      "github_binary_uploaded": false,
+      "reason": "GitHub regular Git 100 MB per-file limit; no binary release/LFS upload action exposed in this session."
     },
     {
       "file": "大航海1632_完整项目资料包_20261201_分卷03_历史策划美术小说.zip",
       "size_bytes": 59726322,
       "sha256": "88e0af6b642d37b2347ade1d08ee692c282459a6e4c29de17675440d3ffb0360",
-      "contents": "300-port roster, HIST-R044/R046/R049/R050/R051, 240 civilization assignments, planning Word V3.2 R38, art packs R45-R47, novel REWRITE-R001-R003, archived NOVEL-R007, reports, source increments and checksums"
+      "github_binary_uploaded": false,
+      "reason": "Below 100 MB but this session's GitHub connector has text Contents/Git Data APIs only and no binary file or release asset upload operation."
     }
+  ],
+  "full_archive": {
+    "file": "大航海1632_完整项目资料包_20261201.zip",
+    "size_bytes": 406300524,
+    "sha256": "bb16982a7620b9f9f40cc56f22e4c88f4df0d75df273be3c57aba5b80afb3d74",
+    "github_binary_uploaded": false,
+    "reason": "Full archive not uploaded as a binary; see three-volume checksums and source artifacts committed to main."
+  },
+  "github_binary_status": "NOT_UPLOADED_AS_BINARY",
+  "github_binary_note": "GitHub main contains the archive manifest, checksums, source diffs, R48 code/tests, HIST-R051 data, and REWRITE-R003 novel. The ZIP binaries themselves remain in the ChatGPT file workspace; no binary release/LFS upload endpoint is available through the connected GitHub tools in this session. Do not treat a manifest or source snapshot as the ZIP archive.",
+  "source_artifacts_pushed": [
+    "docs/history/HIST-R051-ledger.json",
+    "docs/history/HIST-R051-research-booklet.md",
+    "docs/history/HIST-R051-summary.json",
+    "docs/history/WORLD-GOODS-R051.json",
+    "docs/history/WORLD-PEOPLE-R051.json",
+    "docs/history/WORLD-RULERS-R051.json",
+    "docs/history/WORLD-TREASURES-R051.json",
+    "docs/novel/rewrite/CUMULATIVE.txt",
+    "docs/novel/rewrite/CONTINUITY.md",
+    "docs/novel/rewrite/INDEX.md",
+    "docs/novel/rewrite/MANIFEST.json",
+    "docs/novel/rewrite/REWRITE-R003-ch07-09.txt",
+    "reports/R48-report.md",
+    "reports/R48_TEST_RESULTS.txt",
+    "snapshots/R48/R48_R47_GAME_DIFF.patch",
+    "snapshots/R48/industry-insight.js",
+    "snapshots/R48/wine-market.js",
+    "snapshots/R48/industry-insight-test.cjs"
   ],
   "game_status": "R47 is the verified baseline; R48 is a candidate, not yet human-tested or release-approved.",
   "history_status": "HIST-R051: 86 of 300 ports have research records (28.7%); six new ports are preliminary research, not final dossiers.",
