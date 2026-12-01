@@ -1,0 +1,317 @@
+{
+  "version": "HIST-R052",
+  "base": "HIST-R051",
+  "ports": [
+    {
+      "id": "GOA",
+      "port_name": "果阿（旧果阿／Velha Goa）",
+      "polity_1632": "葡萄牙Estado da Índia的亚洲行政与教会权力中心；1632年总督/副王为D. Miguel de Noronha，第四代Linhares伯爵（1629—1635）。",
+      "geography_1632": "曼多维河河口与河湾港区；旧城沿河展开，东方是旧穆斯林堡垒/王室堡区，西侧为船厂和河岸码头；1530年葡萄牙印度首府由科钦迁至果阿后，城市沿原城墙向外扩展。游戏海图必须呈现河湾、内港和沿河城市，不可画成开放海岸上的孤立城堡。",
+      "urban_form_1632": "Rua Direita为商贸主轴，珠宝匠、金匠、商人及手工业者沿街聚集；总督与教会权力空间相邻。葡萄牙城市精英的私人贸易财富用于修建教堂、学院、医院及公共机构。17世纪初疾病与荷英竞争促使部分葡萄牙居民迁往帝国边缘，非葡萄牙商人与银行家（包括萨拉斯瓦特婆罗门）在商业中日益重要。",
+      "trade_1632": "果阿是Estado da Índia的行政、军事、宗教中心，也是葡萄牙远洋航线与亚洲内部贸易枢纽；当地存在王室大型船厂Ribeira Grande，兼有造船、维修、军需、铸炮及造币功能。不得把所有印度洋贸易写成葡萄牙独占，亚洲商人和地方政权仍是网络主体。",
+      "communities": "葡萄牙王室官员、天主教教会团体、casados（在亚洲定居并经营私贸的葡萄牙人及其家庭）、萨拉斯瓦特婆罗门商人与银行家、印度本地商人、船匠和河港劳工。不同群体权力并不平等。",
+      "landmarks_1632": [
+        {
+          "name": "仁慈耶稣大教堂（Bom Jesus）",
+          "date": "1594奠基，1605完工",
+          "status": "1632已存在；以早期巴洛克立面和黑色玄武岩细部呈现，不加后世增建。"
+        },
+        {
+          "name": "圣加大利纳主教座堂（Sé Cathedral）",
+          "date": "1562开工，1619主体大致完成；1640祝圣，主祭坛1652完成",
+          "status": "1632仍未祝圣，祭坛未全部完成；必须呈现未完成阶段，不得提前加入1652年形态。"
+        },
+        {
+          "name": "Rua Direita商街",
+          "date": "16世纪后期形成城市商业核心",
+          "status": "Rua Direita沿线有商人、交易者、工匠及马匹/奴隶交易设施；它是城内商业轴线，不是现代旅游街景。"
+        },
+        {
+          "name": "Ribeira Grande王室船厂",
+          "date": "16世纪已运作，1530年已有造船活动",
+          "status": "Ribeira Grande/Ribeira das Naus综合区包括造船、维修、军械库、铸炮、铸币和海军仓储；本地工匠在16世纪已掌握欧洲船型技术，1530已有造船活动。不得画成现代干船坞。"
+        }
+      ],
+      "historical_episode": "果阿的繁华不只是教堂和王室权力：casados通过亚洲内部贸易积累财富，城市建筑将商业财富转化为政治与宗教形象；17世纪的疾病、荷兰与英国海上压力又推动人口和商业重心变化。",
+      "local_story_or_seafaring_custom": "葡萄牙Carreira da Índia远洋船队由果阿作为欧洲—亚洲航线的重要集结/出发节点，使用年度大型naus/carracks船队；船队受季风和航路风险制约。Ribeira Grande承担造船、修船、火炮铸造、造币和船材装备。游戏可表现季风窗口、船队集结和维修账务，不编造未经证实的节庆仪式。",
+      "folklore_status": "尚未找到可直接对应1632年果阿港市的可靠民间传说文本；神迹、圣遗物奇闻不作为可证史实。后续需查Goa Archives葡萄牙文档案及教会记录。",
+      "quest": "《河口船厂的两本账》：玩家比较王室船厂账与私人商人账，发现同一批木材、火炮和工匠工钱在两套体系中重复登记；任务不预设腐败结论，让玩家追查。",
+      "scene": "河湾内港、Rua Direita商街、教会广场、船厂和仓库分区；室内宫廷/教会空间全部使用独立原画，室外街道、河岸和船厂用3D。",
+      "cautions": [
+        "1632年Se Cathedral尚未祝圣，主祭坛到1652才完工。",
+        "不得把17世纪后期果阿人口和建筑状态提前。",
+        "避免把本地商人与银行家全部画成葡萄牙人。"
+      ],
+      "sources": [
+        "https://academic.oup.com/edited-volume/61799/chapter-abstract/546320027",
+        "https://dokumen.pub/twilight-of-the-pepper-empire-portuguese-trade-in-southwest-india-in-the-early-seventeenth-century-0674914295.html",
+        "https://eve.fcsh.unl.pt/index.php/en/lists/india-governors-and-vice-roys-1505-1821",
+        "https://hpip.org/en/heritage/details/1530",
+        "https://journals.sagepub.com/doi/abs/10.1177/025764300902500102",
+        "https://journals.sagepub.com/doi/full/10.1177/08438714241272548",
+        "https://whc.unesco.org/en/list/234",
+        "https://www.goa.gov.in/places/basilica-church-for-churches/",
+        "https://www.goa.gov.in/places/se-cathedral-churche/"
+      ]
+    },
+    {
+      "id": "SURAT",
+      "port_name": "苏拉特（Surat）—斯瓦利外锚地（Swally）",
+      "polity_1632": "莫卧儿帝国古吉拉特辖区；苏拉特总督由皇帝政府任命。英国东印度公司1613年获准设商馆，荷兰商人也在当地经营；欧洲商馆依赖莫卧儿官员许可，不拥有主权。",
+      "geography_1632": "塔普蒂河下游与阿拉伯海口；苏拉特城与外海斯瓦利锚地构成双节点港口。莫卧儿方面限制欧洲大型船直接驶入塔普蒂河，船舶在斯瓦利锚泊，再经陆路及小船转运。",
+      "urban_form_1632": "城堡/城墙、河岸商区、集市、商馆、仓库与外锚地构成港市系统。斯瓦利有欧洲商人仓库和水手居所，也有防卫设施；大型远洋船不能不顾吃水直接进入浅河。",
+      "trade_1632": "苏拉特是莫卧儿帝国西海岸最重要的远洋贸易港之一，输出古吉拉特棉布、靛蓝及多种亚洲货物；商人、银行家、掮客和经纪人连接内陆产地、红海、波斯湾与东南亚。1612年斯瓦利海战后英国势力上升，但不能把欧洲公司写成市场唯一买家。",
+      "communities": "古吉拉特印度商人、Banias、帕西人、耆那教徒、穆斯林（逊尼、什叶及伊斯玛仪派）、波斯、亚美尼亚、土耳其与中亚商人；英国、荷兰及其他欧洲公司职员只是众多参与者之一。",
+      "landmarks_1632": [
+        {
+          "name": "苏拉特堡",
+          "date": "约1540—1546年修建",
+          "status": "1632已存在，体现莫卧儿地方行政与防御；不要使用现代修复外观。"
+        },
+        {
+          "name": "塔普蒂河口",
+          "date": "自然地理",
+          "status": "河流、潮汐、浅滩决定港口转运。"
+        },
+        {
+          "name": "斯瓦利外锚地",
+          "date": "17世纪初成为欧洲公司船舶主要锚泊地",
+          "status": "斯瓦利是苏拉特的外锚地，主要供欧洲公司船只锚泊；莫卧儿朝廷限制欧洲船进入塔普蒂河，货物在苏拉特与斯瓦利之间经陆路和水路转运。"
+        },
+        {
+          "name": "英国东印度公司商馆",
+          "date": "1613年获准设立",
+          "status": "商馆是租赁/获准贸易的商业设施，不是主权堡垒。"
+        }
+      ],
+      "historical_episode": "1612年英国舰队在斯瓦利海战中击退葡萄牙舰队，随后莫卧儿地方官员引导英国船只使用斯瓦利锚地；这一过程展示欧洲公司必须与莫卧儿官府和本地商人协商才能经营。",
+      "local_story_or_seafaring_custom": "典型航运流程是远洋船在斯瓦利外锚泊，再通过陆路和小船把货物运至苏拉特；关税征收与锚地管辖曾发生争议，苏拉特总督后来强化管理。可做潮汐、吃水、转运批次和关税手续玩法。",
+      "folklore_status": "未核实可直接定位到1632年苏拉特港市的民间传说；以有档案支持的外锚地转运、商人谈判、季风航期作为本轮风物，不杜撰节庆。",
+      "quest": "《斯瓦利外锚地》：玩家安排远洋船锚泊、雇本地舵手与驳船、分批转运靛蓝和棉布，比较等待潮水、仓租、关税与货损风险。",
+      "scene": "苏拉特城与斯瓦利外锚地必须在同一港口地图中表现为相隔的两个节点；河口浅滩、外锚船群、驳船、城堡、商馆与市集。",
+      "cautions": [
+        "不让大型远洋船直接穿过塔普蒂河口浅滩。",
+        "1634年沙贾汗对靛蓝贸易的专卖尝试是未来事件；1632年只能出现产地竞争、价格波动与商人议价，不能提前触发。",
+        "不要把商馆做成英国殖民城堡。"
+      ],
+      "sources": [
+        "https://academic.oup.com/edited-volume/61799/chapter-abstract/546326282",
+        "https://doi.org/10.1080/03086534.2024.2370638",
+        "https://ignca.gov.in/Asi_data/66267.pdf",
+        "https://www.degruyterbrill.com/document/doi/10.1515/9789048533381-008/html",
+        "https://www.jstage.jst.go.jp/article/jjasas/2017/29/2017_33/_article/-char/en",
+        "https://www.smc.gov.in/TheCity/SuratFort"
+      ]
+    },
+    {
+      "id": "COCHIN",
+      "port_name": "科钦（Cochin／Kochi）",
+      "polity_1632": "科钦王国与葡萄牙Estado da Índia之间的盟约关系并存；葡萄牙控制的下科钦与本地王权城市并非同一政治空间。1663年荷兰征服尚未发生。",
+      "geography_1632": "马拉巴尔海岸的泻湖、岛屿、水道和内河网络；上科钦位于岛屿水道上游，葡萄牙下科钦沿水道下游，外海入口受沙洲/浅滩影响，大型船舶需在外侧谨慎锚泊。",
+      "urban_form_1632": "本地王室城镇、葡萄牙城堡/商馆区、教堂、海关、集市、胡椒仓库和船厂并存。马坦切里宫是葡萄牙人在1555年前后建造并赠予科钦王室的宫殿，属于本地王权空间，不能误做成葡萄牙总督府。",
+      "trade_1632": "胡椒仍是关键货物，但贸易网络并非葡萄牙垄断。casados与本地商人、圣多默基督徒种植者、穆斯林商人和孟加拉、科罗曼德尔、马六甲、锡兰及波斯湾网络互相联系。1630年代孟加拉—科钦贸易仍有约每年40,000 xerafins的研究估算；1632年莫卧儿军队攻取葡萄牙据点Hugli后，这条通路几近中断，时间触发必须放在事件发生之后。",
+      "communities": "科钦王室及其官员、葡萄牙casados、当地纳亚尔群体、圣多默基督徒、犹太社群、穆斯林海商、胡椒种植者、木匠和船匠。不同社群的宗教与商业关系复杂，不能简化为欧洲人与印度人二分。",
+      "landmarks_1632": [
+        {
+          "name": "圣方济各教堂（原圣安东尼教堂）",
+          "date": "1503年木构教堂；1516年重建并改奉圣安东尼",
+          "status": "1632仍是葡萄牙时期形态；达·伽马1524年曾葬于此，其遗骸约14年后运回葡萄牙。"
+        },
+        {
+          "name": "马坦切里宫",
+          "date": "约1555年葡萄牙人建造并赠予科钦王室",
+          "status": "1632应呈现传统Kerala四合院式建筑与王室神庙；不得出现1663年以后荷兰修缮和后期装饰。"
+        },
+        {
+          "name": "上科钦与下科钦",
+          "date": "16—17世纪形成双城格局",
+          "status": "两地相隔水道，保留本地王权区与葡萄牙行政/商业区差异。"
+        },
+        {
+          "name": "胡椒仓库与木船作坊",
+          "date": "17世纪初已存在",
+          "status": "17世纪初可表现本地/葡萄牙船匠、小型沿岸船与修船作业；VOC在科钦建立自己的船厂是1663年征服之后，不得提前出现VOC船厂。"
+        }
+      ],
+      "historical_episode": "葡萄牙私人商人casados曾通过与本地商人、种植者合作，形成跨印度洋网络；1600年后荷英竞争、宗教冲突与商人迁徙使科钦贸易承压。1630年代它仍与孟加拉保持重要商业联系，但1632年Hugli失守后这一通路受重创。",
+      "local_story_or_seafaring_custom": "科钦的胡椒运输依赖河道与沿岸小船，把内陆种植区的货物集到港口，再装入远洋船。1627年葡萄牙方面与科钦casado Andre Simoes订约，每年派一艘naveta运胡椒至葡萄牙，约定至少2000 quintals；1628和1630已有船抵里斯本。",
+      "folklore_status": "本轮找到的是港市、宗教社群与贸易习俗证据，尚未核实可直接作为1632年科钦民间传说的文本；巴伽瓦蒂女神崇拜可作为后续田野与寺庙史研究线索，不把现代仪式直接搬回1632。",
+      "quest": "《胡椒、木材与两座城》：玩家分别与本地王室供货人、葡萄牙商馆和圣多默基督徒种植者谈判，选择哪一条水道、谁做保、谁承担货损。",
+      "scene": "河口沙洲、岛屿水道、上科钦本地城镇、下科钦葡萄牙区、木船修造点和胡椒仓库；所有宫廷室内用原画，外部水网与城市用3D。",
+      "cautions": [
+        "不得提前出现1663年荷兰征服与VOC船厂。",
+        "不得把1663年后荷兰修缮后的马坦切里宫外观当作1632年原貌。",
+        "Hugli于1632年被莫卧儿攻取，需依游戏具体月份决定事件是否已发生。",
+        "本轮关于科钦船厂的证据仅支持葡萄牙/本地造船传统；VOC专属船厂明确从1663年后才出现。"
+      ],
+      "sources": [
+        "https://dokumen.pub/twilight-of-the-pepper-empire-portuguese-trade-in-southwest-india-in-the-early-seventeenth-century-0674914295.html",
+        "https://irgu.unigoa.ac.in/drs/bitstream/handle/unigoa/1286/Proc_Indian_Hist_Congress_2001_385.pdf?isAllowed=y&sequence=1",
+        "https://journals.sagepub.com/doi/10.1177/0843871419860696",
+        "https://journals.sagepub.com/doi/full/10.1177/08438714241272548",
+        "https://www.keralatourism.org/kerala-article/2010/palace-mattancherry-kochi/44",
+        "https://www.keralatourism.org/kerala-article/2022/mattancherry-palace/1179",
+        "https://www.keralatourism.org/kochi/dutch-palace-mattancherry.php",
+        "https://www.keralatourism.org/kochi/st-francis-church.php"
+      ]
+    },
+    {
+      "id": "MALACCA",
+      "port_name": "马六甲（Melaka）",
+      "polity_1632": "葡萄牙控制的马六甲港城；马来苏丹王权并未因此在整个马来世界消失，柔佛、亚齐等政权持续影响海峡政治。1641年荷兰夺取马六甲是未来事件。",
+      "geography_1632": "马六甲海峡西侧马来半岛沿岸，港口依托河口、海峡航道与山丘堡区；港口价值主要来自控制印度洋—东南亚—东亚航线的节点位置，而非广阔腹地。",
+      "urban_form_1632": "A Famosa石堡、山丘炮台、城墙、葡萄牙教堂和行政设施与马来、华人、印度及其他商人社区共存。港城有多语言、多宗教、多种饮食与工艺，不能只做成欧洲堡垒。",
+      "trade_1632": "马六甲曾是东南亚最重要的转口港之一；葡萄牙时期仍连接印度洋、马来群岛、中国与日本贸易，但16—17世纪受到亚齐、柔佛、荷兰及其他商人网络挑战。胡椒、香料、棉布、丝织品、瓷器等构成重要货流，具体1632份额需逐项核。",
+      "communities": "马来商人与港民、葡萄牙官兵和casados、华商、古吉拉特商人、印度商人、穆斯林海商、海峡船员、翻译和工匠。",
+      "landmarks_1632": [
+        {
+          "name": "A Famosa／Porta de Santiago",
+          "date": "1511年葡萄牙征服后开始修建石堡，1512年前后已有堡垒",
+          "status": "1632仍是葡萄牙重要堡垒，完整防御体系应呈现；1641年荷兰接管尚未发生。"
+        },
+        {
+          "name": "圣保罗山与堡区",
+          "date": "16世纪葡萄牙时期形成",
+          "status": "作为高地观察海峡、城堡与宗教空间；不要把后期荷兰红屋等建筑放入。"
+        },
+        {
+          "name": "马六甲河口与商贸街区",
+          "date": "15世纪苏丹国及葡萄牙时期持续使用",
+          "status": "以河岸码头、商铺、翻译和多族群商人表现。"
+        }
+      ],
+      "historical_episode": "1629年亚齐苏丹Iskandar Muda发动大规模攻城，葡萄牙守军成功抵御，被视为一次重要军事胜利；这场围城可成为1632年城内仍在修补防御、审视航道威胁的背景。1640—1641年荷兰长期围城和夺城不得提前。",
+      "local_story_or_seafaring_custom": "海峡港市同时依赖大型远洋船与浅吃水沿岸船只。有关葡萄牙/区域商船在荷兰监视下采用小型桨帆船规避封锁的说法，目前仅列为研究线索，尚需以葡萄牙航海日志和荷兰VOC档案核对船型、航线与年代；在核实前不把它做成固定史实。",
+      "folklore_status": "《Sejarah Melayu／马来纪年》与Hang Tuah故事是重要文化材料，但不能把后世流传版本直接当作1632年码头口述原貌；鼠鹿建城传说需核查早期文本版本后再制作。",
+      "quest": "《海峡炮声未远》：玩家协助修复一段堡墙、护送胡椒货船穿过海峡，并在葡萄牙炮台、柔佛/亚齐商人和本地舵手之间选择航线与情报来源。",
+      "scene": "海峡主航道、河口、A Famosa山丘堡区、马来村落、商馆和多族群街市；3D外景需表现城堡对航道的控制，但不要把城内做成单一欧洲街区。",
+      "cautions": [
+        "1641年荷兰夺城、VOC徽章及荷兰时期建筑不得出现在1632。",
+        "1629年亚齐围城已结束，1632只能表现其余波，不要重演未来围城。",
+        "不把马来苏丹国、柔佛和亚齐政治关系简化成单一“马来阵营”。",
+        "小型桨帆船规避荷兰监视的做法尚属研究线索，未核实前不得写成1632年确定的固定制度。"
+      ],
+      "sources": [
+        "https://asianethnology.org/article/2116/download",
+        "https://doi.org/10.1080/13639811.2010.489374",
+        "https://visitmelaka.com.my/index.php/culture-heritagemenu/history",
+        "https://whc.unesco.org/en/list/1223",
+        "https://www.academia.edu/18527204/Share_and_Strife_The_Strait_of_Melaka_and_the_Portuguese_16th_and_17th_centuries_",
+        "https://www.cambridge.org/core/journals/journal-of-southeast-asian-history/article/abs/changes-in-the-pattern-of-malay-politics-1629c-1655/CB3135AA69F1D16CA968AE2D6469E4C7",
+        "https://www.cambridge.org/core/journals/journal-of-southeast-asian-history/article/abs/malacca-fort/F33096998DC31CFE70EE7023AC045998",
+        "https://www.unesco.org/en/memory-world/hikayat-hang-tuah"
+      ]
+    },
+    {
+      "id": "MANILA",
+      "port_name": "马尼拉（Manila）—甲米地（Cavite）",
+      "polity_1632": "西班牙菲律宾总督辖区；Juan Niño de Tabora自1626年6月29日起任总督，1632年7月22日去世后由王室审问院暂时代行，1633年新总督到任。",
+      "geography_1632": "马尼拉湾、帕西格河口、城墙内Intramuros、河对岸华人Parian聚居区和湾内甲米地船厂/军港共同组成港口系统；城市内河桥梁与湾内船厂是关键交通设施。",
+      "urban_form_1632": "城墙与Fort Santiago、圣奥古斯丁教堂、总督府/教会设施、帕西格河桥、华人Parian聚居区、河口码头和甲米地造船设施并存。Parian在1628年3月13日遭大火，约800栋木/尼帕房屋被毁，随后数月内大部分市场街区重建；1632不是未受灾的旧街区，也不是后世石砌商业区。",
+      "trade_1632": "马尼拉大帆船贸易连接亚洲与新西班牙：亚洲商人带来中国丝绸、瓷器、香料、象牙等，换取美洲白银；港口同时维系菲律宾群岛内部、东亚和东南亚贸易。不得把所有货物都说成中国货或把白银说成唯一货币。",
+      "communities": "西班牙官员与军人、奥古斯丁会等教会人士、菲律宾本地各族群商人与水手、华人Sangley商人和工匠、日本与其他亚洲商人、墨西哥及新西班牙船员。殖民统治下各群体地位和税役负担不同。",
+      "landmarks_1632": [
+        {
+          "name": "圣奥古斯丁教堂（Intramuros）",
+          "date": "1587年开始石造，1607年完工",
+          "status": "1632已存在；内部木雕唱诗席等可依据后续实物记录，但不得把1762年英军占领后的破坏提前。"
+        },
+        {
+          "name": "Fort Santiago／城墙",
+          "date": "16世纪末形成石砌防御体系",
+          "status": "表现17世纪早期城防，不引入后期现代化炮台。"
+        },
+        {
+          "name": "帕西格河桥",
+          "date": "Tabora任内完成，约1632年",
+          "status": "可作为城市交通节点，但需避免把后期桥梁形态误作原貌。"
+        },
+        {
+          "name": "甲米地船厂与军港",
+          "date": "17世纪初已有造船与舰队设施",
+          "status": "Tabora曾修缮防御并在Cavite兴建工程；按木船船厂和海军仓储呈现。"
+        },
+        {
+          "name": "Parian华人街区",
+          "date": "16世纪已形成，1628年遭火灾",
+          "status": "Parian在1628年3月13日大火中几乎全毁，数月后多数市场区重建；1632可呈现重建后的木/尼帕建筑、行会和市场，但不能把它做成1760年代石砌Alcaiceria。"
+        }
+      ],
+      "historical_episode": "Tabora在任期间组织舰队、修缮马尼拉城防、修建帕西格河桥并在甲米地兴建多项工程；他于1632年7月22日去世。玩家若在该日期之前到访可申请总督接见，之后应由临时行政机构处理政务。Parian于1628年大火后数月重建，商业生活恢复，但仍面临殖民隔离与火灾风险。",
+      "local_story_or_seafaring_custom": "大帆船远航前，船员和乘客常为航行安全祈祷，并在船上供奉圣像；1626年Tabora从Acapulco带来一尊木雕圣母像。其“和平与顺利航行”正式称号要到1653年才有公开法令，1632不能提前使用该称号。",
+      "folklore_status": "菲律宾本地口述传统丰富，但西班牙殖民时期记录常带偏见；本轮只收录可追溯的船上圣像习俗与城市火灾记录，不把19世纪汇编中的泛菲律宾民俗直接写成1632马尼拉港俗。",
+      "quest": "《帕西格河上的两种货单》：玩家协助华商、船厂和西班牙税务官核对一批丝绸、瓷器与白银的报关记录，决定如何处理漏报、仓储和船期。",
+      "scene": "湾内城墙、Fort Santiago、帕西格河、Parian、甲米地船厂必须空间关系正确；教堂、总督府和所有室内场景以原画呈现，城外湾岸和船厂用3D。",
+      "cautions": [
+        "Tabora于1632年7月22日去世，需做日期门槛。",
+        "圣母像正式称号“Paz y Buen Viaje”在1653年才由公开法令授予，1632只称木雕圣母像。",
+        "不要把后世马尼拉大教堂、后期城墙改造和现代港口设施提前。"
+      ],
+      "sources": [
+        "https://dev.gutenberg.org/cache/epub/39010/pg39010-images.html",
+        "https://epa.culturalcenter.gov.ph/3/82/2248/",
+        "https://journals.sagepub.com/doi/abs/10.1177/00961442211029249",
+        "https://journals.upd.edu.ph/index.php/pssr/article/download/4046/7733/",
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-san-agustin-2/",
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/nuestra-senora-de-la-paz-y-buen-viaje/",
+        "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815",
+        "https://www.nationalmuseum.gov.ph/2023/05/11/san-agustin-church/"
+      ]
+    },
+    {
+      "id": "BATAVIA",
+      "port_name": "巴达维亚（Batavia／今雅加达旧城）",
+      "polity_1632": "荷兰东印度公司（VOC）在爪哇的总部；城市于1619年在旧Jayakarta/Sunda Kelapa附近建立。Hendrik Brouwer于1632年9月接任总督，之前由Jacques Specx任职至1632年9月。",
+      "geography_1632": "芝利翁河（Ciliwung）河口的低平三角洲地带，受潮汐、淤积、洪水和沼泽影响；河流既是内陆通道，也是城市与港口的生命线。",
+      "urban_form_1632": "Kasteel Batavia城堡、早期VOC住宅与仓库为核心，城市主要沿芝利翁河东岸向南扩展，已有规整街块与围绕城堡的运河。1632年Hendrik Brouwer开始用珊瑚石修筑带棱堡的东侧城墙，替换1623年土墙及1628—1629围城后建造的临时土垒；城墙工程直到1645才完成，17世纪城镇规划到1650才完成。",
+      "trade_1632": "巴达维亚连接欧洲—亚洲远洋贸易、亚洲内部贸易、印尼群岛区域贸易以及爪哇沿海和内陆贸易。VOC运入白银并输出亚洲香料、胡椒等；城内有欧洲、华人、阿拉伯、印度和本地社群，贸易控制伴随军事力量和强制劳动制度。",
+      "communities": "VOC官员和士兵、荷兰及欧亚混血居民、华人商人和工匠、爪哇及群岛船户、马尔迪克人、印度与阿拉伯商人、被奴役劳动者。城市空间存在强烈等级和隔离，不应做成平等融合的乌托邦。",
+      "landmarks_1632": [
+        {
+          "name": "Kasteel Batavia",
+          "date": "1619年后建立并持续扩建",
+          "status": "1632为城堡与VOC权力中心，需按早期扩建阶段表现。"
+        },
+        {
+          "name": "芝利翁河与早期运河",
+          "date": "17世纪初已用于城市和港口交通",
+          "status": "1632只表现已有河道与早期水渠，不使用1645河道整治、城墙完成后的全套网格。"
+        },
+        {
+          "name": "VOC仓库与河岸装卸区",
+          "date": "1619年后逐步形成",
+          "status": "仓库主要集中在城堡与河岸附近，避免把1650年后大型城镇布局提前。"
+        },
+        {
+          "name": "Onrust修船岛",
+          "date": "17世纪初已有VOC船舶维修活动",
+          "status": "Onrust自1614/1615年起是VOC船舶维修点；1628—1629围城期间设施遭破坏，专业航运史研究指出1629年已无法使用。1632是否已恢复、恢复到何种程度仍待当年档案核查，不能默认其为成熟大型船厂。"
+        }
+      ],
+      "historical_episode": "1628和1629年马塔兰军队两次围攻巴达维亚，城外聚落、堡垒设施和Onrust船舶维修设施受冲击；专业航运史研究指出1629年Onrust维修设施再度无法使用。1632年Brouwer接任后启动东侧珊瑚石城墙与棱堡工程。玩家应看到战后修复、施工和未完成城市，而非1650年完整矩形城。",
+      "local_story_or_seafaring_custom": "巴达维亚港口由VOC远洋船、群岛本地帆船和河道运输共同组成。Onrust早期承担船舶倾侧清理船底、修补船壳和重新捻缝等维修；但其设施在1629年围城期间受损，1632是否复工须查档案。城内的河流和早期运河承担运输与防御，1632仍处施工阶段。",
+      "folklore_status": "尚未找到可直接定位于1632年巴达维亚港区的可靠民间传说文本；本轮以1628—1629围城记忆、河口水文和多族群港市生活作为可证故事线。",
+      "quest": "《两张尚未画完的城图》：玩家持有1619旧图和1632新图，需判断哪些运河、仓库、街区已建成，哪些仍在施工；地图不完整会造成货运和防守决策风险。",
+      "scene": "河口、城堡、早期仓库、东岸街块、沼泽和城外聚落；1632场景必须留出施工空地和战后修复痕迹。室内全部使用原画，外部城市和船只用3D。",
+      "cautions": [
+        "完整西侧城墙于1645年完成，17世纪城镇规划到1650年完成；1632只可表现正在施工的东侧城墙和早期东岸街区。",
+        "Onrust船舶维修设施在1629年围城后被报告为无法使用，1632复工状态未明，不得直接画成成熟大型船厂。",
+        "不要出现1707年后Stadhuis（市政厅）形态或后世完整运河城。",
+        "表现VOC贸易和多族群社会时，必须同时呈现奴役、等级和强制贸易，不可浪漫化殖民统治。"
+      ],
+      "sources": [
+        "https://jhna.org/articles/dutch-batavia-exposing-hierarchy-dutch-colonial-city/",
+        "https://whc.unesco.org/en/tentativelists/6010/",
+        "https://www.atlasofmutualheritage.nl/page/9475/batavia-city-wall-of",
+        "https://www.atlasofmutualheritage.nl/page/9477/onrust-fort-eiland",
+        "https://www.batavialand.nl/en/zien-en-doen/het-schip-batavia/geschiedenis-van-de-17e-eeuwse-batavia/",
+        "https://www.cambridge.org/core/journals/international-review-of-social-history/article/labouring-transformations-of-amphibious-monsters-exploring-early-modern-globalization-diversity-and-shifting-clusters-of-labour-relations-in-the-context-of-the-dutch-east-india-company-16001800/6D2A9DF44C70C44B1AA6BFB773AFF7E2",
+        "https://www.jhna.org/articles/dutch-batavia-exposing-hierarchy-dutch-colonial-city/",
+        "https://www.vocsite.nl/geschiedenis/biografie/411/",
+        "https://www.vocsite.nl/geschiedenis/biografie/49/",
+        "https://www.vocsite.nl/geschiedenis/handelsposten/onrust/"
+      ]
+    }
+  ],
+  "method": "Only dated, sourced facts are treated as verified; local folklore gaps are explicitly preserved. No modern/post-1632 architecture is backdated."
+}
