@@ -1,0 +1,20 @@
+{
+  "version": "HIST-R051",
+  "base": "HIST-R050",
+  "ports_added": 6,
+  "records_total": 86,
+  "catalog": 300,
+  "coverage_percent": 28.7,
+  "verified_local_legends_added": 0,
+  "story_candidates_added": 6,
+  "landmark_candidates_added": 12,
+  "world_goods_added": 7,
+  "people_added": 4,
+  "ruler_records_added": 3,
+  "treasure_candidates_added": 6,
+  "limitations": [
+    "本轮为初核，不计详核",
+    "没有足够1632限定证据的民间传说/船歌均标待考",
+    "大型游戏工程与正式美术未随本研究分册修改"
+  ]
+}
