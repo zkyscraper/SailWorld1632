@@ -80,9 +80,28 @@ try {
 
     Write-Host '== 6/6 校验Git LFS对象 ==' -ForegroundColor Cyan
     & git lfs fsck --objects
-    if ($LASTEXITCODE -ne 0) { throw 'Git LFS对象校验失败。' }
+    if ($LASTEXITCODE -ne 0) { throw '本地Git LFS对象校验失败。' }
     & git lfs ls-files
-    Write-Host '完成：三个ZIP已通过本地SHA256校验，并推送至GitHub main的Git LFS。' -ForegroundColor Green
+
+    Write-Host '执行独立克隆回读，验证GitHub远端LFS对象确实可下载……' -ForegroundColor Cyan
+    $VerifyDir = Join-Path $env:TEMP ('SailWorld1632-LFS-Verify-' + [guid]::NewGuid().ToString('N'))
+    try {
+        & git clone --depth 1 $RepoUrl $VerifyDir
+        if ($LASTEXITCODE -ne 0) { throw '独立验证克隆失败。' }
+        & git -C $VerifyDir lfs pull origin main
+        if ($LASTEXITCODE -ne 0) { throw '从GitHub回读LFS对象失败。' }
+        foreach ($Archive in $Archives) {
+            $RemoteCopy = Join-Path $VerifyDir ('archives/2026-12-01/binary/' + $Archive.Name)
+            if (-not (Test-Path -LiteralPath $RemoteCopy -PathType Leaf)) { throw "GitHub回读缺少文件：$($Archive.Name)" }
+            $RemoteHash = (Get-FileHash -LiteralPath $RemoteCopy -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($RemoteHash -ne $Archive.SHA256) { throw "GitHub回读SHA256不匹配：$($Archive.Name)" }
+            Write-Host "REMOTE OK  $($Archive.Name)  $RemoteHash" -ForegroundColor Green
+        }
+    }
+    finally {
+        if (Test-Path $VerifyDir) { Remove-Item -LiteralPath $VerifyDir -Recurse -Force }
+    }
+    Write-Host '完成：三个ZIP已通过本地SHA256校验、推送至GitHub main的Git LFS，并从远端独立克隆回读校验。' -ForegroundColor Green
     Write-Host '远端目录：archives/2026-12-01/binary/'
 }
 finally {
