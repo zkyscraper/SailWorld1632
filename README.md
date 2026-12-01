@@ -56,3 +56,9 @@ GitHub main备份源码、研究数据、测试和小说正文；大型完整DEM
 - [完整存档目录](archives/2026-12-01/R004-R052-R48.1/README.md)
 
 **二进制状态：**三个ZIP尚未上传为Git LFS对象。main分支已同步文本/源码/测试/台账；请使用分卷03中的Windows脚本上传后，从远端独立克隆回读并比对SHA256，方可标记完整备份。
+## 小说连载最新基线（2026-12-01 · REWRITE-R005）
+- 正典累计第1—15章，累计33,497个非空白字符；本轮第13—15章分别3,870、4,093、4,390字，均达到每章约4,000字的新标准（3,500—4,500范围）。
+- 最新全文：`docs/novel/rewrite/CUMULATIVE.txt`；分章：`ch0013.txt`—`ch0015.txt`；批次稿：`REWRITE-R005-ch13-15.txt`。
+- 接续台账：`docs/novel/rewrite/CONTINUITY.md`；索引与校验：`INDEX.md`、`MANIFEST.json`、`SHA256SUMS-R005.txt`。
+- 下一轮：REWRITE-R006，第16—18章；每章约4,000字，每轮三章。旧NOVEL-R007继续单独封存，不得混入。
+- 本轮新稿待用户审阅，不视为用户定稿。
