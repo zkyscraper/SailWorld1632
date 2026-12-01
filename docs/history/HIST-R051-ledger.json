@@ -997,8 +997,7 @@
         "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202508/t20250801_6985393.htm"
       ],
       "source_evidence": [
-        {
-          "url": "https://crlhd.xmu.edu.cn/info/1037/76202.htm",
+        {          "url": "https://crlhd.xmu.edu.cn/info/1037/76202.htm",
           "support": "置县、开海、1593督饷馆与海商呈文",
           "confidence": "高"
         },
@@ -1997,8 +1996,7 @@
       "story": "从马尼拉返航的tornavuelta及跨陆转运为有据航运惯例；具体1632船期、集市规则待核。",
       "story_status": "航运实践初核；地方传说未核",
       "landmark_candidates": "圣迭戈堡历史址（早期形态待核）；阿卡普尔科湾",
-      "trade_npc_candidates": "丝绸、瓷器、银；货栈、骡队转运；墨西哥商人、菲律宾水手、搬运工。",
-      "environment_spec": "到船时商贸集中，平日聚落规模待查；不同语言的商人和船员共处。",
+      "trade_npc_candidates": "丝绸、瓷器、银；货栈、骡队转运；墨西哥商人、菲律宾水手、搬运工。",      "environment_spec": "到船时商贸集中，平日聚落规模待查；不同语言的商人和船员共处。",
       "original_game_quest": "《两只瓷碗》：追查同批亚洲货物的不同去向。",
       "exclusions": "不直接使用现存五角堡外形；早期堡具体始建与重建年代另核。",
       "sources": [
@@ -2997,8 +2995,7 @@
       "culture_research_id": null,
       "status": "待研究",
       "implemented": false
-    },
-    {
+    },    {
       "port_id": "YANGJIANG",
       "port_name": "阳江",
       "culture_research_id": null,
@@ -3997,8 +3994,7 @@
       "port_name": "赫尔",
       "culture_research_id": null,
       "status": "待研究",
-      "implemented": false
-    },
+      "implemented": false    },
     {
       "port_id": "NEWCASTLE",
       "port_name": "纽卡斯尔",
