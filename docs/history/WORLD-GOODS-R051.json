@@ -1,0 +1,113 @@
+{
+  "version": "WORLD-GOODS-R051",
+  "base": "首次建立；关联HIST-R051六港初核",
+  "items": [
+    {
+      "id": "GOODS-MALABAR-PEPPER",
+      "name": "马拉巴尔胡椒",
+      "origin": "印度西南马拉巴尔沿岸",
+      "1632_distribution": "卡利卡特及马拉巴尔港群；经商人网络转运至古吉拉特、红海、波斯湾及东南亚，具体份额待核",
+      "trade_ports": [
+        "CALICUT",
+        "CAMBAY",
+        "MASULIPATNAM"
+      ],
+      "impact": "香料贸易的重要高价值商品，推动沿岸商人、港口税收及跨海信用网络",
+      "caution": "不得把1663年VOC在马拉巴尔扩张后的垄断企图提前；不把胡椒贸易写成欧洲公司独占",
+      "sources": [
+        "https://journals.sagepub.com/doi/10.1177/08438714241272506",
+        "https://kozhikode.nic.in/en/about-district/history/"
+      ]
+    },
+    {
+      "id": "GOODS-CAMBAY-COTTON-SILK",
+      "name": "古吉拉特棉织物与丝织物",
+      "origin": "古吉拉特多地生产，坎贝为贸易与制造网络节点之一",
+      "1632_distribution": "坎贝、苏拉特及古吉拉特内陆市场；向波斯湾、红海及印度洋其他港口流通",
+      "trade_ports": [
+        "CAMBAY"
+      ],
+      "impact": "连接内陆织造、商人资本、港口转运与远程消费市场",
+      "caution": "不可把所有古吉拉特织物都认作坎贝本地制造；具体织造地和出口比例待核",
+      "sources": [
+        "https://academic.oup.com/book/32336/chapter-abstract/268583559",
+        "https://ignca.gov.in/Asi_data/17325.pdf"
+      ]
+    },
+    {
+      "id": "GOODS-CAMBAY-AGATE-CARNELIAN",
+      "name": "坎贝玛瑙与红玉髓珠饰",
+      "origin": "古吉拉特坎贝工艺网络；原石产地、加工地和贸易港需分别记录",
+      "1632_distribution": "坎贝工艺与贸易网络，具体远销线路需逐条核验",
+      "trade_ports": [
+        "CAMBAY"
+      ],
+      "impact": "体现半宝石加工、手工业专业化和远程奢侈品消费",
+      "caution": "不将所有红玉髓原石产地归为坎贝；当前记录为工艺/贸易线索，具体作坊与商号待核",
+      "sources": [
+        "https://ignca.gov.in/Asi_data/17325.pdf",
+        "https://academic.oup.com/book/32336/chapter-abstract/268583559"
+      ]
+    },
+    {
+      "id": "GOODS-COROMANDEL-PAINTED-COTTON",
+      "name": "科罗曼德尔印花与染色棉布",
+      "origin": "印度东南海岸多个织造、印染中心；马苏利帕特南为贸易枢纽之一",
+      "1632_distribution": "马苏利帕特南及北科罗曼德尔港群，流通孟加拉湾、东南亚和更远市场",
+      "trade_ports": [
+        "MASULIPATNAM"
+      ],
+      "impact": "使织造、染色、商人信用与跨文化消费连接；可形成布匹等级、样布与交货争议玩法",
+      "caution": "不要把后世欧洲称谓和现代工艺标准直接套用；织造地、染料和图案地域差异待细分",
+      "sources": [
+        "https://www.cambridge.org/core/journals/modern-asian-studies/article/persians-pilgrims-and-portuguese-the-travails-of-masulipatnam-shipping-in-the-western-indian-ocean-15901665/BF0FEC112B138DFB6A5A8E50FF5B0B71",
+        "https://iias.asia/the-newsletter/article/european-private-trade-masulipatnam-intercultural-dynamics-pre-modern"
+      ]
+    },
+    {
+      "id": "GOODS-CEYLON-CINNAMON",
+      "name": "锡兰肉桂",
+      "origin": "锡兰西南沿海及其内陆采集/生产网络",
+      "1632_distribution": "葡萄牙控制的沿海据点及其贸易网络；康提王国与沿海之间存在政治和供应冲突",
+      "trade_ports": [
+        "COLOMBO"
+      ],
+      "impact": "高价值香料，涉及采集劳动、地方权力、海关和军政控制",
+      "caution": "不能将全岛肉桂生产写成葡萄牙直接种植；必须表现本地劳工与内陆政治关系",
+      "sources": [
+        "https://eve.fcsh.unl.pt/en/places/city-colombo",
+        "https://hpip.org/en/Contents/Place/501"
+      ]
+    },
+    {
+      "id": "GOODS-ROTTERDAM-HERRING",
+      "name": "荷兰鲱鱼与腌制鱼货",
+      "origin": "北海渔业及荷兰沿岸加工网络",
+      "1632_distribution": "鹿特丹本地与莱茵—马斯河内河市场，并可参与区域转运",
+      "trade_ports": [
+        "ROTTERDAM"
+      ],
+      "impact": "推动渔业、盐、木桶、船舶、仓储和河运等配套产业",
+      "caution": "不将鹿特丹描述为当时欧洲最大港；远洋通道受港口淤积和内河转运条件制约",
+      "sources": [
+        "https://portusonline.org/rotterdam-a-historical-perspective-for-the-future/",
+        "https://stadsarchief.rotterdam.nl/en/rotterdam-en"
+      ]
+    },
+    {
+      "id": "GOODS-HAMBURG-TRANSIT",
+      "name": "汉堡跨区域转口货群（糖、烟草、盐、铁、皮革、葡萄干）",
+      "origin": "多源商品；须分别标注美洲、伊比利亚、波罗的海及欧洲内陆产地，不归为汉堡本地物产",
+      "1632_distribution": "汉堡连接北海、波罗的海、伊比利亚和地中海市场",
+      "trade_ports": [
+        "HAMBURG"
+      ],
+      "impact": "体现迁徙商人、仓储、信用、关税与跨区域市场的组合",
+      "caution": "部分商品与殖民种植、奴役劳动和强制贸易有关，需呈现供应链代价；不能混淆本地生产与转口",
+      "sources": [
+        "https://academic.oup.com/reference/62416/reference-article-abstract/555931652",
+        "https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/rise-of-hamburg-as-a-global-marketplace-in-the-seventeenth-century-a-comparative-political-economy-perspective/68D721383C6326B5E7BA2B4F41D17E8D"
+      ]
+    }
+  ]
+}
