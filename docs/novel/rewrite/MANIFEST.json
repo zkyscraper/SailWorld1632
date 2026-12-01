@@ -1,107 +1,99 @@
 {
-  "version": "REWRITE-R003",
-  "chapters": [
-    {
-      "chapter": 7,
-      "title": "第七章　初五的船钱",
-      "non_whitespace_chars": 1378,
-      "file": "ch0007.txt"
-    },
-    {
-      "chapter": 8,
-      "title": "第八章　一笔没有落款的账",
-      "non_whitespace_chars": 1784,
-      "file": "ch0008.txt"
-    },
-    {
-      "chapter": 9,
-      "title": "第九章　海上的规矩",
-      "non_whitespace_chars": 2351,
-      "file": "ch0009.txt"
-    }
+  "version": "REWRITE-R004",
+  "date": "2026-12-01",
+  "base": "REWRITE-R003",
+  "chapters": 12,
+  "new_chapters": [
+    10,
+    11,
+    12
   ],
-  "round_chars": 5513,
-  "cumulative_non_whitespace_chars": 15286,
+  "new_non_whitespace_chars": 5858,
+  "cumulative_non_whitespace_chars": 21144,
+  "cumulative_bytes": 65379,
+  "next_chapter": 13,
+  "user_approved_final": false,
+  "legacy_archive": "NOVEL-R007 remains separate; never merge into rewrite canon.",
   "files": [
     {
       "name": "CONTINUITY.md",
-      "size_bytes": 3844,
-      "sha256": "10096cc8fc51967b4c352a27aaa03a3a0066c4ebb673363d71f3ffd4a6cac984"
+      "bytes": 4375,
+      "sha256": "50b7018961e2a472aef676afd43d852b3962e0878137778cce710cfb8e3c7482"
     },
     {
       "name": "CUMULATIVE.txt",
-      "size_bytes": 47306,
-      "sha256": "b58732ba701419dac8113149b556a1ffe47211c839938219d242c4048336f561"
+      "bytes": 65379,
+      "sha256": "a432486a04ce7849ff4fe93523e175dfd6db6a5f187b4a359e96a1fb6ea29caf"
     },
     {
       "name": "INDEX.md",
-      "size_bytes": 464,
-      "sha256": "d92715c88cdd2516f930df4abd03cc0390caae684f6313fbd8024afce4f88e4a"
+      "bytes": 963,
+      "sha256": "4c7c32ba7ce18b424faf7193e8c3095a91b361ec53dbdf7c82eefe0324d3d8af"
     },
     {
-      "name": "MANIFEST.json",
-      "size_bytes": 2051,
-      "sha256": "680c0f13b9231e27305f9718f5de5c062856ec5dc27f7c0afdc3d035087f8e94"
-    },
-    {
-      "name": "REWRITE-R001-ch01-03.txt",
-      "size_bytes": 13760,
-      "sha256": "f428973648c909f079f300849b7d8cab8382823d47cd0b9ea6c68f217dbf65c8"
-    },
-    {
-      "name": "REWRITE-R002-ch04-06.txt",
-      "size_bytes": 16467,
-      "sha256": "025c384e3e86cbbc5d5fcf4124c8973de4a85e18ed4a365b0a7cb3ff63fbb4cf"
-    },
-    {
-      "name": "REWRITE-R003-ch07-09.txt",
-      "size_bytes": 17077,
-      "sha256": "bf93db825ae07de85a9495e18eb855464d4238f975ffc14f34625fe50dd1a5eb"
+      "name": "REWRITE-R004-ch10-12.txt",
+      "bytes": 18072,
+      "sha256": "3f65022738b580051136da58281541f2477189c5091468da14710bcfdbc5e80d"
     },
     {
       "name": "ch0001.txt",
-      "size_bytes": 4666,
+      "bytes": 4666,
       "sha256": "01ebc4bb8868127bca744062f2accfb16f9847bebfd042201376dfa689d204da"
     },
     {
       "name": "ch0002.txt",
-      "size_bytes": 4499,
+      "bytes": 4499,
       "sha256": "1dbb089d6971ba780e836eb2dbe6daac175b547974d0326cf2b4d59309df0bbf"
     },
     {
       "name": "ch0003.txt",
-      "size_bytes": 4551,
+      "bytes": 4551,
       "sha256": "69ad725ec337b4bab1014a480299ef91c222e0b3f345390a7b66e6a5ea1cd2ef"
     },
     {
       "name": "ch0004.txt",
-      "size_bytes": 4761,
+      "bytes": 4761,
       "sha256": "43b8a341dce3e43b85f96067c8779a34b2c37cdcaa944cc6d9226070ab49632e"
     },
     {
       "name": "ch0005.txt",
-      "size_bytes": 5806,
+      "bytes": 5806,
       "sha256": "d5356581192fcb7fc8e380963ea0c2604c196a02750ef7a486718e926061f5b7"
     },
     {
       "name": "ch0006.txt",
-      "size_bytes": 5898,
+      "bytes": 5898,
       "sha256": "3889c30690f8205c7ea4fd621e2a05f42a5ded3a3c6234bcad22de6a5dbd3aba"
     },
     {
       "name": "ch0007.txt",
-      "size_bytes": 4288,
+      "bytes": 4288,
       "sha256": "92c7f9cacb559b07f6b307c1df04eb6935975d4864115bb9506e5920a52efe93"
     },
     {
       "name": "ch0008.txt",
-      "size_bytes": 5514,
+      "bytes": 5514,
       "sha256": "1c3775fbb6b53406e014f397136a932dcf71cb40cdf9a17552f2c3bb60728781"
     },
     {
       "name": "ch0009.txt",
-      "size_bytes": 7273,
+      "bytes": 7273,
       "sha256": "3daa78ee6fa75880103dbee72ebb35dbdad8065f4982ebbcd7881180bd62db91"
+    },
+    {
+      "name": "ch0010.txt",
+      "bytes": 5923,
+      "sha256": "cb689a09ae8806dfd17087a7d7368b94c3cf94d2457aa1531e99cd0901fbc744"
+    },
+    {
+      "name": "ch0011.txt",
+      "bytes": 6034,
+      "sha256": "991f1eb120b28696a8a324620780c52eba2be399ad055c966d38187796904834"
+    },
+    {
+      "name": "ch0012.txt",
+      "bytes": 6119,
+      "sha256": "ffe641e573f5f08f885f125bb8850b309bb4baa0ed2de0534b693960a6ea0274"
     }
   ]
 }
