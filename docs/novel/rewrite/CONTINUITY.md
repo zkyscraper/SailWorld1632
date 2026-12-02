@@ -56,8 +56,10 @@
 - 新第一章《死人欠的银子》=旧第1+2章，4,422非空白字符。
 - 新第二章《认得这四个字的人》=旧第3+4章，4,480非空白字符。
 - 新第三章《纸上的富贵》=旧第5+6章，4,437非空白字符。
-- 前三章候选累计13,339非空白字符。旧版CUMULATIVE.txt及REWRITE-R001—R005原稿未覆盖。
+- 前四章候选累计17,716非空白字符。旧版CUMULATIVE.txt及REWRITE-R001—R005原稿未覆盖。
 - 新第三章保留盐引只是早期问题线索，尚未解锁盐引交易所/金融悟道；陈海生尚不具备独立设计现代金融机构的知识和条件。
 - 新第三章结尾：陌生人留下“我不是第一个”，并要求追查初五夜替福顺号支付船钱的人。
-- 下一轮：旧第7+8章合并重构为候选新第四章，目标3,500—4,500非空白字符；先查初五船钱、顺和栈、无落款账与陈二线索，避免重复前章安平生丝交易。新剧情第16章继续暂停。
-- GitHub候选文件：RWA-RESTRUCTURE-01-ch01.txt、RWA-RESTRUCTURE-02-ch02.txt、RWA-RESTRUCTURE-03-ch03.txt、RWA-RESTRUCTURE-03-cumulative-ch01-03.txt、RWA-RESTRUCTURE-03-report.md、RWA-RESTRUCTURE-03-SHA256SUMS.txt。
+- 新第四章《初五的船钱》=旧第7+8章，4,377非空白字符；保留竹签“三”、许老三船单乘客“陈二”、背面“福顺号旧主”、顺和栈无落款账及冬月垫款/初五船钱/初六转付三笔。初六署陈大郎与初三出海的矛盾不提前解释；引出去年冬月未归船。
+- 新第四章结尾：陈海生仍不能确认“陈二”指谁；眼下先完成福顺号修船和郭家船份安排。
+- 下一轮：旧第9+10章合并重构为候选新第五章，目标3,500—4,500非空白字符；承接初五船钱与未归船，推进海上规矩、福顺号修缮/试水/出海准备；不得重复第四章的查账场景。新剧情第16章继续暂停。
+- GitHub候选文件：RWA-RESTRUCTURE-01-ch01.txt、RWA-RESTRUCTURE-02-ch02.txt、RWA-RESTRUCTURE-03-ch03.txt、RWA-RESTRUCTURE-03-cumulative-ch01-03.txt、RWA-RESTRUCTURE-03-report.md、RWA-RESTRUCTURE-03-SHA256SUMS.txt、RWA-RESTRUCTURE-04-ch04.txt、RWA-RESTRUCTURE-04-cumulative-ch01-04.txt、RWA-RESTRUCTURE-04-report.md、RWA-RESTRUCTURE-04-mapping.md。
