@@ -1,0 +1,216 @@
+{
+  "version": "WORLD-PEOPLE-R053",
+  "base": "WORLD-PEOPLE-R052",
+  "people": [
+    {
+      "id": "PER-SHAH-JAHAN",
+      "name": "沙贾汗（Shah Jahan）",
+      "born": 1592,
+      "died": 1666,
+      "role": "莫卧儿皇帝，1628—1658在位",
+      "location_1632": "阿格拉宫廷；1648后迁往沙贾汗纳巴德",
+      "availability": "1632可作为高门槛宫廷会见对象；不得提前安排1648迁都后新城",
+      "game_access": "通过商人/使节引荐、朝廷许可和礼物；会见不保证成功",
+      "sources": [
+        "https://www.cambridge.org/core/books/abs/mughal-empire/shah-jahan-16281658/DD136646A76FA3C7C356A9B524A03C63",
+        "https://www.rct.uk/articles/the-padshahnamah-in-the-royal-library"
+      ]
+    },
+    {
+      "id": "PER-ABDULLAH-QUTB-SHAH",
+      "name": "阿卜杜拉·库特布沙（Abdullah Qutb Shah）",
+      "born": 1614,
+      "died": 1672,
+      "role": "戈尔康达苏丹，1626—1672在位",
+      "location_1632": "戈尔康达/海得拉巴宫廷及其行政网络",
+      "availability": "1632在位；1635年莫卧儿施压与臣服变化尚未发生",
+      "game_access": "需通过戈尔康达商人、宫廷官员或正式使节引荐；不把后世绘像当1632肖像",
+      "sources": [
+        "https://www.islam.museum/en/person/abdullah-qutb-shah/",
+        "https://collections.lacma.org/object/224367",
+        "https://teluguhistory.org/en/people/abdullah-qutb-shah/"
+      ]
+    },
+    {
+      "id": "PER-HAYAT-BAKHSH-BEGUM",
+      "name": "Hayat Bakhsh Begum（海亚特·巴赫什·贝古姆）",
+      "born": null,
+      "died": 1667,
+      "role": "戈尔康达王太后；阿卜杜拉幼年早期摄政，具有重要政治影响",
+      "location_1632": "戈尔康达/海得拉巴宫廷；1632实际决策权范围待同期材料核定",
+      "availability": "可作为宫廷政治人物候选；不可简单写成1632仍完全摄政",
+      "game_access": "需宫廷女性网络、家族关系或官员引荐；对话应体现独立政治判断",
+      "sources": [
+        "https://teluguhistory.org/en/people/abdullah-qutb-shah/",
+        "https://dergipark.org.tr/en/pub/kademkad/article/1840178"
+      ]
+    },
+    {
+      "id": "PER-SENARAT-KANDY",
+      "name": "Senarat（锡兰康提王）",
+      "born": null,
+      "died": 1635,
+      "role": "康提王，常见年代为1604—1635；部分旧研究将起始年份记为1627，需保留异说",
+      "location_1632": "康提王国山地宫廷；与葡萄牙控制的沿海地区对峙",
+      "availability": "1632在位；不能把其继任者Rajasinha II（1635—1687）提前",
+      "game_access": "须经地方贵族、僧侣、商贸或外交使节引荐；内陆路线与战事构成门槛",
+      "sources": [
+        "https://www.kb.dk/e-mat/dod/130022081838-bw.pdf",
+        "https://sapri.lk/wp-content/uploads/2023/12/ALOKA-4-17th-Century-Kandy.pdf",
+        "https://upload.wikimedia.org/wikipedia/commons/6/6b/Journal_of_the_Ceylon_Branch_of_the_Royal_Asiatic_Society_%28IA_journalofceylonb10roya%29.pdf"
+      ]
+    },
+    {
+      "id": "PER-MIGUEL-DE-NORONHA",
+      "name": "D. Miguel de Noronha（第四代Linhares伯爵）",
+      "born": 1585,
+      "died": 1647,
+      "role": "葡萄牙印度副王/总督（1629—1635）",
+      "location_1632": "果阿",
+      "availability": "1632可在果阿高门槛接触；必须通过葡萄牙官员、商人或教会网络引荐。",
+      "game_access": "行政许可、军需合同、船厂账务和商人请愿；不会因为玩家有钱就轻易接见。",
+      "sources": [
+        "https://eve.fcsh.unl.pt/en/people/d-miguel-de-noronha-1585-1647",
+        "https://eve.fcsh.unl.pt/index.php/en/lists/india-governors-and-vice-roys-1505-1821"
+      ]
+    },
+    {
+      "id": "PER-HENDRIK-BROUWER",
+      "name": "Hendrik Brouwer（亨德里克·布劳威尔）",
+      "born": 1581,
+      "died": 1643,
+      "role": "VOC总督（1632年9月起至1636年）",
+      "location_1632": "1632年4月18日自欧洲启航，9月抵达并接任巴达维亚总督；9月7日/27日的交接日期在不同资料中存在差异。",
+      "availability": "按1632年9月抵达/交接后的阶段可在巴达维亚申请会见；具体日以本项目采用的历法版本统一后再锁定。",
+      "game_access": "通过VOC董事会、商馆高级职员、军事/造船采购和外交任务；需尊重VOC官僚程序。",
+      "sources": [
+        "https://ignca.gov.in/Asi_data/4524.pdf",
+        "https://www.nationaalarchief.nl/onderzoeken/archief/1.10.78/beschrijving/context",
+        "https://www.vocsite.nl/geschiedenis/biografie/49/"
+      ]
+    },
+    {
+      "id": "PER-JACQUES-SPECX",
+      "name": "Jacques Specx（雅克·斯佩克斯）",
+      "born": null,
+      "died": 1652,
+      "role": "VOC临时总督（1629年9月至1632年9月；具体交接日史料存在7日/27日差异）",
+      "location_1632": "巴达维亚；1632年9月与Hendrik Brouwer交接，具体日期需保留史料差异。",
+      "availability": "仅在1632年9月交接前以现任临时总督身份出现；交接后以离任官员/档案线索出现，不按单一争议日强制切换。",
+      "game_access": "商馆账簿、任免交接、对日贸易经验和VOC内部人事任务。",
+      "sources": [
+        "https://ignca.gov.in/Asi_data/4524.pdf",
+        "https://www.nationaalarchief.nl/onderzoeken/archief/1.10.78/beschrijving/context",
+        "https://www.vocsite.nl/geschiedenis/biografie/411/",
+        "https://www.vocsite.nl/geschiedenis/biografie/49/"
+      ]
+    },
+    {
+      "id": "PER-JUAN-NINO-DE-TABORA",
+      "name": "Don Juan Niño de Tabora（胡安·尼尼奥·德·塔博拉）",
+      "born": null,
+      "died": "1632-07-22",
+      "role": "西班牙菲律宾总督（1626—1632）",
+      "location_1632": "马尼拉；1632年7月22日去世。",
+      "availability": "必须设置1632年7月22日的剧情时间门槛；死后由王室审问院临时代行，1633年新总督到任。",
+      "game_access": "海防、马尼拉河桥、甲米地船厂、对华与对葡护航、王室财政等任务；会见取决于游戏日期。",
+      "sources": [
+        "https://dev.gutenberg.org/cache/epub/39010/pg39010-images.html",
+        "https://data.1762archive.org/s/texts/item/59598"
+      ]
+    },
+    {
+      "id": "PER-THOMAS-ROE",
+      "name": "Sir Thomas Roe（托马斯·罗）",
+      "born": 1581,
+      "died": 1644,
+      "role": "英格兰外交官；1615—1619年出使莫卧儿宫廷，曾任君士坦丁堡、瑞典等地使节。",
+      "location_1632": "1632年不在印度；作为英格兰外交与商业知识人物，适合通过其书信、使团记录或后续在英格兰的会面线索解锁。",
+      "availability": "不得在1632苏拉特/阿格拉当作现任使节；其1615—1619年使团日记可被寻访、抄录和研究。",
+      "game_access": "玩家在苏拉特或莫卧儿宫廷查阅旧使团书信；若赴欧洲，可在符合其行踪的年份接触。",
+      "sources": [
+        "https://famineanddearth.exeter.ac.uk/displayhtml.html?id=fp_00345_en_theembassy_vol01",
+        "https://en.wikisource.org/wiki/Roe%2C_Thomas_%28DNB00%29"
+      ]
+    },
+    {
+      "id": "PER-ISKANDAR-MUDA",
+      "name": "苏丹Iskandar Muda（伊斯坎达尔·穆达）",
+      "born": null,
+      "died": 1636,
+      "role": "亚齐苏丹（1607—1636）",
+      "location_1632": "亚齐王都；对马六甲海峡、柔佛、马来半岛与印度洋贸易拥有强大政治和军事影响。",
+      "availability": "1632可作为高风险外交会见对象；其1629年围攻马六甲失败仍是区域政治记忆。",
+      "game_access": "需由亚齐商人、使节或地方统治者引荐；可涉及海峡通行、护航、贸易许可和军情。",
+      "sources": [
+        "https://www.cambridge.org/core/journals/journal-of-southeast-asian-history/article/abs/changes-in-the-pattern-of-malay-politics-1629c-1655/CB3135AA69F1D16CA968AE2D6469E4C7",
+        "https://cdm21069.contentdm.oclc.org/digital/collection/ppl1/id/528805/"
+      ]
+    },
+    {
+      "id": "PER-KONG-YOUDE-01",
+      "name": "孔有德",
+      "type": "军事政治人物",
+      "birth": "约17世纪初，精确年份待核",
+      "death": "1652",
+      "active": "1631—1632登州兵变及军事控制阶段",
+      "location": "登州及山东半岛兵变控制区",
+      "summary": "明军将领，1631年率部哗变并夺取登州；应置于辽东战争、军饷、移民和地方经济危机背景。",
+      "access": "仅在兵变剧情阶段作为高风险军事接触对象。",
+      "uncertainty": "兵变阶段日期、部属构成和地方社会关系待原始史料复核。",
+      "sources": [
+        "https://ecommons.udayton.edu/hst_fac_pub/159/",
+        "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/port-city-in-northeast-china-dengzhou-in-the-long-eighteenth-century/74E598454EE3857A3E8B0A30AFBB9B2B"
+      ]
+    },
+    {
+      "id": "PER-CHEN-ZHONGSHANG-01",
+      "name": "陈中尚",
+      "type": "地方官员候选",
+      "birth": "待考",
+      "death": "待考",
+      "active": "1630年代登州地方官员史料线索",
+      "location": "登州府辖区，任职起讫待核",
+      "summary": "学术研究转引其到任时对兵变后荒废景象的描述，可用于研究战后城市与民生破坏。",
+      "access": "任职年份核实后方可作为地方治理NPC；当前不设自由拜访。",
+      "uncertainty": "原始地方志版本、姓名异体、任职年份及奏报上下文待核。",
+      "sources": [
+        "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/port-city-in-northeast-china-dengzhou-in-the-long-eighteenth-century/74E598454EE3857A3E8B0A30AFBB9B2B",
+        "https://eprints.lse.ac.uk/68821/7/Ron_Po._Port_City.pdf"
+      ]
+    },
+    {
+      "id": "PER-ACHYUTAPPA-CHETTI-01",
+      "name": "Chetti Achyutappa",
+      "type": "商人/外交中介",
+      "birth": "待考",
+      "death": "1634（研究文献）",
+      "active": "17世纪初至1634",
+      "location": "Pulicat、Chandragiri及Pegu等贸易节点",
+      "summary": "地方Chetti商人，在VOC与地方奈克政权之间担任首席商人与外交中介，并经营私人航运；1626年其船货曾赴Pegu。",
+      "access": "1632可通过VOC商馆和地方商人引荐；1634后不可本人出场。",
+      "uncertainty": "生年、家族网络及具体船货所有权待档案核验。",
+      "sources": [
+        "https://www.academia.edu/98158393/The_Coromandel_trade_in_the_17th_century",
+        "https://research.unl.pt/ws/portalfiles/portal/26468474/The_Global_Eye.pdf"
+      ]
+    },
+    {
+      "id": "PER-VENKATA-III-01",
+      "name": "Venkata III（Pedda Venkata）",
+      "type": "君主",
+      "birth": "待考",
+      "death": "1642年（具体日期有碑铭争议）",
+      "active": "约1630/1632—1642，继位起点有争议",
+      "location": "Chandragiri/Vellore等政治中心",
+      "summary": "毗奢耶那伽罗王朝晚期君主，1632前后继承争端仍持续；沿海奈克具有高度实际自治权。",
+      "access": "需经地方奈克、宫廷使者或商人引荐；不得假设其直接管理Pulicat港。",
+      "uncertainty": "继位起点与死亡日期存在资料差异，须以碑铭校准。",
+      "sources": [
+        "https://www.wisdomlib.org/history/book/further-sources-of-vijayanagara-history/d/doc1887149.html",
+        "https://www.orientalnumismaticsociety.org/archive/ONS_230.pdf",
+        "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/111540/ebridges_1.pdf?isAllowed=y&sequence=1"
+      ]
+    }
+  ]
+}
