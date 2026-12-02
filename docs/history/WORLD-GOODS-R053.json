@@ -1,0 +1,368 @@
+{
+  "version": "WORLD-GOODS-R053",
+  "base": "WORLD-GOODS-R052",
+  "items": [
+    {
+      "id": "GOODS-MALABAR-PEPPER",
+      "name": "马拉巴尔胡椒",
+      "origin": "印度西南马拉巴尔沿岸",
+      "1632_distribution": "卡利卡特及马拉巴尔港群；经商人网络转运至古吉拉特、红海、波斯湾及东南亚，具体份额待核",
+      "trade_ports": [
+        "CALICUT",
+        "CAMBAY",
+        "MASULIPATNAM"
+      ],
+      "impact": "香料贸易的重要高价值商品，推动沿岸商人、港口税收及跨海信用网络",
+      "caution": "不得把1663年VOC在马拉巴尔扩张后的垄断企图提前；不把胡椒贸易写成欧洲公司独占",
+      "sources": [
+        "https://journals.sagepub.com/doi/10.1177/08438714241272506",
+        "https://kozhikode.nic.in/en/about-district/history/"
+      ]
+    },
+    {
+      "id": "GOODS-CAMBAY-COTTON-SILK",
+      "name": "古吉拉特棉织物与丝织物",
+      "origin": "古吉拉特多地生产，坎贝为贸易与制造网络节点之一",
+      "1632_distribution": "坎贝、苏拉特及古吉拉特内陆市场；向波斯湾、红海及印度洋其他港口流通",
+      "trade_ports": [
+        "CAMBAY"
+      ],
+      "impact": "连接内陆织造、商人资本、港口转运与远程消费市场",
+      "caution": "不可把所有古吉拉特织物都认作坎贝本地制造；具体织造地和出口比例待核",
+      "sources": [
+        "https://academic.oup.com/book/32336/chapter-abstract/268583559",
+        "https://ignca.gov.in/Asi_data/17325.pdf"
+      ]
+    },
+    {
+      "id": "GOODS-CAMBAY-AGATE-CARNELIAN",
+      "name": "坎贝玛瑙与红玉髓珠饰",
+      "origin": "古吉拉特坎贝工艺网络；原石产地、加工地和贸易港需分别记录",
+      "1632_distribution": "坎贝工艺与贸易网络，具体远销线路需逐条核验",
+      "trade_ports": [
+        "CAMBAY"
+      ],
+      "impact": "体现半宝石加工、手工业专业化和远程奢侈品消费",
+      "caution": "不将所有红玉髓原石产地归为坎贝；当前记录为工艺/贸易线索，具体作坊与商号待核",
+      "sources": [
+        "https://ignca.gov.in/Asi_data/17325.pdf",
+        "https://academic.oup.com/book/32336/chapter-abstract/268583559"
+      ]
+    },
+    {
+      "id": "GOODS-COROMANDEL-PAINTED-COTTON",
+      "name": "科罗曼德尔印花与染色棉布",
+      "origin": "印度东南海岸多个织造、印染中心；马苏利帕特南为贸易枢纽之一",
+      "1632_distribution": "马苏利帕特南及北科罗曼德尔港群，流通孟加拉湾、东南亚和更远市场",
+      "trade_ports": [
+        "MASULIPATNAM"
+      ],
+      "impact": "使织造、染色、商人信用与跨文化消费连接；可形成布匹等级、样布与交货争议玩法",
+      "caution": "不要把后世欧洲称谓和现代工艺标准直接套用；织造地、染料和图案地域差异待细分",
+      "sources": [
+        "https://www.cambridge.org/core/journals/modern-asian-studies/article/persians-pilgrims-and-portuguese-the-travails-of-masulipatnam-shipping-in-the-western-indian-ocean-15901665/BF0FEC112B138DFB6A5A8E50FF5B0B71",
+        "https://iias.asia/the-newsletter/article/european-private-trade-masulipatnam-intercultural-dynamics-pre-modern"
+      ]
+    },
+    {
+      "id": "GOODS-CEYLON-CINNAMON",
+      "name": "锡兰肉桂",
+      "origin": "锡兰西南沿海及其内陆采集/生产网络",
+      "1632_distribution": "葡萄牙控制的沿海据点及其贸易网络；康提王国与沿海之间存在政治和供应冲突",
+      "trade_ports": [
+        "COLOMBO"
+      ],
+      "impact": "高价值香料，涉及采集劳动、地方权力、海关和军政控制",
+      "caution": "不能将全岛肉桂生产写成葡萄牙直接种植；必须表现本地劳工与内陆政治关系",
+      "sources": [
+        "https://eve.fcsh.unl.pt/en/places/city-colombo",
+        "https://hpip.org/en/Contents/Place/501"
+      ]
+    },
+    {
+      "id": "GOODS-ROTTERDAM-HERRING",
+      "name": "荷兰鲱鱼与腌制鱼货",
+      "origin": "北海渔业及荷兰沿岸加工网络",
+      "1632_distribution": "鹿特丹本地与莱茵—马斯河内河市场，并可参与区域转运",
+      "trade_ports": [
+        "ROTTERDAM"
+      ],
+      "impact": "推动渔业、盐、木桶、船舶、仓储和河运等配套产业",
+      "caution": "不将鹿特丹描述为当时欧洲最大港；远洋通道受港口淤积和内河转运条件制约",
+      "sources": [
+        "https://portusonline.org/rotterdam-a-historical-perspective-for-the-future/",
+        "https://stadsarchief.rotterdam.nl/en/rotterdam-en"
+      ]
+    },
+    {
+      "id": "GOODS-HAMBURG-TRANSIT",
+      "name": "汉堡跨区域转口货群（糖、烟草、盐、铁、皮革、葡萄干）",
+      "origin": "多源商品；须分别标注美洲、伊比利亚、波罗的海及欧洲内陆产地，不归为汉堡本地物产",
+      "1632_distribution": "汉堡连接北海、波罗的海、伊比利亚和地中海市场",
+      "trade_ports": [
+        "HAMBURG"
+      ],
+      "impact": "体现迁徙商人、仓储、信用、关税与跨区域市场的组合",
+      "caution": "部分商品与殖民种植、奴役劳动和强制贸易有关，需呈现供应链代价；不能混淆本地生产与转口",
+      "sources": [
+        "https://academic.oup.com/reference/62416/reference-article-abstract/555931652",
+        "https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/rise-of-hamburg-as-a-global-marketplace-in-the-seventeenth-century-a-comparative-political-economy-perspective/68D721383C6326B5E7BA2B4F41D17E8D"
+      ]
+    },
+    {
+      "id": "GOODS-SARKHEJ-INDIGO-R052",
+      "name": "古吉拉特靛蓝（Sarkhej/Biana系）",
+      "origin": "古吉拉特Sarkhej及北印度Biana等产区；苏拉特、坎贝等商路集散",
+      "1632_distribution": "通过苏拉特、坎贝及内陆商人网络销往波斯湾、红海、欧洲和东南亚。1630歉收导致供给和价格波动；1634沙贾汗曾尝试全国性专卖，属于1632之后事件。",
+      "trade_ports": [
+        "SURAT",
+        "CAMBAY",
+        "GOA",
+        "BATAVIA"
+      ],
+      "impact": "天然蓝染料，是欧洲羊毛与亚洲纺织染色的重要投入品；推动产地、染坊、商人、汇兑与长途信用连接。",
+      "caution": "不得把1634年的靛蓝专卖提前放进1632现状；必须区分Sarkhej与Biana等级、产地和价格，不得把歉收简化成商人囤积。",
+      "sources": [
+        "https://academic.oup.com/edited-volume/61799/chapter-abstract/546326282",
+        "https://www.degruyterbrill.com/document/doi/10.1515/9789048533381-008/html",
+        "https://ignca.gov.in/Asi_data/66267.pdf"
+      ]
+    },
+    {
+      "id": "GOODS-GUJARAT-COTTON-CLOTH-R052",
+      "name": "古吉拉特棉布（Baftas等品类）",
+      "origin": "古吉拉特各产区及内陆织造城镇，经坎贝、苏拉特等港口集散",
+      "1632_distribution": "由印度商人、经纪人和欧洲公司共同采购，进入红海、波斯湾、马六甲海峡及群岛香料贸易；古吉拉特棉布也可作为购买香料的交换货物。",
+      "trade_ports": [
+        "SURAT",
+        "CAMBAY",
+        "MALACCA",
+        "BATAVIA",
+        "GOA"
+      ],
+      "impact": "轻便、规格多、可储运，是印度洋贸易的重要基础商品；棉布货流将印度织造、港口信用和群岛香料产地连在一起。",
+      "caution": "不把后期工业化印花布产量提前；不同布种、织造地和等级需分别建档。",
+      "sources": [
+        "https://academic.oup.com/book/32336/chapter-abstract/268583029",
+        "https://academic.oup.com/book/32336/chapter-abstract/268583029",
+        "https://www.cambridge.org/core/journals/international-review-of-social-history/article/labouring-transformations-of-amphibious-monsters-exploring-early-modern-globalization-diversity-and-shifting-clusters-of-labour-relations-in-the-context-of-the-dutch-east-india-company-16001800/6D2A9DF44C70C44B1AA6BFB773AFF7E2"
+      ]
+    },
+    {
+      "id": "GOODS-MALABAR-PEPPER-R052",
+      "name": "马拉巴尔胡椒（科钦贸易链）",
+      "origin": "印度西南马拉巴尔沿岸内陆种植区，由科钦、卡利卡特等港口集散",
+      "1632_distribution": "科钦的葡萄牙商人、本地商人及casados通过沿岸与跨印度洋航线运输胡椒；1630年代科钦仍与孟加拉有可观贸易，1632年Hugli失守后该线路几近中断。",
+      "trade_ports": [
+        "COCHIN",
+        "GOA",
+        "MALACCA",
+        "SURAT",
+        "BATAVIA"
+      ],
+      "impact": "欧洲和亚洲市场均需求旺盛，推动港口税收、仓储、沿河转运、船舶租赁和商人信用。",
+      "caution": "不可写成欧洲公司完全垄断；要体现种植者、圣多默基督徒、穆斯林和本地商人对供应链的作用。",
+      "sources": [
+        "https://irgu.unigoa.ac.in/drs/bitstream/handle/unigoa/1286/Proc_Indian_Hist_Congress_2001_385.pdf?isAllowed=y&sequence=1",
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/ehr.70125",
+        "https://www.cambridge.org/core/journals/international-review-of-social-history/article/labouring-transformations-of-amphibious-monsters-exploring-early-modern-globalization-diversity-and-shifting-clusters-of-labour-relations-in-the-context-of-the-dutch-east-india-company-16001800/6D2A9DF44C70C44B1AA6BFB773AFF7E2"
+      ]
+    },
+    {
+      "id": "GOODS-BANDA-NUTMEG-R052",
+      "name": "班达肉豆蔻",
+      "origin": "摩鹿加群岛班达群岛；早期近代全球主要产区",
+      "1632_distribution": "VOC于1621年征服班达后试图控制采购和转售，商品通过巴达维亚进入亚洲和欧洲网络。垄断利润建立在暴力征服、人口驱逐、奴役劳动与控制种植园之上。",
+      "trade_ports": [
+        "BATAVIA",
+        "MALACCA",
+        "MANILA",
+        "GOA"
+      ],
+      "impact": "高价值香料，VOC通过合同、军事力量和控制供应影响价格，是玩家理解垄断、配额、供应链暴力和价格操纵的核心案例。",
+      "caution": "不得浪漫化1621年班达征服；不要把后期Perkeniers制度成熟形态完全提前到1622年；贸易控制不等于产量必然增长。",
+      "sources": [
+        "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/colonisation-and-cultivation-nutmeg-production-labour-and-ecology-on-the-banda-islands-before-and-after-the-conquest-of-1621/BF86973D1324DB0D0FE680E0BF5291F7",
+        "https://museum.wa.gov.au/explore/dirk-hartog/voc/index.html"
+      ]
+    },
+    {
+      "id": "GOODS-BANDA-MACE-R052",
+      "name": "班达肉豆蔻衣（Mace）",
+      "origin": "肉豆蔻果实外层假种皮，主要产自班达群岛",
+      "1632_distribution": "与肉豆蔻同属高价值香料，但为不同商品与货价单位；VOC在1621年后强化对班达产区的控制。",
+      "trade_ports": [
+        "BATAVIA",
+        "MALACCA",
+        "GOA",
+        "MANILA"
+      ],
+      "impact": "适合做高价值、小体积、易储运的贸易货物；可表现香料分级、称量、封装、仓储和垄断采购。",
+      "caution": "肉豆蔻与肉豆蔻衣必须分开记账；1621年后生产体系伴随暴力和强制劳动，不能只展示利润。",
+      "sources": [
+        "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/colonisation-and-cultivation-nutmeg-production-labour-and-ecology-on-the-banda-islands-before-and-after-the-conquest-of-1621/BF86973D1324DB0D0FE680E0BF5291F7",
+        "https://www.westfriesmuseum.nl/en/see-and-do/1621-article/"
+      ]
+    },
+    {
+      "id": "GOODS-AMBON-CLOVE-R052",
+      "name": "安汶丁香",
+      "origin": "摩鹿加群岛中部，安汶及周边岛屿",
+      "1632_distribution": "VOC于1605年夺取安汶葡萄牙堡垒并争取丁香采购权，但本地统治者、种植者和区域商人仍有行动空间，走私与非VOC交易持续存在；1656年后的强制垄断制度不得提前。",
+      "trade_ports": [
+        "BATAVIA",
+        "MALACCA",
+        "MANILA",
+        "GOA"
+      ],
+      "impact": "香料贸易与海军控制相互交织，适合表现合同、封锁、海上巡逻、私运和地方统治者谈判。",
+      "caution": "不要把1656年以后VOC对丁香生产的强制垄断提前到1632；要表现当地社群的抵抗与协商。",
+      "sources": [
+        "https://jhna.org/articles/the-company-one-keeps-view-of-ambon-ca-1617-in-the-dutch-east-india-companys-sociopolitical-landscape/",
+        "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/value-of-admiral-matelieffs-writings-for-studying-the-history-of-southeast-asia-c16001620/24224B3B48EDB0CD6DE9B5A77BACECAB"
+      ]
+    },
+    {
+      "id": "GOODS-NEW-SPAIN-SILVER-MANILA-R052",
+      "name": "新西班牙白银（阿卡普尔科—马尼拉）",
+      "origin": "新西班牙及秘鲁银矿，主要经阿卡普尔科运往马尼拉",
+      "1632_distribution": "由跨太平洋大帆船运抵马尼拉，与中国丝绸、瓷器、香料、象牙及亚洲其他货物交换，再由大帆船返回美洲。具体船期和装载配额需按年度核实。",
+      "trade_ports": [
+        "MANILA",
+        "ACAPULCO",
+        "GOA",
+        "MALACCA"
+      ],
+      "impact": "把美洲贵金属与亚洲商品市场连接，改变全球白银流向；推动船队护航、货物配额、信用、走私与王室财政监管。",
+      "caution": "不能说全部美洲白银都流向马尼拉；不能忽略华商、菲律宾本地劳工和其他亚洲商人的主动性。",
+      "sources": [
+        "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815",
+        "https://academic.oup.com/florida-scholarship-online/book/21143/chapter-abstract/180749210"
+      ]
+    },
+    {
+      "id": "GOODS-CHAOZHOU-SALT",
+      "name": "潮州海盐",
+      "origin": "潮州府沿海盐场，具体盐场待核",
+      "trade_ports": [
+        "CHAOZHOU"
+      ],
+      "impact": "连接盐场劳动、商人、水运、盐税与地方财政",
+      "caution": "不套用清代盐法；具体1632货流待核",
+      "sources": [
+        "https://schina-publication.hkust.edu.hk/en/node/2239",
+        "https://schina-publication.hkust.edu.hk/sites/default/files/pubs/Jour-13.2.A02.pdf"
+      ]
+    },
+    {
+      "id": "GOODS-CHAOZHOU-CERAMICS",
+      "name": "潮州窑陶瓷",
+      "origin": "潮州府域大埔、饶平、海阳等窑业区",
+      "trade_ports": [
+        "CHAOZHOU",
+        "MACAU",
+        "HOIAN"
+      ],
+      "impact": "连接窑工、商人、船户与包装运输",
+      "caution": "不得将所有潮州器物归为官窑或景德镇制品",
+      "sources": [
+        "https://ioc.ntou.edu.tw/var/file/50/1050/attach/69/pta_51085_836885_36905.pdf"
+      ]
+    },
+    {
+      "id": "GOODS-CHAOZHOU-SUGAR",
+      "name": "潮州土糖",
+      "origin": "潮州府农业区，具体蔗区待核",
+      "trade_ports": [
+        "CHAOZHOU"
+      ],
+      "impact": "关联甘蔗种植、燃料、制糖作坊与季节劳动",
+      "caution": "不提前工业化糖厂；产量与外销地待核",
+      "sources": [
+        "https://ioc.ntou.edu.tw/var/file/50/1050/attach/69/pta_51085_836885_36905.pdf"
+      ]
+    },
+    {
+      "id": "GOODS-COROMANDEL-PINTADO",
+      "name": "科罗曼德尔Pintado彩绘棉布",
+      "origin": "印度东南科罗曼德尔织造与染印区",
+      "trade_ports": [
+        "PULICAT",
+        "NAGAPATTINAM",
+        "MASULIPATNAM",
+        "TERNATE"
+      ],
+      "impact": "支撑织工、染工、样布商、经纪人与跨港订单网络",
+      "caution": "不同布类名称不可混称；不提前18世纪欧洲消费潮流",
+      "sources": [
+        "https://www.academia.edu/98158393/The_Coromandel_trade_in_the_17th_century",
+        "https://research.unl.pt/ws/portalfiles/portal/26468474/The_Global_Eye.pdf",
+        "https://www.tnhc.org.in/docs/proceedings/Thanjavur-2008.pdf"
+      ]
+    },
+    {
+      "id": "GOODS-PULICAT-KAS",
+      "name": "普利卡特VOC铜kas钱币",
+      "origin": "Fort Geldria造币所；铜料来源须逐批次查验",
+      "trade_ports": [
+        "PULICAT",
+        "COLOMBO",
+        "BATAVIA"
+      ],
+      "impact": "体现公司需适应亚洲本地小额货币体系",
+      "caution": "单枚币样、重量、铭文及年份需具体馆藏号确认",
+      "sources": [
+        "https://research.unl.pt/ws/portalfiles/portal/26468474/The_Global_Eye.pdf"
+      ]
+    },
+    {
+      "id": "GOODS-CAUVERY-RICE",
+      "name": "卡维里三角洲稻米",
+      "origin": "坦贾武尔与卡维里三角洲农业腹地",
+      "trade_ports": [
+        "NAGAPATTINAM",
+        "COLOMBO",
+        "MALACCA"
+      ],
+      "impact": "港口粮价、农业水利、季风船期与船舶补给相互关联",
+      "caution": "区分稻谷、精米、种粮和军粮；1632出口量待核",
+      "sources": [
+        "https://journal.southindianhistorycongress.org/journals/articles/2020/SIHC_2020_321.pdf"
+      ]
+    },
+    {
+      "id": "GOODS-GUJARAT-COTTON-DAMAN",
+      "name": "古吉拉特棉布经达曼转运",
+      "origin": "古吉拉特纺织产区；达曼为区域据点而非已证实主要织造中心",
+      "trade_ports": [
+        "DAMAN",
+        "SURAT",
+        "CAMBAY",
+        "GOA"
+      ],
+      "impact": "体现葡萄牙据点嵌入本地商人与纺织产区网络",
+      "caution": "不得将苏拉特/坎贝产布标为达曼本地产",
+      "sources": [
+        "https://ignca.gov.in/Asi_data/7681.pdf",
+        "https://academic.oup.com/ereh/article/28/3/311/7441002"
+      ]
+    },
+    {
+      "id": "GOODS-ANKOBRA-GOLD",
+      "name": "Ankobra河谷黄金",
+      "origin": "Axim/Akyem腹地及Ankobra、Tano河谷相关金产区，矿源待分区",
+      "trade_ports": [
+        "AXIM",
+        "ELMINA",
+        "SHAMA"
+      ],
+      "impact": "支撑地方政治与商人网络，同时与奴隶贸易、强制劳动和殖民竞争交织",
+      "caution": "不把堡垒等同矿山所有者；体现地方社群议价权",
+      "sources": [
+        "https://gmmb.gov.gh/fort-st-anthony-san-antonio-axim-1515/",
+        "https://doi.org/10.5871/bacad/9780197267066.003.0001",
+        "https://research.manchester.ac.uk/files/192090331/Accepted_Akan_Relations.pdf"
+      ]
+    }
+  ]
+}
