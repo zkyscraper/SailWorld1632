@@ -1,0 +1,288 @@
+{
+  "version": "HIST-R053",
+  "base": "HIST-R052-ledger.json",
+  "ports": [
+    {
+      "port_id": "CHAOZHOU",
+      "port_name": "潮州",
+      "research_id": "HIST-CHAOZHOU-01",
+      "cutoff": 1632,
+      "polity_1632": "明朝潮州府；应理解为府城—韩江水运—下游出海口复合网络，不能等同现代汕头港。",
+      "geography_1632": "韩江水系连接内陆与海湾；广济桥跨韩江，桥中浮桥可开启通航。府城不是直接面向外海的深水港。",
+      "urban_form_1632": "府城城郭、城门、广济桥、河岸货运点、盐商、窑业与糖业作坊共同组成内河商埠。潮州盐商网络跨粤闽赣边界；窑业分布于大埔、饶平、海阳等地。",
+      "trade_1632": "海盐、陶瓷、土糖、渔盐、水果、夏布、木雕等经水路和沿海商路集散；具体1632出海口、货量待核。",
+      "communities": "府县官吏、盐商、水商、桥商、船户、窑工、糖业与渔业劳动者、闽粤赣商旅。",
+      "landmarks_1632": [
+        {
+          "name": "广济桥",
+          "date": "1171始建；1435重建更名；1530形成明代重要桥型",
+          "status": "1632可按明嘉靖定型阶段呈现；中段浮桥由木船连接，可开启通船。历代修缮细节待核。"
+        },
+        {
+          "name": "韩江及广济桥水道",
+          "date": "自然水系",
+          "status": "河运、潮汐与船只通行的核心空间；不得使用现代堤岸和港区。"
+        }
+      ],
+      "historical_episode": "明代潮州盐商缴纳税费并取得盐业销售资格，盐税收入与军费、地方河工存在联系；盐商与水商具有不同运输和销售路径。",
+      "local_story_or_seafaring_custom": "韩愈祈江、江水数日枯竭以便修桥的故事至少有明代文本线索，属于地方传说而非桥梁工程史实。广济桥浮桥段可开启通航，桥商与船户需协调过桥与河运。",
+      "folklore_status": "潮州韩愈祈江传说有明代文本线索，版本演变仍待校读；不把传说当史实。",
+      "quest": "《十八梭船开桥时》：安排盐船、陶瓷货船通过广济桥，协调桥商、船户和盐务票引。",
+      "scene": "外景3D表现府城东门、韩江、广济桥、河岸市集与城墙；商铺、盐商会面、官署室内采用2D原画。",
+      "cautions": [
+        "不把潮州府城等同现代汕头港。",
+        "不将清代或近代街区形态倒置到1632。",
+        "潮州窑器外销有私人海商渠道，不能一概标为官营出口。",
+        "桥体历代多次修缮，今天所有石构细节不等于1632原貌。"
+      ],
+      "sources": [
+        "https://schina-publication.hkust.edu.hk/en/node/2239",
+        "https://schina-publication.hkust.edu.hk/sites/default/files/pubs/Jour-13.2.A02.pdf",
+        "https://www.mdpi.com/2077-1444/15/12/1523",
+        "https://www.gdfao.gov.cn/zwgk/zdly/czs/content/post_1333422.html",
+        "https://ioc.ntou.edu.tw/var/file/50/1050/attach/69/pta_51085_836885_36905.pdf"
+      ],
+      "story_status": "历史制度可证；地方传说有明代文本线索",
+      "research_round": "HIST-R053"
+    },
+    {
+      "port_id": "DENGZHOU",
+      "port_name": "登州",
+      "research_id": "HIST-DENGZHOU-01",
+      "cutoff": 1632,
+      "polity_1632": "明朝登州府及登州卫海防体系；1631年孔有德兵变夺取登州，1632年前后处于叛军控制、明军反攻与战后恢复的变动期。",
+      "geography_1632": "山东半岛北岸，黄海与渤海交通节点；丹崖山、画河入海口、长山群岛及登州水道构成海防和辽东交通空间。",
+      "urban_form_1632": "登州水城、府城、卫所和水师设施依山、河、海布局。1596年海防加固后，水城墙体包砖石并增设敌台、炮台与护城河；1631兵变及战事造成城市严重破坏。",
+      "trade_1632": "传统承担辽东军需海运、兵员转运及山东沿海航运；1630年有天津运兵八千人及家属抵登州的记载。1620年代旱灾、饥荒和移民流动加剧社会压力。",
+      "communities": "登州卫军户、水师官兵、军需役夫、渔民、船户、辽东移民与难民、地方士绅及府县官员。",
+      "landmarks_1632": [
+        {
+          "name": "登州水城",
+          "date": "1376始建；1596加固改建",
+          "status": "明代海防形态；兵变损毁与修复须按具体月份区分。"
+        },
+        {
+          "name": "丹崖山/蓬莱阁区域",
+          "date": "蓬莱阁始建1061；丹崖山为自然地貌",
+          "status": "可作海上识别地标；不得出现清代及现代增建景区设施。"
+        },
+        {
+          "name": "画河河口与长山群岛航道",
+          "date": "自然地理与传统航道",
+          "status": "表现水城与海口、群岛之间航行关系；精确明末岸线待古地图复核。"
+        }
+      ],
+      "historical_episode": "1631年孔有德率兵哗变并攻占登州，短暂建立军事控制；明廷随后出兵平乱，城市设施与民生遭严重破坏。学术研究将事件与渤海湾移民、军事化和地方经济危机联系起来。",
+      "local_story_or_seafaring_custom": "未找到可确认属于1632登州港的民间传说文本。可证航运制度线索为登州作为辽东军需与兵员海运节点，船舶沿登州水道、长山群岛及天津方向分段航行。宋代“刀鱼舡”仅作历史船型背景，不冒充1632现行船制。",
+      "folklore_status": "登州港特有民间传说待核；不以现代旅游版本“八仙过海”冒充港口口述史。",
+      "quest": "《破城后的潮汐表》：在兵变余波中协助船户辨认可用泊位、寻找失散军需船员并护送平民。",
+      "scene": "外景3D表现水城、城郭、丹崖山、画河、外海与长山群岛；按1631兵变及1632日期切换城防损毁状态；官署和军帐室内2D。",
+      "cautions": [
+        "1631兵变须按游戏日期触发。",
+        "1636清军占领登州不得提前。",
+        "不得把今日蓬莱阁景区建筑群当1632原貌。",
+        "1632街区损毁范围尚无完整地图。"
+      ],
+      "sources": [
+        "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/port-city-in-northeast-china-dengzhou-in-the-long-eighteenth-century/74E598454EE3857A3E8B0A30AFBB9B2B",
+        "https://ecommons.udayton.edu/hst_fac_pub/159/",
+        "https://shandong-chorography.org/database/c6a/section/1/article/452/",
+        "https://shandong-chorography.org/database/f6/section/1/article/23/",
+        "https://en.chinaculture.org/gb/en_travel/2003-09/24/content_32404.htm",
+        "https://www.dpm.org.cn/Uploads/File/2020/03/26/u5e7c267a16857.pdf"
+      ],
+      "story_status": "兵变为可证历史事件；民间传说留缺",
+      "research_round": "HIST-R053"
+    },
+    {
+      "port_id": "PULICAT",
+      "port_name": "普利卡特",
+      "research_id": "HIST-PULICAT-01",
+      "cutoff": 1632,
+      "polity_1632": "科罗曼德尔地方奈克政权与荷兰VOC并存；Pulicat为VOC重要据点，但不是荷兰主权殖民地。",
+      "geography_1632": "普利卡特潟湖与孟加拉湾之间的浅水海岸，港口依赖潟湖、沙洲与沿岸小船；远洋船按季风、浅滩和锚地安排装卸。",
+      "urban_form_1632": "Fort Geldria、VOC商馆、造币设施、仓储、印度织工和商人聚落、宗教场所及潟湖岸线共同组成港市。1665—1668年城市图不可直接当1632现场图。",
+      "trade_1632": "VOC采购棉布，尤其面向马鲁古群岛的pintadoes等彩绘/印花棉布；地方商人Chetti Achyutappa作为首席商人和外交中介，参与跨港贸易。",
+      "communities": "地方奈克官员、泰米尔商人、Chetti商人、织工与染工、VOC职员、葡萄牙商人、穆斯林海商、船户与造币工匠。",
+      "landmarks_1632": [
+        {
+          "name": "Fort Geldria",
+          "date": "1610—1613年间建立，1613年获地方统治者许可建堡",
+          "status": "1632已存在，为VOC贸易与防御中心；不可将公司据点等同整座城市。"
+        },
+        {
+          "name": "普利卡特潟湖",
+          "date": "自然地理",
+          "status": "浅水转运、渔业和沿岸航行的关键地貌。"
+        },
+        {
+          "name": "VOC造币所",
+          "date": "1615设立",
+          "status": "可作为铸造铜kas钱币的设施线索；厂房具体布局待档案确认。"
+        }
+      ],
+      "historical_episode": "1617年Pulicat成为荷兰科罗曼德尔治理中心之一，VOC依赖本地商人采购棉布。Achyutappa在1620年代利用地区战争和王权关系拓展商贸与外交活动，1626年其商船曾运货前往Pegu。",
+      "local_story_or_seafaring_custom": "港口特有古老传说未核实。可证地方贸易习惯是织工按海外市场制作不同规格、织法和图案的棉布，商人通过预订、样布、质量分级和跨港赊购组织贸易；潟湖浅水促使货物由小船转运。",
+      "folklore_status": "地方传说待核；贸易与航运习惯有研究证据。",
+      "quest": "《一匹布的三种命运》：在织工、Chetti商人与VOC订货人之间核对布样、染料、长度和付款。",
+      "scene": "外景3D表现潟湖、沙洲、Fort Geldria、商馆和沿岸船；织坊、商馆议价、造币所室内2D。",
+      "cautions": [
+        "1665—1668年地图不得当作1632现状。",
+        "1615造币所可出现，具体建筑形态待核。",
+        "不得抹去地方奈克权力。",
+        "Achyutappa于1634年去世，须设出现期限。"
+      ],
+      "sources": [
+        "https://research.unl.pt/ws/portalfiles/portal/26468474/The_Global_Eye.pdf",
+        "https://www.academia.edu/98158393/The_Coromandel_trade_in_the_17th_century",
+        "https://www.academia.edu/31855013/THE_DUTCH_EAST_INDIA_COMPANY_SETTLEMENTS_IN_TAMIL_NADU_1602_1825_A_STUDY_IN_POLITICAL_ECONOMY_Supervisor_and_Guide",
+        "https://govtmuseumchennai.org/uploads/topics/16527876138299.pdf"
+      ],
+      "story_status": "贸易故事可证；民间传说留缺",
+      "research_round": "HIST-R053"
+    },
+    {
+      "port_id": "NAGAPATTINAM",
+      "port_name": "纳加帕蒂南",
+      "research_id": "HIST-NAGAPATTINAM-01",
+      "cutoff": 1632,
+      "polity_1632": "坦贾武尔奈克王权与葡萄牙商贸据点并存；1632仍非荷兰控制港。1632年地方奈克势力攻击葡萄牙据点，显示葡萄牙商贸地位依赖地方政治关系。",
+      "geography_1632": "科罗曼德尔海岸南段、卡维里河三角洲东缘浅岸港口；腹地连接稻米产区、内河渠道和沿海航线。",
+      "urban_form_1632": "海岸锚地、地方商人聚落、葡萄牙贸易活动区、稻米集散和近海小船构成港口功能。尚无足够可靠图像复原1632城墙、教堂或海关建筑外观。",
+      "trade_1632": "纳加帕蒂南是卡维里三角洲稻米贸易的重要出口口岸，并与斯里兰卡、马来半岛和东南亚保持贸易联系。科罗曼德尔棉布是区域出口重要品类。",
+      "communities": "坦贾武尔奈克官员、葡萄牙商人和船员、泰米尔稻米商、织工、穆斯林海商、地方渔民和船户。",
+      "landmarks_1632": [
+        {
+          "name": "纳加帕蒂南浅岸锚地",
+          "date": "历史自然地理；精确17世纪岸线待考",
+          "status": "以浅水、沙岸和近海小船转运表现，不用现代港池。"
+        },
+        {
+          "name": "卡维里河三角洲水道网络",
+          "date": "自然与农业水利体系",
+          "status": "作为稻米集散腹地和沿岸交通背景；1632河口分汊需进一步核对。"
+        },
+        {
+          "name": "葡萄牙商贸聚落（位置待核）",
+          "date": "17世纪前期有葡萄牙贸易活动",
+          "status": "仅作低密度商业空间，不虚构城堡或宏大教堂。"
+        }
+      ],
+      "historical_episode": "1632年坦贾武尔奈克势力攻击纳加帕蒂南葡萄牙据点；1645葡萄牙海关条例、1658荷兰夺港均属于后续时间线。",
+      "local_story_or_seafaring_custom": "未核实纳加帕蒂南特有民间传说。可证港口习惯是稻米和棉布经浅岸小船与河道分段集运，地方官员、税吏和商人通过关税及通行许可协商；1645海关规章只能作为未来档案线索。",
+      "folklore_status": "民间传说待核；地方港俗仅记录贸易、税务与浅岸转运制度。",
+      "quest": "《三角洲的米船》：在稻米丰歉、潮汐、港税与船期之间安排货运，处理奈克官员与葡萄牙商人的货权争议。",
+      "scene": "外景3D表现浅岸、三角洲水道、近海渔船和货船；城镇建筑只按证据呈现；官署与商馆室内2D。",
+      "cautions": [
+        "1632仍处奈克王权与葡萄牙势力互动期，不提前1658荷兰占领。",
+        "1645海关条例不得放入1632。",
+        "不得提前荷兰堡垒和殖民城市规划。",
+        "本轮未找到足够证据复原具体街区和两处人工地标。"
+      ],
+      "sources": [
+        "https://journal.southindianhistorycongress.org/journals/articles/2020/SIHC_2020_321.pdf",
+        "https://www.academia.edu/37943408/_One_thing_leads_to_another_Indian_Textiles_and_the_Early_Globalization_of_Style_",
+        "https://www.lse.ac.uk/Economic-History/Assets/Documents/Research/GEHN/Helsinki/HELSINKIPrakash.pdf",
+        "https://www.tnhc.org.in/docs/proceedings/Pollachi-2010.pdf"
+      ],
+      "story_status": "1632地方军事冲突可证；民间传说留缺",
+      "research_round": "HIST-R053"
+    },
+    {
+      "port_id": "DAMAN",
+      "port_name": "达曼",
+      "research_id": "HIST-DAMAN-01",
+      "cutoff": 1632,
+      "polity_1632": "葡萄牙Estado da Índia控制下的沿海据点；1573年阿克巴与葡萄牙方面达成安排并承认葡萄牙对达曼的控制。达曼不是莫卧儿直属港，也不应夸大为葡萄牙垄断整个西海岸。",
+      "geography_1632": "Damanganga河入海口两侧分布Moti Daman与Nani Daman；河口、沙洲和阿拉伯海沿岸航线构成港口地理。",
+      "urban_form_1632": "Moti Daman城堡1559开工、1581完成；Nani Daman圣杰罗姆堡1614开工、1672才完成，1632只能表现施工中的早期堡垒，具体进度未知。",
+      "trade_1632": "17世纪初达曼贸易规模相对苏拉特有限；是葡萄牙据点、地方商品集散和沿岸贸易节点。棉布、粮食、木材等须区分达曼本地产、古吉拉特腹地输入与过境货物。",
+      "communities": "葡萄牙驻军与官员、古吉拉特商人、织工、渔民、船户、教会人员及邻近城镇居民。",
+      "landmarks_1632": [
+        {
+          "name": "Moti Daman Fort",
+          "date": "1559开工，1581完成",
+          "status": "1632已存在；不使用现代政府建筑和旅游修复设施。"
+        },
+        {
+          "name": "Fort of St Jerome（Nani Daman）",
+          "date": "1614开工，1672完成",
+          "status": "1632为施工阶段，不能建成后完整城门、围墙与教堂；当年进度待核。"
+        },
+        {
+          "name": "Damanganga河口",
+          "date": "自然地理",
+          "status": "表现河口两岸港口与小船转运环境；现代河堤码头不得提前。"
+        }
+      ],
+      "historical_episode": "1559年葡萄牙重新夺取达曼并修建城防；1573年阿克巴与葡萄牙总督谈判，以敕令承认葡萄牙对达曼的控制，并约定邻近区域的宗教与贸易安排。",
+      "local_story_or_seafaring_custom": "未找到可确证的1632达曼特有民间传说或固定航海仪式。可证背景是西海岸沿岸贸易与苏拉特等更大商港间的货物流动；具体船型、引水与季风出航日程待查葡萄牙航海日志。",
+      "folklore_status": "港口特有民俗待核；不将现代节庆或教会传说直接前置。",
+      "quest": "《未完工的河口堡》：在堡垒施工、河口贸易与地方商人通行之间斡旋。",
+      "scene": "外景3D表现河口两岸、Moti Daman完整堡垒、St Jerome早期施工区与沿岸船只；教堂、官署、商馆室内2D。",
+      "cautions": [
+        "St Jerome堡1632尚未完工，1672才完成。",
+        "达曼贸易规模不应夸大到苏拉特水平。",
+        "现代政府建筑、灯塔、旅游修复景观不得提前。",
+        "区域商品不等于达曼本地产。"
+      ],
+      "sources": [
+        "https://ignca.gov.in/Asi_data/7681.pdf",
+        "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/daman/fort-of-moti-daman",
+        "https://upload.wikimedia.org/wikipedia/commons/b/bd/Proceedings_of_the_Asiatic_Society_of_Bengal_%28IA_proceedingsofasi1874asia%29.pdf",
+        "https://www.indiacinehub.gov.in/index.php/location/st-jerome-fort-daman-daman-diu",
+        "https://www.icm.gov.mo/rc/viewer/pdfViewerParts/40036/3300"
+      ],
+      "story_status": "1573外交事件可证；港口民俗留缺",
+      "research_round": "HIST-R053"
+    },
+    {
+      "port_id": "AXIM",
+      "port_name": "阿克西姆",
+      "research_id": "HIST-AXIM-01",
+      "cutoff": 1632,
+      "polity_1632": "黄金海岸Akyem/Axim一带Akan、Nzema、Ahanta等地方共同体与葡萄牙Fort St Anthony据点并存；地方首领、商人和社群掌握内陆贸易网络，欧洲堡垒不等于对腹地主权统治。1642荷兰夺堡不得提前。",
+      "geography_1632": "几内亚湾西部海岸，Fort St Anthony位于岩石岬角，邻近Ankobra河口；河谷连接内陆金产区与沿海交易点。沿岸航行依赖本地独木舟和熟悉河口的引水者。",
+      "urban_form_1632": "葡萄牙Fort St Anthony、沿海市场、当地聚落、Ankobra河口与内陆商路构成复合贸易系统；堡垒与地方首领之间存在协商关系。",
+      "trade_1632": "黄金是核心高价值货物，来自内陆金产区，经Akan商人与河陆网络流向海岸；本地盐、棕榈油、独木舟及日用品也参与区域贸易。欧洲商人以布匹、金属器、玻璃珠等换金，奴隶贸易与强制劳动需正面呈现。",
+      "communities": "Akan、Axim/Nzema及Ahanta地方共同体、黄金商人、沿海渔民与独木舟船户、葡萄牙堡垒官兵和商人、翻译及中介人。",
+      "landmarks_1632": [
+        {
+          "name": "Fort St Anthony",
+          "date": "1515葡萄牙建堡",
+          "status": "1632仍由葡萄牙控制；1642年2月9日荷兰夺取前不得出现VOC占领形态。"
+        },
+        {
+          "name": "Ankobra河口与岩石岬角",
+          "date": "自然地理",
+          "status": "河口和岬角控制沿岸及内陆贸易通道；本地引水员和小船对河运至关重要。"
+        },
+        {
+          "name": "Ankobra内陆黄金商路",
+          "date": "早期近代持续使用的河陆网络",
+          "status": "以路线与商人网络表达，不提前后世殖民矿区或工业采矿设备。"
+        }
+      ],
+      "historical_episode": "1503年葡萄牙曾在Ankobra河附近设贸易点，因当地人持续攻击而放弃，后于1515年在更利于防守的岩岬建Fort St Anthony。堡垒长期依赖当地贸易伙伴和地方权力合作；1642年才被荷兰夺取。",
+      "local_story_or_seafaring_custom": "17世纪初葡萄牙材料指出欧洲船只难以直接进入河道，必须依靠当地引水员；沿岸贸易仍大量由本地渔民和独木舟/almadias承担。此为有档案研究支持的航海知识，不是民间传说。",
+      "folklore_status": "Axim港1632特有民间传说未核实；保留本地引水、独木舟和河陆商路知识。",
+      "quest": "《谁认得河口》：雇用当地引水员，协商通过河口浅水，将货物送往内陆市场，并处理欧洲商人对黄金贸易的控制企图与地方自主权。",
+      "scene": "外景3D表现岩岬堡、河口、独木舟、沿岸聚落与内陆绿林；交易谈判、商人住宅和堡内室内2D。",
+      "cautions": [
+        "1642荷兰夺堡不得提前。",
+        "矿源、采矿权和沿海交易点必须分开。",
+        "不把Akan/Nzema/Ahanta共同体附属于欧洲堡垒。",
+        "奴隶贸易须呈现被奴役者的主体性与伤害。"
+      ],
+      "sources": [
+        "https://gmmb.gov.gh/fort-st-anthony-san-antonio-axim-1515/",
+        "https://doi.org/10.5871/bacad/9780197267066.003.0001",
+        "https://research.manchester.ac.uk/files/192090331/Accepted_Akan_Relations.pdf",
+        "https://www.academia.edu/4108816/The_Ankobra_Gold_Route_Project_Studies_in_the_historical_relationship_between_Western_Ghana_and_the_Dutch",
+        "https://www.dokumen.pub/africas-gold-coast-through-portuguese-sources-1469-1680-0197267068-9780197267066.html"
+      ],
+      "story_status": "历史事件与河口航海知识有来源；民间传说留缺",
+      "research_round": "HIST-R053"
+    }
+  ]
+}
