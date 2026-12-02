@@ -35,7 +35,8 @@
 | 第一章《死人欠的银子》 | 旧1+2 | 4,422 | RWA-RESTRUCTURE-01-ch01.txt |
 | 第二章《认得这四个字的人》 | 旧3+4 | 4,480 | RWA-RESTRUCTURE-02-ch02.txt |
 | 第三章《纸上的富贵》 | 旧5+6 | 4,437 | RWA-RESTRUCTURE-03-ch03.txt |
+| 第四章《初五的船钱》 | 旧7+8 | 4,377 | RWA-RESTRUCTURE-04-ch04.txt |
 
-前三章累计13,339个非空白字符。候选累计稿：RWA-RESTRUCTURE-03-cumulative-ch01-03.txt；报告：RWA-RESTRUCTURE-03-report.md；校验：RWA-RESTRUCTURE-03-SHA256SUMS.txt。
+前四章累计17,716个非空白字符。候选累计稿：RWA-RESTRUCTURE-04-cumulative-ch01-04.txt；报告：RWA-RESTRUCTURE-04-report.md。
 
-下一步先重构旧第7+8章为候选新第四章，目标3,500—4,500个非空白字符；新剧情第16章暂缓。
+下一步先重构旧第9+10章为候选新第五章，目标3,500—4,500个非空白字符；新剧情第16章暂缓。
