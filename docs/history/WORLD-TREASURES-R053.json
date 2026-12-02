@@ -1,0 +1,299 @@
+{
+  "version": "WORLD-TREASURES-R053",
+  "base": "WORLD-TREASURES-R052",
+  "items": [
+    {
+      "id": "TREASURE-PADSHAHNAMA-RCT-1656",
+      "name": "《Padshahnama》皇家抄本",
+      "type": "宫廷编年史/绘画手稿",
+      "created": "1656—1657",
+      "1632_status": "尚未创作；不得在1632出现",
+      "known_modern_collection": "Royal Collection Trust",
+      "historical_use": "可在1656—1662时间线后段作为宫廷文化与帝王宣传作品的寻访线索",
+      "provenance_caution": "现代收藏地不代表1632或1656原始保管地；玩家取得原作需独立架空分支",
+      "sources": [
+        "https://www.rct.uk/collection/1005025/padshahnamah-padshahnamh-book-of-the-emperor",
+        "https://www.rct.uk/articles/the-padshahnamah-in-the-royal-library"
+      ]
+    },
+    {
+      "id": "TREASURE-QUTBSHAHI-CHRONICLE-LACMA",
+      "name": "库特布沙希王朝史手稿（LACMA藏本）",
+      "type": "波斯文历史手稿",
+      "created": "文本抄写于1610—1611；现存插图可能约1700年添加",
+      "1632_status": "文本手稿已存在的可能性高；不得把约1700年插图作为1632原貌",
+      "known_modern_collection": "Los Angeles County Museum of Art",
+      "historical_use": "宫廷史学、书法与王朝记忆的研究对象",
+      "provenance_caution": "现存收藏地与1632流传路径不明；原作不可重复生成",
+      "sources": [
+        "https://collections.lacma.org/object/224367"
+      ]
+    },
+    {
+      "id": "TREASURE-ROTTERDAM-DEVENTER-MAP",
+      "name": "鹿特丹城市地图（Jacob van Deventer地图系列）",
+      "type": "城市地图/测绘图",
+      "created": "约1575—1578",
+      "1632_status": "作品年代早于1632；当时具体保管地点待查",
+      "known_modern_collection": "Biblioteca Nacional de España（相关地图图像来源说明）",
+      "historical_use": "用于复原旧城三角形水系、港池和城墙；不可直接照搬1733年以后的城市扩张",
+      "provenance_caution": "地图系列的具体单幅、收藏号及1632流传史需核验",
+      "sources": [
+        "https://portusonline.org/rotterdam-a-historical-perspective-for-the-future/",
+        "https://stadsarchief.rotterdam.nl/en/rotterdam-en"
+      ]
+    },
+    {
+      "id": "TREASURE-KUSTANTINUHATANA",
+      "name": "《Kustantinuhaṭana》诗歌/颂诗传统",
+      "type": "僧伽罗语宫廷诗歌文本",
+      "created": "归于Senarat时期；现存汇编包含不同时期诗节",
+      "1632_status": "相关作品传统在Senarat时期形成；具体文本层次与抄本年代需细分",
+      "known_modern_collection": "丹麦皇家图书馆锡兰手稿目录所记录的相关文献传统",
+      "historical_use": "可用于康提宫廷文学、政治赞颂与葡萄牙战争记忆研究",
+      "provenance_caution": "不能将现代目录中的汇编本视为1632唯一原稿；具体抄本位置需查目录原条目",
+      "sources": [
+        "https://www.kb.dk/e-mat/dod/130022081838-bw.pdf"
+      ]
+    },
+    {
+      "id": "TREASURE-MQ-QUTBSHAHI-DIVAN",
+      "name": "穆罕默德·库特布沙的Dakhni诗集/Kulliyat传统",
+      "type": "诗集/宫廷文学手稿",
+      "created": "约1590—1595年相关诗作与抄本传统",
+      "1632_status": "作品传统早于1632；单件原稿保管地未确认",
+      "known_modern_collection": "不同目录与研究提及相关手稿；具体原件归属待核",
+      "historical_use": "体现戈尔康达宫廷语言、节庆、音乐与爱情诗歌文化",
+      "provenance_caution": "不得将后世插图或现代出版本冒充1632在场原件",
+      "sources": [
+        "https://www.academia.edu/12095735/Sultans_of_Deccan_India_1500_1700_Opulence_and_Fantasy"
+      ]
+    },
+    {
+      "id": "TREASURE-COROMANDEL-PAINTED-COTTON-SAMPLE",
+      "name": "科罗曼德尔印花棉布样本（类型藏品）",
+      "type": "纺织工艺品/贸易样本",
+      "created": "17世纪持续生产；具体单件年代须逐件确认",
+      "1632_status": "类型在1632可作为商品和样本出现；不得凭空指定唯一原作",
+      "known_modern_collection": "须逐件检索博物馆藏品号与来源",
+      "historical_use": "展示印染技术、图案传播、贸易样本与商人订货关系",
+      "provenance_caution": "本条为类型对象而非已确认单件；取得方式按具体样本来源与所有权决定",
+      "sources": [
+        "https://iias.asia/the-newsletter/article/european-private-trade-masulipatnam-intercultural-dynamics-pre-modern",
+        "https://www.cambridge.org/core/journals/modern-asian-studies/article/persians-pilgrims-and-portuguese-the-travails-of-masulipatnam-shipping-in-the-western-indian-ocean-15901665/BF0FEC112B138DFB6A5A8E50FF5B0B71"
+      ]
+    },
+    {
+      "id": "TREASURE-BOM-JESUS-GOA-1605",
+      "name": "果阿仁慈耶稣大教堂（Bom Jesus）",
+      "type": "建筑/宗教艺术空间",
+      "created": "1594—1605",
+      "1632_status": "已建成并可参观；其巴洛克立面与内部祭坛在1632已存在。",
+      "known_modern_collection": "旧果阿，果阿政府文化遗产记录",
+      "historical_use": "玩家可拜访、捐赠、接受教会委托或调查建筑石材来源；不可把建筑作为可搬运商品。",
+      "provenance_caution": "现代“minor basilica”称号始于1946年；1632不使用后授头衔。",
+      "sources": [
+        "https://www.goa.gov.in/places/basilica-church-for-churches/"
+      ]
+    },
+    {
+      "id": "TREASURE-SE-CATHEDRAL-GOA-1632",
+      "name": "果阿圣加大利纳主教座堂（Sé Cathedral）",
+      "type": "建筑/宗教艺术空间",
+      "created": "1562开工；1619主体大致完成；1640祝圣；1652主祭坛完成",
+      "1632_status": "主体已存在但尚未祝圣，主祭坛未全部完工。",
+      "known_modern_collection": "旧果阿",
+      "historical_use": "可触发施工捐赠、石材采购、教会仪式和建筑工匠剧情。",
+      "provenance_caution": "不得把1640祝圣、1652主祭坛完成后的形态提前。",
+      "sources": [
+        "https://www.goa.gov.in/places/se-cathedral-churche/"
+      ]
+    },
+    {
+      "id": "TREASURE-ST-FRANCIS-COCHIN-1516",
+      "name": "科钦圣方济各教堂（原圣安东尼教堂）",
+      "type": "建筑/航海历史遗址",
+      "created": "1503木构起建；1516重建",
+      "1632_status": "已存在；Vasco da Gama于1524年葬于此，遗骸约14年后运回葡萄牙。",
+      "known_modern_collection": "Fort Kochi",
+      "historical_use": "玩家可寻访达·伽马墓位、教堂碑铭、旧木构与港口记忆；可作为葡萄牙航海史剧情节点。",
+      "provenance_caution": "不得把1663年荷兰改造、1804年后英方用途或1886年改名后的所有细节提前。",
+      "sources": [
+        "https://www.keralatourism.org/kochi/st-francis-church.php",
+        "https://www.keralatourism.org/christianity/st-francis-church/77"
+      ]
+    },
+    {
+      "id": "TREASURE-MATTANCHERRY-PALACE-1555",
+      "name": "科钦马坦切里宫（Mattancherry Palace）",
+      "type": "宫廷建筑/壁画空间",
+      "created": "约1555年葡萄牙人建造并赠予科钦王室",
+      "1632_status": "作为科钦王室宫殿使用；荷兰1663年后的修缮尚未发生。",
+      "known_modern_collection": "Mattancherry, Kochi",
+      "historical_use": "可通过本地王室礼仪、礼物和商人引荐进入；室内全部以静态原画表现。",
+      "provenance_caution": "不可将后世“Dutch Palace”称谓及1663年后的装饰修改当成1632原貌。",
+      "sources": [
+        "https://www.keralatourism.org/kerala-article/2022/mattancherry-palace/1179",
+        "https://www.keralatourism.org/kochi/dutch-palace-mattancherry.php"
+      ]
+    },
+    {
+      "id": "TREASURE-A-FAMOSA-MALACCA-1511",
+      "name": "马六甲A Famosa石堡／Porta de Santiago",
+      "type": "军事建筑/城防工程",
+      "created": "1511年葡萄牙征服后修建",
+      "1632_status": "仍由葡萄牙控制，是马六甲海峡重要防御设施。",
+      "known_modern_collection": "马六甲历史城堡遗址",
+      "historical_use": "玩家可参观炮台、参与城防修缮、获取海峡通行情报或在围城背景任务中工作。",
+      "provenance_caution": "1641年荷兰夺城后才出现的VOC徽记与荷兰建筑不得提前。",
+      "sources": [
+        "https://visitmelaka.com.my/index.php/culture-heritagemenu/history",
+        "https://www.cambridge.org/core/journals/journal-of-southeast-asian-history/article/abs/malacca-fort/F33096998DC31CFE70EE7023AC045998"
+      ]
+    },
+    {
+      "id": "TREASURE-SAN-AGUSTIN-MANILA-1607",
+      "name": "马尼拉圣奥古斯丁教堂",
+      "type": "建筑/木雕艺术空间",
+      "created": "1587年起石造，1607年完工",
+      "1632_status": "已存在；是Intramuros城内重要宗教与城市建筑。",
+      "known_modern_collection": "Intramuros, Manila",
+      "historical_use": "玩家可拜访教会、委托绘画或雕刻、查阅商人墓碑与航海捐赠记录。",
+      "provenance_caution": "不要把1762年英军占领、1898年美西战争或1945年战事造成的破坏提前。",
+      "sources": [
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-san-agustin-2/",
+        "https://ncca.gov.ph/about-ncca-3/subcommissions/subcommission-on-cultural-heritagesch/monuments-and-sites/16th-to-19th-century-church-architecture-in-the-philippines/"
+      ]
+    },
+    {
+      "id": "TREASURE-ANTIPOLO-WOODEN-IMAGE-1626",
+      "name": "Tabora自新西班牙带来的木雕圣母像（后称安提波罗圣母）",
+      "type": "木雕圣像/可移动文物",
+      "created": "早17世纪；1626年由Juan Niño de Tabora自Acapulco带至菲律宾",
+      "1632_status": "已抵达菲律宾；Tabora去世后交由耶稣会安置。正式“Paz y Buen Viaje”称号由1653年法令授予，1632不得提前使用。",
+      "known_modern_collection": "今位于Antipolo；此为后世保管地，不代表1632时已处于现代教堂建筑内。",
+      "historical_use": "可通过总督随行人员、船员和耶稣会士了解圣像的跨太平洋旅程；若设计为寻访/护送任务，不能让玩家随意盗取供奉圣像。",
+      "provenance_caution": "1653正式称号、1639年事件和1746年航行故事均属于1632之后。",
+      "sources": [
+        "https://epa.culturalcenter.gov.ph/3/82/2248/",
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/nuestra-senora-de-la-paz-y-buen-viaje/"
+      ]
+    },
+    {
+      "id": "TREASURE-BATAVIA-1632-CITY-PLAN-LEAD",
+      "name": "巴达维亚1632年城市测绘图（档案线索）",
+      "type": "城市地图/工程档案",
+      "created": "1632年地图序列之一；具体原件编号与绘制者待查",
+      "1632_status": "UNESCO印尼提名档案记载1619、1622、1627、1632、1635、1650等阶段地图可用于比较城市发展；本轮尚未识别1632原图的确切馆藏编号。",
+      "known_modern_collection": "需继续查荷兰国家档案馆及VOC地图目录；暂不标注收藏机构。",
+      "historical_use": "可设计为高价值测绘档案寻访任务，帮助玩家识别城堡、河道、仓库与尚在施工的街区。",
+      "provenance_caution": "不得将1650完整城镇图冒充1632原图；本条当前只是档案检索线索，不作为已定位可购买/抢掠的实体作品。",
+      "sources": [
+        "https://whc.unesco.org/en/tentativelists/6010/",
+        "https://jhna.org/articles/dutch-batavia-exposing-hierarchy-dutch-colonial-city/"
+      ]
+    },
+    {
+      "id": "TREASURE-CHAOZHOU-GUANGJI-BRIDGE",
+      "name": "潮州广济桥明嘉靖定型阶段",
+      "type": "不可移动桥梁/水运工程",
+      "date": "1171始建；1435重建；1530明代形制",
+      "status1632": "已存在；中段浮桥由木船连接并可开合。",
+      "provenance": "公共基础设施，非可移动收藏品。",
+      "access": "参观、测绘、记录；不可拆卸或抢掠。",
+      "sources": [
+        "https://www.mdpi.com/2077-1444/15/12/1523",
+        "https://www.gdfao.gov.cn/zwgk/zdly/czs/content/post_1333422.html"
+      ]
+    },
+    {
+      "id": "TREASURE-DENGZHOU-WATER-CITY",
+      "name": "登州水城万历二十四年海防形态",
+      "type": "不可移动城防工程",
+      "date": "1376始建；1596加固",
+      "status1632": "存在，但受1631—1632兵变及战事影响，损毁范围待按月份核实。",
+      "provenance": "明代海防设施。",
+      "access": "参观、记录、修缮任务；不可移动。",
+      "sources": [
+        "https://shandong-chorography.org/database/f6/section/1/article/23/",
+        "https://www.dpm.org.cn/Uploads/File/2020/03/26/u5e7c267a16857.pdf"
+      ]
+    },
+    {
+      "id": "TREASURE-PULICAT-FORT-GELDRIA",
+      "name": "普利卡特Fort Geldria",
+      "type": "不可移动堡垒/商贸据点",
+      "date": "1613年经地方统治者许可建立",
+      "status1632": "已存在，为VOC贸易与防御据点；与地方城镇空间相邻而非等同整城。",
+      "provenance": "VOC与地方政治许可关系下建立。",
+      "access": "参观、交涉、记录；不可移动。",
+      "sources": [
+        "https://www.cambridge.org/core/journals/itinerario/article/between-segregation-and-permeability-the-vocs-spatial-dilemma-in-zeelandia-facing-external-actors-and-intervening-groups-16241662/0CD6E67357FA73487FCD7A938C30ADE9",
+        "https://research.unl.pt/ws/portalfiles/portal/26468474/The_Global_Eye.pdf"
+      ]
+    },
+    {
+      "id": "TREASURE-PULICAT-KAS-MINT",
+      "name": "普利卡特VOC造币所与铜kas币制",
+      "type": "造币设施/货币工艺",
+      "date": "1615设立",
+      "status1632": "造币设施可出现；具体单枚钱币需博物馆藏品号和铸造批次确认。",
+      "provenance": "设施与单枚货币分别建档。",
+      "access": "参观造币工艺、鉴赏有编号实物；不得虚构唯一原作。",
+      "sources": [
+        "https://research.unl.pt/ws/portalfiles/portal/26468474/The_Global_Eye.pdf"
+      ]
+    },
+    {
+      "id": "TREASURE-DAMAN-MOTI-FORT",
+      "name": "达曼Moti Daman Fort",
+      "type": "不可移动城防建筑",
+      "date": "1559开工，1581完成",
+      "status1632": "已存在；葡萄牙据点主要防御空间。",
+      "provenance": "葡萄牙Estado da Índia时期防御设施。",
+      "access": "参观、测绘和守城任务；不可移动。",
+      "sources": [
+        "https://ddd.gov.in/places-centres/the-fort-of-moti-daman/",
+        "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/daman/fort-of-moti-daman"
+      ]
+    },
+    {
+      "id": "TREASURE-DAMAN-ST-JEROME-CONSTRUCTION",
+      "name": "达曼Nani Daman圣杰罗姆堡施工阶段",
+      "type": "不可移动城防建筑/施工项目",
+      "date": "1614开工，1672完成",
+      "status1632": "施工中；具体完成度无证据，不能显示完整城门、围墙与教堂形态。",
+      "provenance": "葡萄牙防御工程。",
+      "access": "施工物资、工匠与河口防御任务；不可移动。",
+      "sources": [
+        "https://ddd.gov.in/places-centres/fort-of-st-jerome-daman/",
+        "https://upload.wikimedia.org/wikipedia/commons/b/bd/Proceedings_of_the_Asiatic_Society_of_Bengal_%28IA_proceedingsofasi1874asia%29.pdf"
+      ]
+    },
+    {
+      "id": "TREASURE-AXIM-FORT-ST-ANTHONY",
+      "name": "Axim Fort St Anthony",
+      "type": "不可移动堡垒/贸易据点",
+      "date": "1515年葡萄牙建堡",
+      "status1632": "葡萄牙据点；1642荷兰夺取前不得出现VOC占领形态。",
+      "provenance": "堡垒建于当地社群和贸易网络之中。",
+      "access": "参观、记录贸易与地方政治关系；不可移动。",
+      "sources": [
+        "https://gmmb.gov.gh/fort-st-anthony-san-antonio-axim-1515/",
+        "https://doi.org/10.5871/bacad/9780197267066.003.0001"
+      ]
+    },
+    {
+      "id": "TREASURE-NAGAPATTINAM-CUSTOMS-1645",
+      "name": "纳加帕蒂南葡萄牙海关条例档案线索",
+      "type": "制度文书/档案线索",
+      "date": "1645年",
+      "status1632": "尚未形成，1632不得出现；1645后可查阅。",
+      "provenance": "学术论文转引，原始档案馆藏编号待查。",
+      "access": "1645后官署查阅，不得设为1632可交易手稿。",
+      "sources": [
+        "https://journal.southindianhistorycongress.org/journals/articles/2020/SIHC_2020_321.pdf"
+      ]
+    }
+  ]
+}
