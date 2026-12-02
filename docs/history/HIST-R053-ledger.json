@@ -1,0 +1,5026 @@
+{
+  "version": "HIST-R053",
+  "base": "HIST-R052（86/300）；R053新增六港初核。",
+  "cutoff_year": 1632,
+  "policy": "按游戏年份判定已开工/施工/完成；不确定施工形态不编造；史实、传统和原创严格区分。",
+  "records": [
+    {
+      "port_id": "MACAU",
+      "port_name": "澳门",
+      "research_id": "CULT-MACAU-01",
+      "cutoff": 1632,
+      "history": "明代中葡贸易接触港，19世纪填海改变岸线。",
+      "landmark_candidates": "妈阁庙（传统始建1488）；半岛原岸线及大炮台（1617—1626）。",
+      "story": "妈祖信仰：宋代已有救助海难的传说；具体梦中救亲版本须核早期文本。",
+      "story_status": "传统有早期证据；地方具体版本待核",
+      "original_game_quest": "《回港的香火》：救援后寻访庙旁船户，凭船员口述寻找家人。",
+      "environment_spec": "依半岛与原海岸布置庙宇、坡街、炮台；建筑仅做早期可证形态。",
+      "sources": [
+        "https://whc.unesco.org/en/list/1110/",
+        "https://www.visitmacao.org/discover-macao/discover-historical-macao/",
+        "https://www.heritage.world/sites/historic-centre-of-macao/",
+        "https://www.mdpi.com/2077-1444/11/3/123"
+      ],
+      "status": "停泊任务、主场景缩尺地标及点击巡览已接入；未实现角色步行",
+      "implemented": true,
+      "atlas_available": true,
+      "implementation_scope": "R43：4处主场景低模布局；停泊后镜头巡览、地标标记进入原三步任务。"
+    },
+    {
+      "port_id": "QUANZHOU",
+      "port_name": "泉州",
+      "research_id": "CULT-QUANZHOU-01",
+      "cutoff": 1632,
+      "history": "宋元时期形成海陆联运及跨文化贸易体系，1632年不能照搬宋元贸易规模。",
+      "landmark_candidates": "宋元时期的洛阳桥、清净寺遗存（明代形态及保存状态待核）；河口水道。",
+      "story": "妈祖海上保护信仰；从宋代海商遗存讲述跨海商贸，地方故事版本待核。",
+      "story_status": "区域传统，港口版本待核",
+      "original_game_quest": "《一封旧商信》：向不同商帮询问旧信来历，核对货品产地。",
+      "environment_spec": "石桥、河道、古城巷道、不同商帮空间；核对明末实际码头。",
+      "sources": [
+        "https://whc.unesco.org/en/list/1561/",
+        "https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227",
+        "https://www.mdpi.com/2077-1444/11/3/123"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "HIRADO",
+      "port_name": "平户",
+      "research_id": "CULT-HIRADO-01",
+      "cutoff": 1632,
+      "history": "荷兰商馆1609年开始，英国商馆1623年关闭；1632年荷兰商贸仍在此。",
+      "landmark_candidates": "早期荷兰商馆设施（1612、1616、1618、1623年扩建部分待复原）；平户海湾。",
+      "story": "浦岛传说在8世纪日本文献已有记录，可由船员转述；不是平户独有传说。",
+      "story_status": "区域古老传说；本港传播待核",
+      "original_game_quest": "《旧英商账页》：拜访日本船主和通译，寻找早已离开的英国商馆账目。",
+      "environment_spec": "山湾、早期木质货栈、日式商屋、海上转驳。",
+      "sources": [
+        "https://www.matsura.or.jp/en/history/timeline/",
+        "https://internationalheritage.dutchculture.nl/en/dutch-trading-post-hirado",
+        "https://www.mdpi.com/2077-1444/15/3/350"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "NAGASAKI",
+      "port_name": "长崎",
+      "research_id": "CULT-NAGASAKI-01",
+      "cutoff": 1632,
+      "history": "1632年处于海外贸易与禁教并行阶段，出岛尚未建成。",
+      "landmark_candidates": "长崎港山地与狭湾；1597年西坂事件发生地（只表现当时地点，非纪念设施）。",
+      "story": "浦岛与海神宫故事见8世纪文献；本地民间版本待核。",
+      "story_status": "区域古老传说；本港传播待核",
+      "original_game_quest": "《不敢寄出的信》：通过通译协助家属寻人，面对不同信仰者的现实困境。",
+      "environment_spec": "早期街巷、山坡、港湾、查验点；不建出岛。",
+      "sources": [
+        "https://nagasakidejima.jp/english/history/",
+        "https://komc.visit-kyushu.com/story/11",
+        "https://www.mdpi.com/2077-1444/15/3/350"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "MANILA",
+      "port_name": "马尼拉",
+      "research_id": "CULT-MANILA-R052",
+      "cutoff": 1632,
+      "history": "1565年起形成跨太平洋大帆船贸易，连接亚洲商品与美洲银。",
+      "landmark_candidates": "圣奥古斯丁教堂（1607年）；马尼拉湾及早期城墙（1632形态待核）。",
+      "story": "本地菲律宾口述传统的年代与原文待考，不以欧洲水手传闻代替。",
+      "story_status": "民俗缺口",
+      "original_game_quest": "《帕西格河上的两种货单》：玩家协助华商、船厂和西班牙税务官核对一批丝绸、瓷器与白银的报关记录，决定如何处理漏报、仓储和船期。",
+      "environment_spec": "湾内城墙、Fort Santiago、帕西格河、Parian、甲米地船厂必须空间关系正确；教堂、总督府和所有室内场景以原画呈现，城外湾岸和船厂用3D。",
+      "sources": [
+        "https://dev.gutenberg.org/cache/epub/39010/pg39010-images.html",
+        "https://epa.culturalcenter.gov.ph/3/82/2248/",
+        "https://journals.sagepub.com/doi/abs/10.1177/00961442211029249",
+        "https://journals.upd.edu.ph/index.php/pssr/article/download/4046/7733/",
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-san-agustin-2/",
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/nuestra-senora-de-la-paz-y-buen-viaje/",
+        "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815",
+        "https://www.nationalmuseum.gov.ph/2023/05/11/san-agustin-church/"
+      ],
+      "status": "HIST-R052实质扩展：港政、地理、商贸、地标与航海习俗已有多源证据；地方传说仍待核；未实装。",
+      "implemented": false,
+      "atlas_available": true,
+      "previous_research_id": "CULT-MANILA-01",
+      "research_round": "HIST-R052",
+      "polity_1632": "西班牙菲律宾总督辖区；Juan Niño de Tabora自1626年6月29日起任总督，1632年7月22日去世后由王室审问院暂时代行，1633年新总督到任。",
+      "geography_1632": "马尼拉湾、帕西格河口、城墙内Intramuros、河对岸华人Parian聚居区和湾内甲米地船厂/军港共同组成港口系统；城市内河桥梁与湾内船厂是关键交通设施。",
+      "urban_form_1632": "城墙与Fort Santiago、圣奥古斯丁教堂、总督府/教会设施、帕西格河桥、华人Parian聚居区、河口码头和甲米地造船设施并存。Parian在1628年3月13日遭大火，约800栋木/尼帕房屋被毁，随后数月内大部分市场街区重建；1632不是未受灾的旧街区，也不是后世石砌商业区。",
+      "trade_1632": "马尼拉大帆船贸易连接亚洲与新西班牙：亚洲商人带来中国丝绸、瓷器、香料、象牙等，换取美洲白银；港口同时维系菲律宾群岛内部、东亚和东南亚贸易。不得把所有货物都说成中国货或把白银说成唯一货币。",
+      "communities_1632": "西班牙官员与军人、奥古斯丁会等教会人士、菲律宾本地各族群商人与水手、华人Sangley商人和工匠、日本与其他亚洲商人、墨西哥及新西班牙船员。殖民统治下各群体地位和税役负担不同。",
+      "landmark_dossiers": [
+        {
+          "name": "圣奥古斯丁教堂（Intramuros）",
+          "date": "1587年开始石造，1607年完工",
+          "status": "1632已存在；内部木雕唱诗席等可依据后续实物记录，但不得把1762年英军占领后的破坏提前。"
+        },
+        {
+          "name": "Fort Santiago／城墙",
+          "date": "16世纪末形成石砌防御体系",
+          "status": "表现17世纪早期城防，不引入后期现代化炮台。"
+        },
+        {
+          "name": "帕西格河桥",
+          "date": "Tabora任内完成，约1632年",
+          "status": "可作为城市交通节点，但需避免把后期桥梁形态误作原貌。"
+        },
+        {
+          "name": "甲米地船厂与军港",
+          "date": "17世纪初已有造船与舰队设施",
+          "status": "Tabora曾修缮防御并在Cavite兴建工程；按木船船厂和海军仓储呈现。"
+        },
+        {
+          "name": "Parian华人街区",
+          "date": "16世纪已形成，1628年遭火灾",
+          "status": "Parian在1628年3月13日大火中几乎全毁，数月后多数市场区重建；1632可呈现重建后的木/尼帕建筑、行会和市场，但不能把它做成1760年代石砌Alcaiceria。"
+        }
+      ],
+      "historical_episode_verified": "Tabora在任期间组织舰队、修缮马尼拉城防、修建帕西格河桥并在甲米地兴建多项工程；他于1632年7月22日去世。玩家若在该日期之前到访可申请总督接见，之后应由临时行政机构处理政务。Parian于1628年大火后数月重建，商业生活恢复，但仍面临殖民隔离与火灾风险。",
+      "local_story_or_seafaring_custom": "大帆船远航前，船员和乘客常为航行安全祈祷，并在船上供奉圣像；1626年Tabora从Acapulco带来一尊木雕圣母像。其“和平与顺利航行”正式称号要到1653年才有公开法令，1632不能提前使用该称号。",
+      "folklore_verification_status": "菲律宾本地口述传统丰富，但西班牙殖民时期记录常带偏见；本轮只收录可追溯的船上圣像习俗与城市火灾记录，不把19世纪汇编中的泛菲律宾民俗直接写成1632马尼拉港俗。",
+      "asset_cautions": [
+        "Tabora于1632年7月22日去世，需做日期门槛。",
+        "圣母像正式称号“Paz y Buen Viaje”在1653年才由公开法令授予，1632只称木雕圣母像。",
+        "不要把后世马尼拉大教堂、后期城墙改造和现代港口设施提前。"
+      ]
+    },
+    {
+      "port_id": "HOIAN",
+      "port_name": "会安",
+      "research_id": "CULT-HOIAN-01",
+      "cutoff": 1632,
+      "history": "会安是东南亚商贸港，日本朱印船参与17世纪贸易。",
+      "landmark_candidates": "秋盆河及早期商埠水岸；具体桥梁及商宅的1632形态待考。",
+      "story": "日本桥镇水怪的传说尚未核实1632版本；暂不纳入发现物。",
+      "story_status": "民俗缺口",
+      "original_game_quest": "《三国货单》：从越南商人、日本商人、中国商人处核对丝货交接。",
+      "environment_spec": "河港、低层木质货栈、分区商铺与泊位；不用现存后世桥屋。",
+      "sources": [
+        "https://whc.unesco.org/en/list/948/",
+        "https://whc.unesco.org/en/documents/6915"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "MALACCA",
+      "port_name": "马六甲",
+      "research_id": "CULT-MALACCA-R052",
+      "cutoff": 1632,
+      "history": "15世纪马来苏丹国商港，16世纪进入葡萄牙统治阶段。",
+      "landmark_candidates": "马六甲海峡、早期葡萄牙堡垒遗址对应的历史堡区；1632完整形态需复原证据。",
+      "story": "《马来纪年》中的鼠鹿反击猎犬建城传说，1612版本为核查入口；不当史实。",
+      "story_status": "建城传说有早期文本线索；细节待校读",
+      "original_game_quest": "《海峡炮声未远》：玩家协助修复一段堡墙、护送胡椒货船穿过海峡，并在葡萄牙炮台、柔佛/亚齐商人和本地舵手之间选择航线与情报来源。",
+      "environment_spec": "海峡主航道、河口、A Famosa山丘堡区、马来村落、商馆和多族群街市；3D外景需表现城堡对航道的控制，但不要把城内做成单一欧洲街区。",
+      "sources": [
+        "https://asianethnology.org/article/2116/download",
+        "https://doi.org/10.1080/13639811.2010.489374",
+        "https://visitmelaka.com.my/index.php/culture-heritagemenu/history",
+        "https://whc.unesco.org/en/list/1223",
+        "https://www.academia.edu/18527204/Share_and_Strife_The_Strait_of_Melaka_and_the_Portuguese_16th_and_17th_centuries_",
+        "https://www.cambridge.org/core/journals/journal-of-southeast-asian-history/article/abs/changes-in-the-pattern-of-malay-politics-1629c-1655/CB3135AA69F1D16CA968AE2D6469E4C7",
+        "https://www.cambridge.org/core/journals/journal-of-southeast-asian-history/article/abs/malacca-fort/F33096998DC31CFE70EE7023AC045998",
+        "https://www.unesco.org/en/memory-world/hikayat-hang-tuah"
+      ],
+      "status": "HIST-R052实质扩展：港政、地理、商贸、地标与航海习俗已有多源证据；地方传说仍待核；未实装。",
+      "implemented": false,
+      "atlas_available": true,
+      "previous_research_id": "CULT-MALACCA-01",
+      "research_round": "HIST-R052",
+      "polity_1632": "葡萄牙控制的马六甲港城；马来苏丹王权并未因此在整个马来世界消失，柔佛、亚齐等政权持续影响海峡政治。1641年荷兰夺取马六甲是未来事件。",
+      "geography_1632": "马六甲海峡西侧马来半岛沿岸，港口依托河口、海峡航道与山丘堡区；港口价值主要来自控制印度洋—东南亚—东亚航线的节点位置，而非广阔腹地。",
+      "urban_form_1632": "A Famosa石堡、山丘炮台、城墙、葡萄牙教堂和行政设施与马来、华人、印度及其他商人社区共存。港城有多语言、多宗教、多种饮食与工艺，不能只做成欧洲堡垒。",
+      "trade_1632": "马六甲曾是东南亚最重要的转口港之一；葡萄牙时期仍连接印度洋、马来群岛、中国与日本贸易，但16—17世纪受到亚齐、柔佛、荷兰及其他商人网络挑战。胡椒、香料、棉布、丝织品、瓷器等构成重要货流，具体1632份额需逐项核。",
+      "communities_1632": "马来商人与港民、葡萄牙官兵和casados、华商、古吉拉特商人、印度商人、穆斯林海商、海峡船员、翻译和工匠。",
+      "landmark_dossiers": [
+        {
+          "name": "A Famosa／Porta de Santiago",
+          "date": "1511年葡萄牙征服后开始修建石堡，1512年前后已有堡垒",
+          "status": "1632仍是葡萄牙重要堡垒，完整防御体系应呈现；1641年荷兰接管尚未发生。"
+        },
+        {
+          "name": "圣保罗山与堡区",
+          "date": "16世纪葡萄牙时期形成",
+          "status": "作为高地观察海峡、城堡与宗教空间；不要把后期荷兰红屋等建筑放入。"
+        },
+        {
+          "name": "马六甲河口与商贸街区",
+          "date": "15世纪苏丹国及葡萄牙时期持续使用",
+          "status": "以河岸码头、商铺、翻译和多族群商人表现。"
+        }
+      ],
+      "historical_episode_verified": "1629年亚齐苏丹Iskandar Muda发动大规模攻城，葡萄牙守军成功抵御，被视为一次重要军事胜利；这场围城可成为1632年城内仍在修补防御、审视航道威胁的背景。1640—1641年荷兰长期围城和夺城不得提前。",
+      "local_story_or_seafaring_custom": "海峡港市同时依赖大型远洋船与浅吃水沿岸船只。有关葡萄牙/区域商船在荷兰监视下采用小型桨帆船规避封锁的说法，目前仅列为研究线索，尚需以葡萄牙航海日志和荷兰VOC档案核对船型、航线与年代；在核实前不把它做成固定史实。",
+      "folklore_verification_status": "《Sejarah Melayu／马来纪年》与Hang Tuah故事是重要文化材料，但不能把后世流传版本直接当作1632年码头口述原貌；鼠鹿建城传说需核查早期文本版本后再制作。",
+      "asset_cautions": [
+        "1641年荷兰夺城、VOC徽章及荷兰时期建筑不得出现在1632。",
+        "1629年亚齐围城已结束，1632只能表现其余波，不要重演未来围城。",
+        "不把马来苏丹国、柔佛和亚齐政治关系简化成单一“马来阵营”。",
+        "小型桨帆船规避荷兰监视的做法尚属研究线索，未核实前不得写成1632年确定的固定制度。"
+      ]
+    },
+    {
+      "port_id": "BATAVIA",
+      "port_name": "巴达维亚",
+      "research_id": "CULT-BATAVIA-R052",
+      "cutoff": 1632,
+      "history": "VOC于1619年建立巴达维亚，城市在1632年已有对应历史图阶段。",
+      "landmark_candidates": "芝利翁河口、1632年历史图对应的城渠布局（须取得具体图）。",
+      "story": "爪哇及当地华人海商的早期民间传统待考。",
+      "story_status": "民俗缺口",
+      "original_game_quest": "《两张尚未画完的城图》：玩家持有1619旧图和1632新图，需判断哪些运河、仓库、街区已建成，哪些仍在施工；地图不完整会造成货运和防守决策风险。",
+      "environment_spec": "河口、城堡、早期仓库、东岸街块、沼泽和城外聚落；1632场景必须留出施工空地和战后修复痕迹。室内全部使用原画，外部城市和船只用3D。",
+      "sources": [
+        "https://jhna.org/articles/dutch-batavia-exposing-hierarchy-dutch-colonial-city/",
+        "https://whc.unesco.org/en/tentativelists/6010/",
+        "https://www.atlasofmutualheritage.nl/page/9475/batavia-city-wall-of",
+        "https://www.atlasofmutualheritage.nl/page/9477/onrust-fort-eiland",
+        "https://www.batavialand.nl/en/zien-en-doen/het-schip-batavia/geschiedenis-van-de-17e-eeuwse-batavia/",
+        "https://www.cambridge.org/core/journals/international-review-of-social-history/article/labouring-transformations-of-amphibious-monsters-exploring-early-modern-globalization-diversity-and-shifting-clusters-of-labour-relations-in-the-context-of-the-dutch-east-india-company-16001800/6D2A9DF44C70C44B1AA6BFB773AFF7E2",
+        "https://www.jhna.org/articles/dutch-batavia-exposing-hierarchy-dutch-colonial-city/",
+        "https://www.vocsite.nl/geschiedenis/biografie/411/",
+        "https://www.vocsite.nl/geschiedenis/biografie/49/",
+        "https://www.vocsite.nl/geschiedenis/handelsposten/onrust/"
+      ],
+      "status": "HIST-R052实质扩展：港政、地理、商贸、地标与航海习俗已有多源证据；地方传说仍待核；未实装。",
+      "implemented": false,
+      "atlas_available": true,
+      "previous_research_id": "CULT-BATAVIA-01",
+      "research_round": "HIST-R052",
+      "polity_1632": "荷兰东印度公司（VOC）在爪哇的总部；城市于1619年在旧Jayakarta/Sunda Kelapa附近建立。Hendrik Brouwer于1632年9月接任总督，之前由Jacques Specx任职至1632年9月。",
+      "geography_1632": "芝利翁河（Ciliwung）河口的低平三角洲地带，受潮汐、淤积、洪水和沼泽影响；河流既是内陆通道，也是城市与港口的生命线。",
+      "urban_form_1632": "Kasteel Batavia城堡、早期VOC住宅与仓库为核心，城市主要沿芝利翁河东岸向南扩展，已有规整街块与围绕城堡的运河。1632年Hendrik Brouwer开始用珊瑚石修筑带棱堡的东侧城墙，替换1623年土墙及1628—1629围城后建造的临时土垒；城墙工程直到1645才完成，17世纪城镇规划到1650才完成。",
+      "trade_1632": "巴达维亚连接欧洲—亚洲远洋贸易、亚洲内部贸易、印尼群岛区域贸易以及爪哇沿海和内陆贸易。VOC运入白银并输出亚洲香料、胡椒等；城内有欧洲、华人、阿拉伯、印度和本地社群，贸易控制伴随军事力量和强制劳动制度。",
+      "communities_1632": "VOC官员和士兵、荷兰及欧亚混血居民、华人商人和工匠、爪哇及群岛船户、马尔迪克人、印度与阿拉伯商人、被奴役劳动者。城市空间存在强烈等级和隔离，不应做成平等融合的乌托邦。",
+      "landmark_dossiers": [
+        {
+          "name": "Kasteel Batavia",
+          "date": "1619年后建立并持续扩建",
+          "status": "1632为城堡与VOC权力中心，需按早期扩建阶段表现。"
+        },
+        {
+          "name": "芝利翁河与早期运河",
+          "date": "17世纪初已用于城市和港口交通",
+          "status": "1632只表现已有河道与早期水渠，不使用1645河道整治、城墙完成后的全套网格。"
+        },
+        {
+          "name": "VOC仓库与河岸装卸区",
+          "date": "1619年后逐步形成",
+          "status": "仓库主要集中在城堡与河岸附近，避免把1650年后大型城镇布局提前。"
+        },
+        {
+          "name": "Onrust修船岛",
+          "date": "17世纪初已有VOC船舶维修活动",
+          "status": "Onrust自1614/1615年起是VOC船舶维修点；1628—1629围城期间设施遭破坏，专业航运史研究指出1629年已无法使用。1632是否已恢复、恢复到何种程度仍待当年档案核查，不能默认其为成熟大型船厂。"
+        }
+      ],
+      "historical_episode_verified": "1628和1629年马塔兰军队两次围攻巴达维亚，城外聚落、堡垒设施和Onrust船舶维修设施受冲击；专业航运史研究指出1629年Onrust维修设施再度无法使用。1632年Brouwer接任后启动东侧珊瑚石城墙与棱堡工程。玩家应看到战后修复、施工和未完成城市，而非1650年完整矩形城。",
+      "local_story_or_seafaring_custom": "巴达维亚港口由VOC远洋船、群岛本地帆船和河道运输共同组成。Onrust早期承担船舶倾侧清理船底、修补船壳和重新捻缝等维修；但其设施在1629年围城期间受损，1632是否复工须查档案。城内的河流和早期运河承担运输与防御，1632仍处施工阶段。",
+      "folklore_verification_status": "尚未找到可直接定位于1632年巴达维亚港区的可靠民间传说文本；本轮以1628—1629围城记忆、河口水文和多族群港市生活作为可证故事线。",
+      "asset_cautions": [
+        "完整西侧城墙于1645年完成，17世纪城镇规划到1650年完成；1632只可表现正在施工的东侧城墙和早期东岸街区。",
+        "Onrust船舶维修设施在1629年围城后被报告为无法使用，1632复工状态未明，不得直接画成成熟大型船厂。",
+        "不要出现1707年后Stadhuis（市政厅）形态或后世完整运河城。",
+        "表现VOC贸易和多族群社会时，必须同时呈现奴役、等级和强制贸易，不可浪漫化殖民统治。"
+      ]
+    },
+    {
+      "port_id": "AYUTTHAYA",
+      "port_name": "阿瑜陀耶",
+      "research_id": "CULT-AYUTTHAYA-01",
+      "cutoff": 1632,
+      "history": "暹罗首都位于河流体系上游，是连接印度、中国的商业中心。",
+      "landmark_candidates": "玛哈泰寺、帕西善佩寺及河流环绕的古城格局；1632建筑细节待核。",
+      "story": "佛教寺院叙事与本地口述传统待查早期材料，不照搬现代旅游传说。",
+      "story_status": "民俗缺口",
+      "original_game_quest": "《逆流赴王城》：海船转驳内河小舟，向本地商家取得通行信息。",
+      "environment_spec": "河道环抱、寺塔轮廓、转驳水市与民居。",
+      "sources": [
+        "https://whc.unesco.org/en/list/576/"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "GOA",
+      "port_name": "果阿",
+      "research_id": "CULT-GOA-R052",
+      "cutoff": 1632,
+      "history": "早期葡萄牙亚洲据点，宗教建筑与印度洋海商网络交汇。",
+      "landmark_candidates": "仁慈耶稣大教堂（1605）；玫瑰圣母教堂（1549）。",
+      "story": "沙勿略墓及纪念信仰，可依据当时宗教史料处理，神迹版本待核。",
+      "story_status": "宗教史实有据；神迹传说缺口",
+      "original_game_quest": "《河口船厂的两本账》：玩家比较王室船厂账与私人商人账，发现同一批木材、火炮和工匠工钱在两套体系中重复登记；任务不预设腐败结论，让玩家追查。",
+      "environment_spec": "河湾内港、Rua Direita商街、教会广场、船厂和仓库分区；室内宫廷/教会空间全部使用独立原画，室外街道、河岸和船厂用3D。",
+      "sources": [
+        "https://academic.oup.com/edited-volume/61799/chapter-abstract/546320027",
+        "https://dokumen.pub/twilight-of-the-pepper-empire-portuguese-trade-in-southwest-india-in-the-early-seventeenth-century-0674914295.html",
+        "https://eve.fcsh.unl.pt/index.php/en/lists/india-governors-and-vice-roys-1505-1821",
+        "https://hpip.org/en/heritage/details/1530",
+        "https://journals.sagepub.com/doi/abs/10.1177/025764300902500102",
+        "https://journals.sagepub.com/doi/full/10.1177/08438714241272548",
+        "https://whc.unesco.org/en/list/234",
+        "https://www.goa.gov.in/places/basilica-church-for-churches/",
+        "https://www.goa.gov.in/places/se-cathedral-churche/"
+      ],
+      "status": "HIST-R052实质扩展：港政、地理、商贸、地标与航海习俗已有多源证据；地方传说仍待核；未实装。",
+      "implemented": false,
+      "atlas_available": true,
+      "previous_research_id": "CULT-GOA-01",
+      "research_round": "HIST-R052",
+      "polity_1632": "葡萄牙Estado da Índia的亚洲行政与教会权力中心；1632年总督/副王为D. Miguel de Noronha，第四代Linhares伯爵（1629—1635）。",
+      "geography_1632": "曼多维河河口与河湾港区；旧城沿河展开，东方是旧穆斯林堡垒/王室堡区，西侧为船厂和河岸码头；1530年葡萄牙印度首府由科钦迁至果阿后，城市沿原城墙向外扩展。游戏海图必须呈现河湾、内港和沿河城市，不可画成开放海岸上的孤立城堡。",
+      "urban_form_1632": "Rua Direita为商贸主轴，珠宝匠、金匠、商人及手工业者沿街聚集；总督与教会权力空间相邻。葡萄牙城市精英的私人贸易财富用于修建教堂、学院、医院及公共机构。17世纪初疾病与荷英竞争促使部分葡萄牙居民迁往帝国边缘，非葡萄牙商人与银行家（包括萨拉斯瓦特婆罗门）在商业中日益重要。",
+      "trade_1632": "果阿是Estado da Índia的行政、军事、宗教中心，也是葡萄牙远洋航线与亚洲内部贸易枢纽；当地存在王室大型船厂Ribeira Grande，兼有造船、维修、军需、铸炮及造币功能。不得把所有印度洋贸易写成葡萄牙独占，亚洲商人和地方政权仍是网络主体。",
+      "communities_1632": "葡萄牙王室官员、天主教教会团体、casados（在亚洲定居并经营私贸的葡萄牙人及其家庭）、萨拉斯瓦特婆罗门商人与银行家、印度本地商人、船匠和河港劳工。不同群体权力并不平等。",
+      "landmark_dossiers": [
+        {
+          "name": "仁慈耶稣大教堂（Bom Jesus）",
+          "date": "1594奠基，1605完工",
+          "status": "1632已存在；以早期巴洛克立面和黑色玄武岩细部呈现，不加后世增建。"
+        },
+        {
+          "name": "圣加大利纳主教座堂（Sé Cathedral）",
+          "date": "1562开工，1619主体大致完成；1640祝圣，主祭坛1652完成",
+          "status": "1632仍未祝圣，祭坛未全部完成；必须呈现未完成阶段，不得提前加入1652年形态。"
+        },
+        {
+          "name": "Rua Direita商街",
+          "date": "16世纪后期形成城市商业核心",
+          "status": "Rua Direita沿线有商人、交易者、工匠及马匹/奴隶交易设施；它是城内商业轴线，不是现代旅游街景。"
+        },
+        {
+          "name": "Ribeira Grande王室船厂",
+          "date": "16世纪已运作，1530年已有造船活动",
+          "status": "Ribeira Grande/Ribeira das Naus综合区包括造船、维修、军械库、铸炮、铸币和海军仓储；本地工匠在16世纪已掌握欧洲船型技术，1530已有造船活动。不得画成现代干船坞。"
+        }
+      ],
+      "historical_episode_verified": "果阿的繁华不只是教堂和王室权力：casados通过亚洲内部贸易积累财富，城市建筑将商业财富转化为政治与宗教形象；17世纪的疾病、荷兰与英国海上压力又推动人口和商业重心变化。",
+      "local_story_or_seafaring_custom": "葡萄牙Carreira da Índia远洋船队由果阿作为欧洲—亚洲航线的重要集结/出发节点，使用年度大型naus/carracks船队；船队受季风和航路风险制约。Ribeira Grande承担造船、修船、火炮铸造、造币和船材装备。游戏可表现季风窗口、船队集结和维修账务，不编造未经证实的节庆仪式。",
+      "folklore_verification_status": "尚未找到可直接对应1632年果阿港市的可靠民间传说文本；神迹、圣遗物奇闻不作为可证史实。后续需查Goa Archives葡萄牙文档案及教会记录。",
+      "asset_cautions": [
+        "1632年Se Cathedral尚未祝圣，主祭坛到1652才完工。",
+        "不得把17世纪后期果阿人口和建筑状态提前。",
+        "避免把本地商人与银行家全部画成葡萄牙人。"
+      ]
+    },
+    {
+      "port_id": "LISBON",
+      "port_name": "里斯本",
+      "research_id": "CULT-LISBON-01",
+      "cutoff": 1632,
+      "history": "15—16世纪航海扩张中心；1632年为伊比利亚联合时期的葡萄牙城市。",
+      "landmark_candidates": "贝伦塔、热罗尼莫斯修道院（16世纪历史形态）。",
+      "story": "卡蒙斯1572年《卢济塔尼亚人之歌》中的阿达马斯托巨人；文学虚构。",
+      "story_status": "1572文学明确，不当民间史实",
+      "original_game_quest": "《诗人所说的海角》：购得史诗摘录，向有远航经历的船员核对航海经验。",
+      "environment_spec": "特茹河港口、丘陵老街、塔与修道院；不使用1755地震后重建城市格局。",
+      "sources": [
+        "https://whc.unesco.org/en/list/263",
+        "https://www.loc.gov/item/2021666936/",
+        "https://academic.oup.com/manchester-scholarship-online/book/24286/chapter-abstract/185950506"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "VENICE",
+      "port_name": "威尼斯",
+      "research_id": "CULT-VENICE-01",
+      "cutoff": 1632,
+      "history": "潟湖商业共和国，长期与东地中海及伊斯兰世界贸易。",
+      "landmark_candidates": "里亚尔托石桥（1591）、潟湖及大运河历史空间。",
+      "story": "828年商人带回圣马可遗物的传统叙事；海上显灵救助属于传说。",
+      "story_status": "传统与可证历史分开",
+      "original_game_quest": "《狮翼之下》：跟随船工、玻璃商与商行账房，寻找海路留下的贸易凭证。",
+      "environment_spec": "水城桥梁、窄巷、贡多拉小船及商船卸货分区。",
+      "sources": [
+        "https://tour.venice.it/venice/what-to-see/details/ponte-di-rialto",
+        "https://www.metmuseum.org/fr/essays/venice-and-the-islamic-world-828-1797",
+        "https://www.metmuseum.org/it/perspectives/the-winged-lion-of-saint-mark"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "CONSTANTINOPLE",
+      "port_name": "君士坦丁堡",
+      "research_id": "CULT-CONSTANTINOPLE-01",
+      "cutoff": 1632,
+      "history": "奥斯曼时期的海峡与帝国城市。",
+      "landmark_candidates": "圣索菲亚大教堂（537年建成，1632为清真寺）；苏莱曼尼耶建筑群（1550—1557）。",
+      "story": "海峡及宗教建筑相关口述故事待查当时奥斯曼、希腊及其他社区文献。",
+      "story_status": "民俗缺口",
+      "original_game_quest": "《海峡两岸的买主》：对照不同商人需求，了解渡海交通和多语言贸易。",
+      "environment_spec": "金角湾、海峡岸坡、清真寺天际线、集市；历史设施须逐项核验。",
+      "sources": [
+        "https://whc.unesco.org/en/list/356/"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "MOMBASA",
+      "port_name": "蒙巴萨",
+      "research_id": "CULT-MOMBASA-01",
+      "cutoff": 1632,
+      "history": "1593—1596年葡萄牙建耶稣堡保护港口，斯瓦希里本地商贸不可忽略。",
+      "landmark_candidates": "耶稣堡早期形态、蒙巴萨岛港湾。",
+      "story": "斯瓦希里海员及当地社会的早期传说待考。",
+      "story_status": "民俗缺口",
+      "original_game_quest": "《珊瑚石与季风》：拜访本地引水员和商人，获取季风航行意见。",
+      "environment_spec": "珊瑚石建筑、狭湾与早期堡区；保留本地聚居。",
+      "sources": [
+        "https://whc.unesco.org/en/list/1295/"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "KILWA",
+      "port_name": "基尔瓦",
+      "research_id": "CULT-KILWA-01",
+      "cutoff": 1632,
+      "history": "中世纪斯瓦希里沿海商贸中心；1632年规模需独立复核。",
+      "landmark_candidates": "大清真寺（11世纪，13世纪扩建）；Husuni Kubwa宫殿旧址（约1310—1333），1632保存状态待查。",
+      "story": "《基尔瓦编年史》的设拉子王朝起源传说有16世纪文本依据，历史真实性有争论。",
+      "story_status": "早期文本有据；起源主张有争论",
+      "original_game_quest": "《谁建造了这座城》：对照王朝讲述、商人记忆与古迹，不把单一族源叙事当作事实。",
+      "environment_spec": "珊瑚石遗存、穹顶和海岸；仅复原当时实际保留部分。",
+      "sources": [
+        "https://whc.unesco.org/en/list/144",
+        "https://www.cambridge.org/core/journals/history-in-africa/article/abs/kilwa-dynastic-historiography-a-critical-study/6378AC68CFD88648D91BA961D185C401",
+        "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/shirazi-colonization-of-east-africa/8D17F7DB2C4A6291F0D34501949706BF"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "ELMINA",
+      "port_name": "埃尔米纳",
+      "research_id": "CULT-ELMINA-01",
+      "cutoff": 1632,
+      "history": "1482年建早期葡萄牙堡，沿岸贸易与后续奴隶贸易历史相关。",
+      "landmark_candidates": "圣乔治堡早期形态、当地海岸和港湾。",
+      "story": "当地非洲社群的历史记忆和口述传统待考，不从殖民记录虚构其文化。",
+      "story_status": "民俗缺口",
+      "original_game_quest": "《岸上的家人》：以当地商人、渔民及家庭视角描写不平等贸易与失散。",
+      "environment_spec": "本地居民区与早期堡垒分区，不将人口买卖做成获利玩法。",
+      "sources": [
+        "https://whc.unesco.org/en/list/34"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "TABLEBAY",
+      "port_name": "桌湾（好望角锚地）",
+      "research_id": "CULT-TABLEBAY-01",
+      "cutoff": 1632,
+      "history": "1632为桌湾补给锚地而非后来殖民城市，需呈现原住民生活和交换。",
+      "landmark_candidates": "桌山、桌湾、海岸自然景观（不建殖民补给站）。",
+      "story": "1572年《卢济塔尼亚人之歌》阿达马斯托巨人，欧洲文学中的海角意象；本地科伊科伊人传说另查。",
+      "story_status": "欧洲文学已证；原住民传说缺口",
+      "original_game_quest": "《风暴之角》：绕海角前向船员听故事，停泊后根据当地交换条件补水。",
+      "environment_spec": "锚地、海湾、山体、临时补给，禁止现代城市与后世堡垒。",
+      "sources": [
+        "https://www.loc.gov/item/2021666936/",
+        "https://academic.oup.com/manchester-scholarship-online/book/24286/chapter-abstract/185950506",
+        "https://sahistory.org.za/article/arrival-jan-van-riebeeck-cape-6-april-1652"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "AMSTERDAM",
+      "port_name": "阿姆斯特丹",
+      "research_id": "CULT-AMSTERDAM-01",
+      "cutoff": 1632,
+      "history": "1613年开始城市扩张，1614—1615年部分新运河陆续开工。",
+      "landmark_candidates": "早期约旦区、王子运河与皇帝运河早期西段；1632具体建成范围需核历史图。",
+      "story": "当地海员故事需查早期船员日志，不能采用后来的幽灵船传说。",
+      "story_status": "民俗缺口",
+      "original_game_quest": "《运河边的船账》：跟随船匠和货栈商核对一份损坏的航次账册。",
+      "environment_spec": "早期运河、窄立面砖房、仓区，禁止照搬完整现代运河圈。",
+      "sources": [
+        "https://whc.unesco.org/en/urban-heritage-atlas/Amsterdam/"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "HAVANA",
+      "port_name": "哈瓦那",
+      "research_id": "CULT-HAVANA-01",
+      "cutoff": 1632,
+      "history": "16世纪后半叶成为重要西班牙船队停靠港。",
+      "landmark_candidates": "皇家力量堡（1558年开始建设）；哈瓦那湾狭窄入口。",
+      "story": "加勒比本地居民与水手传闻的早期版本待考。",
+      "story_status": "民俗缺口",
+      "original_game_quest": "《银船的归期》：码头家庭等待归船，玩家从不同商人口中拼出船队消息。",
+      "environment_spec": "狭湾、早期堡垒与码头，不建后期大型堡垒。",
+      "sources": [
+        "https://whc.unesco.org/en/list/204/"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "CARTAGENA",
+      "port_name": "卡塔赫纳",
+      "research_id": "CULT-CARTAGENA-01",
+      "cutoff": 1632,
+      "history": "1586年起建设防御设施，利用加勒比湾区的天然通道。",
+      "landmark_candidates": "早期城墙和港湾通道（16世纪基础设施，当时形态待核）。",
+      "story": "本地非洲裔与原住民口述传统须查具体早期依据。",
+      "story_status": "民俗缺口",
+      "original_game_quest": "《城墙外的渡船》：协助渡船家庭送信，调查不同人对港口历史的记忆。",
+      "environment_spec": "早期防御区、湾道、贸易和居住区，禁止后世堡垒形态。",
+      "sources": [
+        "https://whc.unesco.org/en/list/285"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "SALVADOR",
+      "port_name": "萨尔瓦多",
+      "research_id": "CULT-SALVADOR-01",
+      "cutoff": 1632,
+      "history": "1549年建立于万圣湾半岛，早期为葡萄牙美洲行政中心。",
+      "landmark_candidates": "万圣湾、上下城陡坡地形，早期城镇建筑逐项核年。",
+      "story": "当地原住民与非洲社群故事须查具体来源及传播年代。",
+      "story_status": "民俗缺口",
+      "original_game_quest": "《山坡与海湾》：从海边货栈至上城送信，经历当地多族群的日常生活。",
+      "environment_spec": "陡坡连接上城行政、下城货栈；不套用今天的巴洛克街景。",
+      "sources": [
+        "https://whc.unesco.org/en/list/309/"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "ANPING",
+      "port_name": "福建安平（安海）",
+      "research_id": "CULT-ANPING-01",
+      "cutoff": 1632,
+      "history": "宋代安海港沟通泉州与漳厦；1138年开始兴建跨湾石桥，1152年竣工，明代重修。",
+      "landmark_candidates": "安平桥（1138—1152）；瑞光塔／白塔（1152，1606年重修）。",
+      "story": "安平桥由僧人、商人、官员与地方居民共同筹建；白塔曾作为航标。地方“白塔点灯”佳话的早期年代还须核证。（地方文献及遗产资料有据；佳话具体流传年代待核）",
+      "story_status": "见原研究；不确定年代的民俗不计完成",
+      "original_game_quest": "《五里桥上的船信》：沈月娘请陈海生在石桥两端寻找旧货单，向船户询问白塔导航习惯，潮退后再转驳货物。",
+      "environment_spec": "安海与水头双岸；低矮跨湾石梁桥、航标塔与潮间浅水；校正1632岸线和塔身，不复制现代景区。",
+      "sources": [
+        "https://www.quanzhou.gov.cn/zfb/xxgk/ztxxgk/ggwhty/whssml/202305/t20230516_2880599.htm",
+        "https://www.jinjiang.gov.cn/xxgk/zdxxgk/ggwhty/whycbh/202012/t20201211_2476996.htm"
+      ],
+      "status": "停泊任务、主场景缩尺地标及点击巡览已接入；未实现角色步行",
+      "implemented": true,
+      "atlas_available": true,
+      "implementation_scope": "R43：4处主场景低模布局；停泊后镜头巡览、地标标记进入原三步任务。"
+    },
+    {
+      "port_id": "NINGBO",
+      "port_name": "宁波",
+      "research_id": "CULT-NINGBO-01",
+      "cutoff": 1632,
+      "history": "范钦于明嘉靖年间建私家藏书楼天一阁（1561—1566）。",
+      "landmark_candidates": "天一阁早期藏书楼；月湖水域。",
+      "story": "私家藏书、防火、保管书籍的文化线索；本港民间传说尚未找到可核的1632以前文本。（历史文化有据；民间传说缺口）",
+      "story_status": "见原研究；不确定年代的民俗不计完成",
+      "original_game_quest": "《海图不出楼》：受邀在外院辨认一张商船抄图；以换取抄本或提供防潮木箱为条件，不把私家藏书楼做公共图书馆。",
+      "environment_spec": "河口至内城的转驳；月湖旁早期书楼，不制作1665年增建园林。",
+      "sources": [
+        "https://www.ezhejiang.gov.cn/2016-08/05/c_557812.htm",
+        "https://en.chinaculture.org/library/2008-02/15/content_32419.htm"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "HAKATA",
+      "port_name": "博多",
+      "research_id": "CULT-HAKATA-01",
+      "cutoff": 1632,
+      "history": "12—16世纪博多是日本重要的对外贸易港；承天寺创建于1242年。",
+      "landmark_candidates": "栉田神社（传统创于757）；承天寺（1242）。",
+      "story": "祇园山笠起源传说：1241年疫病时僧人施洒祈祷水，后来形成祭礼；起源存在不同说法。（地方传统有官方介绍；1632祭礼规模及形式待核）",
+      "story_status": "见原研究；不确定年代的民俗不计完成",
+      "original_game_quest": "《博多的祈愿》：橘宗介向当地寺社侍者问明当年祭礼，帮助船员寻找返乡亲属；不复刻现代高台花车。",
+      "environment_spec": "狭街、寺社院落、货栈及转驳岸；寺社仅复原早期有证形态。",
+      "sources": [
+        "https://gofukuoka.jp/en/articles/detail/bc5fd2b1-e507-447c-a90f-6f0704964732",
+        "https://www.gofukuoka.jp/articles/detail/720ce0fb-3978-4b48-bc31-e76189899e0e"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "OSAKA",
+      "port_name": "大坂",
+      "research_id": "CULT-OSAKA-01",
+      "cutoff": 1632,
+      "history": "1615年丰臣氏大坂城毁于战争，德川幕府1620—1629年重新筑城；第二代天守1626年完成。",
+      "landmark_candidates": "德川期大坂城早期石垣与天守；大阪湾河口与城下水道（具体岸线待考）。",
+      "story": "筑城运石工事为历史背景；当地口述传说的1632前文本尚未核实。（史实有据；民俗缺口）",
+      "story_status": "见原研究；不确定年代的民俗不计完成",
+      "original_game_quest": "《石头的去向》：与石工核对旧运输契约，从河船转运石材的故事了解城下町。",
+      "environment_spec": "城郭、护城河与河港分层，远景天守采用1626版本，不照抄现存复兴天守。",
+      "sources": [
+        "https://www.city.osaka.lg.jp/kensetsu/page/0000009663.html",
+        "https://www.mlit.go.jp/tagengo-db/en/R1-01758.html"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "TAIYUAN",
+      "port_name": "大员",
+      "research_id": "CULT-TAIYUAN-01",
+      "cutoff": 1632,
+      "history": "VOC于1624年进入大员沙洲，设堡后称热兰遮城；此地与西拉雅等原住民社群、汉人海商往来。",
+      "landmark_candidates": "热兰遮城早期工程（1624起，1632图像可参考）；台江内海、沙洲和水道。",
+      "story": "当地原住民航行与贸易历史有研究；不得凭后世记录虚构1632年宗教仪式或传说。（历史有据；地方口述传统待研究）",
+      "story_status": "见原研究；不确定年代的民俗不计完成",
+      "original_game_quest": "《沙洲的两本账》：与地方通事、汉商和原住民交易者核对货单，了解水道与不同社区的利益。",
+      "environment_spec": "沙洲隔内海、船舶转驳，小规模砖堡；不将福建安平同名化，不画现代台南街道。",
+      "sources": [
+        "https://manifold.uhpress.hawaii.edu/read/7734e8a1-1db7-428d-a12d-2d39a1d1f5a7/section/6585b02f-f973-4821-b12c-0cd36db0955c",
+        "https://aziatischekeramiek.nl/en/learn/7582-the-voc-porcelain-trade-via-formosa-1624-1662"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "BANDA",
+      "port_name": "班达群岛",
+      "research_id": "CULT-BANDA-01",
+      "cutoff": 1632,
+      "history": "班达肉豆蔻经亚洲贸易网外销；VOC为垄断贸易于1621年实施暴力征服，地方社会受到严重破坏。",
+      "landmark_candidates": "拿骚堡（17世纪初）；班达火山及内湾；早期贝尔吉卡堡（1611，形态须查）。",
+      "story": "地方香料交易及港务习惯见早期文献；不能把未经证实的神话附会到原住民。（贸易史有据；本地传说缺口）",
+      "story_status": "见原研究；不确定年代的民俗不计完成",
+      "original_game_quest": "《一袋肉豆蔻的来历》：与地方种植者后人和转口商对话，查清商品来源，选择公平交易而非仅追求利润。",
+      "environment_spec": "火山岛群、香料林与港口，早期堡垒独立于居民区；不使用贝尔吉卡后期重建外形。",
+      "sources": [
+        "https://www.rijksmuseum.nl/en/collection/object/Two-Views-of-Dutch-East-India-Company-Trading-Posts-Lawec-in-Cambodia-and-Banda-in-the-Southern-Moluccas--a628c6d3e1490c939b66b14f267658a0",
+        "https://www.tandfonline.com/doi/full/10.1080/01916599.2015.1101216"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "MAKASSAR",
+      "port_name": "望加锡",
+      "research_id": "CULT-MAKASSAR-01",
+      "cutoff": 1632,
+      "history": "16世纪已有重要港口与戈瓦王权中心；塔洛与戈瓦统治者1605年接受伊斯兰教。",
+      "landmark_candidates": "松巴奥普城防与港区（16世纪起）；塔洛河口及旧王权中心。",
+      "story": "戈瓦—塔洛宫廷接受新信仰是史实；地方传说与文学传播年代仍需查证。（史实有据；民俗缺口）",
+      "story_status": "见原研究；不确定年代的民俗不计完成",
+      "original_game_quest": "《河口的两份许可》：努尔·艾莎在两处港口机构间查验商船文书，与本地商人谈判，打听香料航线。",
+      "environment_spec": "宽阔浅海岸、河口、砖土城防与木构集市；不复制殖民后期堡垒。",
+      "sources": [
+        "https://press-files.anu.edu.au/downloads/press/n7094/html/ch07.xhtml",
+        "https://www.academia.edu/3157895/2007_Islamic_Narrative_and_Authority_in_Southeast_Asia_from_the_16th_to_the_21st_Century"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "SURAT",
+      "port_name": "苏拉特",
+      "research_id": "CULT-SURAT-R052",
+      "cutoff": 1632,
+      "history": "苏拉特堡建于1540—1546年；1573年归莫卧儿控制，英国东印度公司1613年获准设商馆。",
+      "landmark_candidates": "苏拉特堡（1540—1546）；塔普蒂河、斯瓦利外锚地。",
+      "story": "大型船在斯瓦利锚泊、经河道小船转运的通商习惯见研究；地方传说待查。（17世纪初通商习惯有据；传说缺口）",
+      "story_status": "见原研究；不确定年代的民俗不计完成",
+      "original_game_quest": "《斯瓦利外锚地》：玩家安排远洋船锚泊、雇本地舵手与驳船、分批转运靛蓝和棉布，比较等待潮水、仓租、关税与货损风险。",
+      "environment_spec": "苏拉特城与斯瓦利外锚地必须在同一港口地图中表现为相隔的两个节点；河口浅滩、外锚船群、驳船、城堡、商馆与市集。",
+      "sources": [
+        "https://academic.oup.com/edited-volume/61799/chapter-abstract/546326282",
+        "https://doi.org/10.1080/03086534.2024.2370638",
+        "https://ignca.gov.in/Asi_data/66267.pdf",
+        "https://www.degruyterbrill.com/document/doi/10.1515/9789048533381-008/html",
+        "https://www.jstage.jst.go.jp/article/jjasas/2017/29/2017_33/_article/-char/en",
+        "https://www.smc.gov.in/TheCity/SuratFort"
+      ],
+      "status": "HIST-R052实质扩展：港政、地理、商贸、地标与航海习俗已有多源证据；地方传说仍待核；未实装。",
+      "implemented": false,
+      "atlas_available": true,
+      "previous_research_id": "CULT-SURAT-01",
+      "research_round": "HIST-R052",
+      "polity_1632": "莫卧儿帝国古吉拉特辖区；苏拉特总督由皇帝政府任命。英国东印度公司1613年获准设商馆，荷兰商人也在当地经营；欧洲商馆依赖莫卧儿官员许可，不拥有主权。",
+      "geography_1632": "塔普蒂河下游与阿拉伯海口；苏拉特城与外海斯瓦利锚地构成双节点港口。莫卧儿方面限制欧洲大型船直接驶入塔普蒂河，船舶在斯瓦利锚泊，再经陆路及小船转运。",
+      "urban_form_1632": "城堡/城墙、河岸商区、集市、商馆、仓库与外锚地构成港市系统。斯瓦利有欧洲商人仓库和水手居所，也有防卫设施；大型远洋船不能不顾吃水直接进入浅河。",
+      "trade_1632": "苏拉特是莫卧儿帝国西海岸最重要的远洋贸易港之一，输出古吉拉特棉布、靛蓝及多种亚洲货物；商人、银行家、掮客和经纪人连接内陆产地、红海、波斯湾与东南亚。1612年斯瓦利海战后英国势力上升，但不能把欧洲公司写成市场唯一买家。",
+      "communities_1632": "古吉拉特印度商人、Banias、帕西人、耆那教徒、穆斯林（逊尼、什叶及伊斯玛仪派）、波斯、亚美尼亚、土耳其与中亚商人；英国、荷兰及其他欧洲公司职员只是众多参与者之一。",
+      "landmark_dossiers": [
+        {
+          "name": "苏拉特堡",
+          "date": "约1540—1546年修建",
+          "status": "1632已存在，体现莫卧儿地方行政与防御；不要使用现代修复外观。"
+        },
+        {
+          "name": "塔普蒂河口",
+          "date": "自然地理",
+          "status": "河流、潮汐、浅滩决定港口转运。"
+        },
+        {
+          "name": "斯瓦利外锚地",
+          "date": "17世纪初成为欧洲公司船舶主要锚泊地",
+          "status": "斯瓦利是苏拉特的外锚地，主要供欧洲公司船只锚泊；莫卧儿朝廷限制欧洲船进入塔普蒂河，货物在苏拉特与斯瓦利之间经陆路和水路转运。"
+        },
+        {
+          "name": "英国东印度公司商馆",
+          "date": "1613年获准设立",
+          "status": "商馆是租赁/获准贸易的商业设施，不是主权堡垒。"
+        }
+      ],
+      "historical_episode_verified": "1612年英国舰队在斯瓦利海战中击退葡萄牙舰队，随后莫卧儿地方官员引导英国船只使用斯瓦利锚地；这一过程展示欧洲公司必须与莫卧儿官府和本地商人协商才能经营。",
+      "local_story_or_seafaring_custom": "典型航运流程是远洋船在斯瓦利外锚泊，再通过陆路和小船把货物运至苏拉特；关税征收与锚地管辖曾发生争议，苏拉特总督后来强化管理。可做潮汐、吃水、转运批次和关税手续玩法。",
+      "folklore_verification_status": "未核实可直接定位到1632年苏拉特港市的民间传说；以有档案支持的外锚地转运、商人谈判、季风航期作为本轮风物，不杜撰节庆。",
+      "asset_cautions": [
+        "不让大型远洋船直接穿过塔普蒂河口浅滩。",
+        "1634年沙贾汗对靛蓝贸易的专卖尝试是未来事件；1632年只能出现产地竞争、价格波动与商人议价，不能提前触发。",
+        "不要把商馆做成英国殖民城堡。"
+      ]
+    },
+    {
+      "port_id": "COCHIN",
+      "port_name": "科钦",
+      "research_id": "CULT-COCHIN-R052",
+      "cutoff": 1632,
+      "history": "葡萄牙人在1503年建立早期教堂，1516年重建；达·伽马1524年在科钦去世。",
+      "landmark_candidates": "圣安东尼教堂（1516形态，今圣方济各教堂）；马坦切里宫（16世纪中期）。",
+      "story": "宫内巴伽瓦蒂女神为当地王室守护神；当时具体仪式和宫内布置须查证。（宗教传统及建筑史有据；当时仪式待核）",
+      "story_status": "见原研究；不确定年代的民俗不计完成",
+      "original_game_quest": "《胡椒、木材与两座城》：玩家分别与本地王室供货人、葡萄牙商馆和圣多默基督徒种植者谈判，选择哪一条水道、谁做保、谁承担货损。",
+      "environment_spec": "河口沙洲、岛屿水道、上科钦本地城镇、下科钦葡萄牙区、木船修造点和胡椒仓库；所有宫廷室内用原画，外部水网与城市用3D。",
+      "sources": [
+        "https://dokumen.pub/twilight-of-the-pepper-empire-portuguese-trade-in-southwest-india-in-the-early-seventeenth-century-0674914295.html",
+        "https://irgu.unigoa.ac.in/drs/bitstream/handle/unigoa/1286/Proc_Indian_Hist_Congress_2001_385.pdf?isAllowed=y&sequence=1",
+        "https://journals.sagepub.com/doi/10.1177/0843871419860696",
+        "https://journals.sagepub.com/doi/full/10.1177/08438714241272548",
+        "https://www.keralatourism.org/kerala-article/2010/palace-mattancherry-kochi/44",
+        "https://www.keralatourism.org/kerala-article/2022/mattancherry-palace/1179",
+        "https://www.keralatourism.org/kochi/dutch-palace-mattancherry.php",
+        "https://www.keralatourism.org/kochi/st-francis-church.php"
+      ],
+      "status": "HIST-R052实质扩展：港政、地理、商贸、地标与航海习俗已有多源证据；地方传说仍待核；未实装。",
+      "implemented": false,
+      "atlas_available": true,
+      "previous_research_id": "CULT-COCHIN-01",
+      "research_round": "HIST-R052",
+      "polity_1632": "科钦王国与葡萄牙Estado da Índia之间的盟约关系并存；葡萄牙控制的下科钦与本地王权城市并非同一政治空间。1663年荷兰征服尚未发生。",
+      "geography_1632": "马拉巴尔海岸的泻湖、岛屿、水道和内河网络；上科钦位于岛屿水道上游，葡萄牙下科钦沿水道下游，外海入口受沙洲/浅滩影响，大型船舶需在外侧谨慎锚泊。",
+      "urban_form_1632": "本地王室城镇、葡萄牙城堡/商馆区、教堂、海关、集市、胡椒仓库和船厂并存。马坦切里宫是葡萄牙人在1555年前后建造并赠予科钦王室的宫殿，属于本地王权空间，不能误做成葡萄牙总督府。",
+      "trade_1632": "胡椒仍是关键货物，但贸易网络并非葡萄牙垄断。casados与本地商人、圣多默基督徒种植者、穆斯林商人和孟加拉、科罗曼德尔、马六甲、锡兰及波斯湾网络互相联系。1630年代孟加拉—科钦贸易仍有约每年40,000 xerafins的研究估算；1632年莫卧儿军队攻取葡萄牙据点Hugli后，这条通路几近中断，时间触发必须放在事件发生之后。",
+      "communities_1632": "科钦王室及其官员、葡萄牙casados、当地纳亚尔群体、圣多默基督徒、犹太社群、穆斯林海商、胡椒种植者、木匠和船匠。不同社群的宗教与商业关系复杂，不能简化为欧洲人与印度人二分。",
+      "landmark_dossiers": [
+        {
+          "name": "圣方济各教堂（原圣安东尼教堂）",
+          "date": "1503年木构教堂；1516年重建并改奉圣安东尼",
+          "status": "1632仍是葡萄牙时期形态；达·伽马1524年曾葬于此，其遗骸约14年后运回葡萄牙。"
+        },
+        {
+          "name": "马坦切里宫",
+          "date": "约1555年葡萄牙人建造并赠予科钦王室",
+          "status": "1632应呈现传统Kerala四合院式建筑与王室神庙；不得出现1663年以后荷兰修缮和后期装饰。"
+        },
+        {
+          "name": "上科钦与下科钦",
+          "date": "16—17世纪形成双城格局",
+          "status": "两地相隔水道，保留本地王权区与葡萄牙行政/商业区差异。"
+        },
+        {
+          "name": "胡椒仓库与木船作坊",
+          "date": "17世纪初已存在",
+          "status": "17世纪初可表现本地/葡萄牙船匠、小型沿岸船与修船作业；VOC在科钦建立自己的船厂是1663年征服之后，不得提前出现VOC船厂。"
+        }
+      ],
+      "historical_episode_verified": "葡萄牙私人商人casados曾通过与本地商人、种植者合作，形成跨印度洋网络；1600年后荷英竞争、宗教冲突与商人迁徙使科钦贸易承压。1630年代它仍与孟加拉保持重要商业联系，但1632年Hugli失守后这一通路受重创。",
+      "local_story_or_seafaring_custom": "科钦的胡椒运输依赖河道与沿岸小船，把内陆种植区的货物集到港口，再装入远洋船。1627年葡萄牙方面与科钦casado Andre Simoes订约，每年派一艘naveta运胡椒至葡萄牙，约定至少2000 quintals；1628和1630已有船抵里斯本。",
+      "folklore_verification_status": "本轮找到的是港市、宗教社群与贸易习俗证据，尚未核实可直接作为1632年科钦民间传说的文本；巴伽瓦蒂女神崇拜可作为后续田野与寺庙史研究线索，不把现代仪式直接搬回1632。",
+      "asset_cautions": [
+        "不得提前出现1663年荷兰征服与VOC船厂。",
+        "不得把1663年后荷兰修缮后的马坦切里宫外观当作1632年原貌。",
+        "Hugli于1632年被莫卧儿攻取，需依游戏具体月份决定事件是否已发生。",
+        "本轮关于科钦船厂的证据仅支持葡萄牙/本地造船传统；VOC专属船厂明确从1663年后才出现。"
+      ]
+    },
+    {
+      "port_id": "TRANQUEBAR",
+      "port_name": "特兰奎巴",
+      "research_id": "CULT-TRANQUEBAR-01",
+      "cutoff": 1632,
+      "history": "1620年丹麦商站设立之前，塔朗甘巴迪已是具有渔业与商业的泰米尔聚落。",
+      "landmark_candidates": "丹斯堡（1620）；马西拉马尼纳塔尔寺（1305/1306，来源纪年略异）。",
+      "story": "当地渔民及商业社群生活有历史背景；特定海神传说和仪式年代待核。（历史有据；民俗缺口）",
+      "story_status": "见原研究；不确定年代的民俗不计完成",
+      "original_game_quest": "《两种语言的港契》：泰米尔翻译协助核对当地商人和丹麦商站的合同，两边的交货条件并不完全相同。",
+      "environment_spec": "开敞沙岸、渔船与商站并置；复原初期堡垒和寺庙，不照抄后期残损或欧洲街区。",
+      "sources": [
+        "https://en.natmus.dk/historical-knowledge/historical-knowledge-the-world/asia/india/tranquebar/danish-era-1620-1845/",
+        "https://en.natmus.dk/historical-knowledge/historical-knowledge-the-world/asia/india/tranquebar/a-place-of-cultural-exchange/",
+        "https://karaikal.gov.in/tourist-place/tharangambadi/",
+        "https://samlinger.natmus.dk/es/asset/315946"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "VALLETTA",
+      "port_name": "瓦莱塔",
+      "research_id": "CULT-VALLETTA-01",
+      "cutoff": 1632,
+      "history": "1565年马耳他大围攻后，圣约翰骑士团于1566年建立瓦莱塔新城。",
+      "landmark_candidates": "圣约翰会堂（1572—1577，今共主教座堂）；大港及16世纪城市城防。",
+      "story": "围攻是有据的历史记忆；当地传说与节庆的早期流传版本尚待核实。（史实有据；民俗缺口）",
+      "story_status": "见原研究；不确定年代的民俗不计完成",
+      "original_game_quest": "《石城中的归航人》：向船匠与岛民寻访围攻年代的家族记忆，交付修船木料并记录大港地形。",
+      "environment_spec": "石灰岩城墙、狭长半岛和深水港湾；只制作1632前已存在部分，不使用后期巴洛克装饰。",
+      "sources": [
+        "https://whc.unesco.org/en/list/131/",
+        "https://beltvallettalc.gov.mt/en/churches-chapels/"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "GALLE",
+      "port_name": "加勒",
+      "research_id": "CULT-GALLE-01",
+      "cutoff": 1632,
+      "history": "16世纪葡萄牙人建立设防港镇；1632仍属葡方，1640以后才进入荷兰阶段。",
+      "landmark_candidates": "岩石半岛与天然港湾；早期葡式堡镇。",
+      "story": "当地港口民间故事的早期文本尚未核实。",
+      "story_status": "历史/景观有来源；民俗待核",
+      "original_game_quest": "《季风前的石岸》：向本地舵手核对锚泊水域，帮助商人转运货物，记录葡式旧堡与岩岸。",
+      "environment_spec": "不复制18世纪荷兰城墙与街巷，保留不规则街道和本地市集。",
+      "sources": [
+        "https://whc.unesco.org/en/list/451/",
+        "https://www.tourismsrilanka.org/about-sri-lanka/unesco-ancient-cities/galle/"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "MUSCAT",
+      "port_name": "马斯喀特",
+      "research_id": "CULT-MUSCAT-01",
+      "cutoff": 1632,
+      "history": "葡萄牙人在16世纪控制港湾，Al Mirani堡于1588年重建；具体年代有1587/1588差异。",
+      "landmark_candidates": "Al Mirani早期堡垒；山岩围合的天然港湾。",
+      "story": "阿曼本地航海传统的具体口述版本待核，不借用无出处的海怪故事。",
+      "story_status": "历史/景观有来源；民俗待核",
+      "original_game_quest": "《山口的领航人》：与本地领航者交换航路信息，替商户送淡水，识别山湾。",
+      "environment_spec": "陡峭裸岩、窄海湾、堡垒与阿曼商铺，不复制现代设施。",
+      "sources": [
+        "https://experienceoman.om/en/destinations/muscat/al-mirani-fort",
+        "https://www.omanobserver.com/article/1151867/oman/tourism/al-mirani-fort-in-muscat-opens-to-visitors"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "SANTODOMINGO",
+      "port_name": "圣多明各",
+      "research_id": "CULT-SANTODOMINGO-01",
+      "cutoff": 1632,
+      "history": "1502年殖民机构迁至奥萨马河西岸，形成以广场为核心的棋盘式城镇；须同时表现殖民压迫与非洲、原住民社会。",
+      "landmark_candidates": "奥萨马河口；早期堡垒与纪念塔。",
+      "story": "当地泰诺及非裔口述传统的年代和社区归属待研究。",
+      "story_status": "历史/景观有来源；民俗待核",
+      "original_game_quest": "《两岸的名字》：与河边船工核对地名，帮助家属寻回货物；不把殖民贸易当作无冲突的风景。",
+      "environment_spec": "西岸网格街道、早期石堡和河口泊位；不复制后代教堂立面。",
+      "sources": [
+        "https://whc.unesco.org/en/list/526"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "GENOA",
+      "port_name": "热那亚",
+      "research_id": "CULT-GENOA-01",
+      "cutoff": 1632,
+      "history": "16世纪末至17世纪初的金融与海运中心；1576年建立Rolli宫邸接待制度。",
+      "landmark_candidates": "新街（Strada Nuova）早期宫邸群；山海相逼的港口地形。",
+      "story": "官方接待制度有史料，不能当作民间传说；地方故事待考。",
+      "story_status": "历史/景观有来源；民俗待核",
+      "original_game_quest": "《不住旅店的贵客》：商人引荐、核验接待名单、送信至贵族宅邸；选择公开交易或保持独立。",
+      "environment_spec": "狭窄山坡街巷与文艺复兴宫邸，不整组照抄后期立面。",
+      "sources": [
+        "https://whc.unesco.org/en/list/1211/"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "STOCKHOLM",
+      "port_name": "斯德哥尔摩",
+      "research_id": "CULT-STOCKHOLM-01",
+      "cutoff": 1632,
+      "history": "瓦萨号1628年首航即沉没在港湾，1632年仍属近年记忆。",
+      "landmark_candidates": "港湾沉船位置的历史线索；老城大教堂中世纪部分。",
+      "story": "船厂与亲历者的记忆可作为史实背景；具体流传的民间传说待核。",
+      "story_status": "历史/景观有来源；民俗待核",
+      "original_game_quest": "《沉在湾底的荣耀》：拜访虚构船匠家属，听取不同证词、核对载重与船舶稳定性的经验；不打捞现代博物馆展品。",
+      "environment_spec": "岛间水道、旧城、木码头；不展示1961年打捞或现代瓦萨博物馆。",
+      "sources": [
+        "https://www.vasamuseet.se/en/explore/vasa-history/disaster",
+        "https://stockholmskallan.stockholm.se/post/36006"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "LONDON",
+      "port_name": "伦敦",
+      "research_id": "CULT-LONDON-01",
+      "cutoff": 1632,
+      "history": "白塔建于1078—1100年；中世纪石伦敦桥1209年竣工，其上曾建商铺与住宅。",
+      "landmark_candidates": "伦敦塔白塔；旧伦敦桥和泰晤士河。",
+      "story": "伦敦桥童谣具体1632流传形态待核，不能直接使用现代歌词。",
+      "story_status": "历史/景观有来源；民俗待核",
+      "original_game_quest": "《桥下的潮水》：向驳船工问潮汐与桥下通航习惯，为商人递交小件货物；大船停泊于合适河段。",
+      "environment_spec": "泰晤士河港、旧石桥及桥屋；不使用现代塔桥或1666年火灾后的街景。",
+      "sources": [
+        "https://www.hrp.org.uk/tower-of-london/history-and-stories/50-facts-about-the-tower-of-london/",
+        "https://www.londonmuseum.org.uk/collections/london-stories/london-bridge/"
+      ],
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "MOZAMBIQUE",
+      "port_name": "莫桑比克岛",
+      "research_id": "CULT-MOZAMBIQUE-01",
+      "cutoff": 1632,
+      "history": "10世纪起为印度洋贸易节点；16世纪葡萄牙殖民统治据点，圣塞巴斯蒂昂堡为当时修建的防御建筑。",
+      "landmark_candidates": "珊瑚石防御工事、石灰砌筑与棕榈叶屋顶聚落；具体建筑1632形态待考。",
+      "story": "地方口述故事在1632年前的具体文本未核；暂不编造民间传说。",
+      "story_status": "史实来源已筛；早期民俗待核",
+      "original_game_quest": "《珊瑚石与季风》：与本地领航者和两名船户核对补给单，辨认岸边石造建筑与不同社区的生计。",
+      "environment_spec": "狭长珊瑚岛、不同材质聚落、早期堡垒；不把19世纪城市风貌前置。",
+      "sources": [
+        "https://whc.unesco.org/en/list/599/",
+        "https://whc.unesco.org/en/activities/311/"
+      ],
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "ANGRA",
+      "port_name": "安格拉",
+      "research_id": "CULT-ANGRA-01",
+      "cutoff": 1632,
+      "history": "亚速尔群岛特塞拉岛的航海补给站，15—16世纪形成街道网络。",
+      "landmark_candidates": "天然湾、早期港镇街网，具体防御建筑年代逐项核验。",
+      "story": "地方口述故事在1632年前的具体文本未核；暂不编造民间传说。",
+      "story_status": "史实来源已筛；早期民俗待核",
+      "original_game_quest": "《大西洋的歇脚处》：给远洋船队转交淡水与修缮清单，辨别不同航线的船员口音。",
+      "environment_spec": "坡地街道、向港湾汇集的道路；不照抄地震后重修建筑。",
+      "sources": [
+        "https://whc.unesco.org/en/list/206/"
+      ],
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "PANAMA",
+      "port_name": "巴拿马旧城",
+      "research_id": "CULT-PANAMA-01",
+      "cutoff": 1632,
+      "history": "1519年西班牙建立太平洋沿岸城市；1673年迁至新址，1632仍在旧城。",
+      "landmark_candidates": "旧城街网、太平洋潮滩，具体教堂与塔楼按1632阶段核对。",
+      "story": "地方口述故事在1632年前的具体文本未核；暂不编造民间传说。",
+      "story_status": "史实来源已筛；早期民俗待核",
+      "original_game_quest": "《两片海之间》：向驮运商人问跨地峡货运情况，整理来自两侧港口的货签。",
+      "environment_spec": "低潮浅滩、旧城街区、陆路集散；不使用1673年后新城城墙，不出现现代运河。",
+      "sources": [
+        "https://whc.unesco.org/en/tentativelists/5970"
+      ],
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "RAGUSA",
+      "port_name": "拉古萨",
+      "research_id": "CULT-RAGUSA-01",
+      "cutoff": 1632,
+      "history": "13世纪起发展为地中海海上贸易强港，1632在1667年大地震之前。",
+      "landmark_candidates": "旧港、历史城墙与早期市政建筑；具体立面须避开震后改造。",
+      "story": "地方口述故事在1632年前的具体文本未核；暂不编造民间传说。",
+      "story_status": "史实来源已筛；早期民俗待核",
+      "original_game_quest": "《一纸通商凭证》：通过虚构商会核对契据及船货清册，选择诚实申报。",
+      "environment_spec": "石砌城防、狭街、亚得里亚海岸；不把震后巴洛克街景照搬。",
+      "sources": [
+        "https://whc.unesco.org/en/list/95"
+      ],
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "SEVILLE",
+      "port_name": "塞维利亚",
+      "research_id": "CULT-SEVILLE-01",
+      "cutoff": 1632,
+      "history": "与西属美洲贸易紧密相关，历史交易所后来成为印度群岛档案馆。",
+      "landmark_candidates": "哥特大教堂、吉拉尔达塔、王宫及当时的商人交易所。",
+      "story": "地方口述故事在1632年前的具体文本未核；暂不编造民间传说。",
+      "story_status": "史实来源已筛；早期民俗待核",
+      "original_game_quest": "《河上的账本》：在瓜达尔基维尔河港为商户核对货单；通过交易所听闻美洲航路。",
+      "environment_spec": "内河港非海边；摩尔与哥特建筑混合，不出现后世档案馆功能和现代桥梁。",
+      "sources": [
+        "https://whc.unesco.org/en/list/383/"
+      ],
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "BARCELONA",
+      "port_name": "巴塞罗那",
+      "research_id": "CULT-BARCELONA-01",
+      "cutoff": 1632,
+      "history": "中世纪皇家船厂是地中海造船设施；长期经历增修。",
+      "landmark_candidates": "皇家船厂的早期哥特式拱跨工棚；具体1632屋架布局待核。",
+      "story": "地方口述故事在1632年前的具体文本未核；暂不编造民间传说。",
+      "story_status": "史实来源已筛；早期民俗待核",
+      "original_game_quest": "《船棚里的旧尺》：帮工匠核验木料尺寸与订单，在码头观察不同船型。",
+      "environment_spec": "大型连续石柱拱跨船棚与城边港区，现代码头与博物馆陈设不出现。",
+      "sources": [
+        "https://www.mmb.cat/en/visit/discover/shipyards-barcelona/",
+        "https://www.mmb.cat/en/exhibitions/shipyards-and-galleys/"
+      ],
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false,
+      "atlas_available": true
+    },
+    {
+      "port_id": "NAHA",
+      "port_name": "那霸",
+      "research_id": "CULT-NAHA-01",
+      "cutoff": 1632,
+      "history": "琉球王国，1609年萨摩入侵后王统仍存；对明交往与萨摩约束并行。",
+      "historical_story": "1609年政权转折使王国商人必须兼顾不同政治关系。",
+      "landmark_candidates": "首里城；玉陵（王家陵寝，具体1632形态待核）",
+      "story": "古琉球圣地祭祀传统有遗产证据；那霸出航仪式的具体步骤待考。",
+      "story_status": "历史实践或宗教传统初核；具体地方传说待考",
+      "original_game_quest": "双重文书：通事面对不同来客，玩家核对货单而非替历史人物作决定。",
+      "environment_spec": "那霸港与首里高地分离；港湾旧岸线、渡口和道路待古图定位。",
+      "trade_npc_candidates": "陶瓷、纺织品、硫磺（候选）；通事、船户、王府文书、搬运工。",
+      "exclusions": "禁止照搬现代重建首里城及后建识名园。",
+      "sources": [
+        "https://whc.unesco.org/en/list/972",
+        "https://whc.unesco.org/document/1076",
+        "https://whc.unesco.org/en/documents/104797"
+      ],
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "BANTEN",
+      "port_name": "万丹",
+      "research_id": "CULT-BANTEN-01",
+      "cutoff": 1632,
+      "history": "爪哇西端万丹苏丹国；独立于巴达维亚，港口贸易与伊斯兰王权相联。",
+      "historical_story": "首任苏丹哈桑丁时期兴建大清真寺，体现16世纪政权与宗教中心的形成。",
+      "landmark_candidates": "万丹大清真寺早期主体；万丹湾自然锚地（古岸线待考）",
+      "story": "清真寺礼拜传统有早期建筑证据；地方海员祈航仪式待考。",
+      "story_status": "历史实践或宗教传统初核；具体地方传说待考",
+      "original_game_quest": "湿胡椒：雨后货物重量与质量发生争议，查验干燥记录。",
+      "environment_spec": "低平海岸、河口转驳、王城与市集分区；不得直接使用今日海岸。",
+      "trade_npc_candidates": "胡椒、米、布（候选）；胡椒经纪、船户、秤手、供水工。",
+      "exclusions": "Kaibon宫1815年建，排除；大清真寺塔及附属建筑各期需复核；Tasik Ardi官方条目年代与设计者存在疑点，暂不放行。",
+      "sources": [
+        "https://budaya.data.kemdikbud.go.id/cagarbudaya/objek/KB000238",
+        "https://budaya.data.kemdikbud.go.id/cagarbudaya/objek/KB000236",
+        "https://budaya.data.kemdikbud.go.id/cagarbudaya/objek/KB000237"
+      ],
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "DIU",
+      "port_name": "第乌",
+      "research_id": "CULT-DIU-01",
+      "cutoff": 1632,
+      "history": "葡萄牙控制的第乌岛据点，与古吉拉特商贸腹地相邻。",
+      "historical_story": "1535年古吉拉特苏丹与葡萄牙结盟背景下建堡，1546年重建。",
+      "landmark_candidates": "第乌堡（1535/1546）；圣保禄教堂（1601开工、1610祝圣）；Panikotha海堡（1588扩建）",
+      "story": "商船入港受管制的历史实践有地方政府资料；祈航传说待考。",
+      "story_status": "历史实践或宗教传统初核；具体地方传说待考",
+      "original_game_quest": "两种账簿：同批货物在不同计量体系下产生差异，寻找双方认可的换算。",
+      "environment_spec": "岛东端海堡与水道、城内仓储及教堂；港口潮汐与旧岸线待测。",
+      "trade_npc_candidates": "棉布、香料、粮食（候选）；古吉拉特经纪、葡语文书、驳船工、木匠。",
+      "exclusions": "现代灯塔及后期教堂装饰不得照搬。",
+      "sources": [
+        "https://diu.gov.in/tourist-place/forts/",
+        "https://diu.gov.in/tourist-place/churches/",
+        "https://diu.gov.in/tourist-place/the-fortress-of-panikotha/"
+      ],
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "JEDDAH",
+      "port_name": "吉达",
+      "research_id": "CULT-JEDDAH-01",
+      "cutoff": 1632,
+      "history": "奥斯曼统治下红海港口，与麦加圣城相联；地方权力关系待进一步核证。",
+      "historical_story": "7世纪确立麦加海上门户，朝觐和印度洋货物流通长期塑造港城。",
+      "landmark_candidates": "红海近岸珊瑚礁自然景观；通向麦加的历史陆路（具体1632城门与线路待考）",
+      "story": "海路朝觐是有历史依据的宗教旅行传统，不虚构当地传说。",
+      "story_status": "历史实践或宗教传统初核；具体地方传说待考",
+      "original_game_quest": "远行的水囊：为旅客筹备淡水和运输，尊重宗教空间与身份。",
+      "environment_spec": "浅海转驳、市场、朝觐住宿和陆路交通；具体建筑坐标待考。",
+      "trade_npc_candidates": "香料、布匹、粮食（候选）；领航员、朝觐向导、商人、供水者。",
+      "exclusions": "19世纪华丽木窗高层商宅、苏伊士运河与蒸汽船时代景观排除。",
+      "sources": [
+        "https://whc.unesco.org/en/list/1361/",
+        "https://whc.unesco.org/archive/advisory_body_evaluation/1361.pdf"
+      ],
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "VERACRUZ",
+      "port_name": "韦拉克鲁斯",
+      "research_id": "CULT-VERACRUZ-01",
+      "cutoff": 1632,
+      "history": "西班牙新西班牙总督辖区；1600年城市迁回圣胡安德乌卢阿对岸一带。",
+      "historical_story": "1518年西班牙船队到访岛屿，1519年建立殖民城镇；城址数度迁移。",
+      "landmark_candidates": "圣胡安德乌卢阿岛及早期港工（1535起）；大陆对岸沙岸及转驳水域。",
+      "story": "小艇转运旅客和货物的航海实践有INAH证据；地方海员传说待考。",
+      "story_status": "历史实践或宗教传统初核；具体地方传说待考",
+      "original_game_quest": "两岸的货单：风浪导致转驳延误，玩家处理货损与工钱争议。",
+      "environment_spec": "岛屿避风锚地与大陆城镇分离，浅水货运用小艇；旧码头形态待考。",
+      "trade_npc_candidates": "银、染料、欧洲进口品（候选）；原住民搬运工、自由或被奴役的非洲裔劳动者、商人、驳船工。",
+      "exclusions": "不能直接使用今日完整堡垒或后世监狱形态；殖民史须呈现原住民及被奴役者。",
+      "sources": [
+        "https://www.sanjuandeulua.inah.gob.mx/historia",
+        "https://www.inah.gob.mx/foto-del-dia/san-juan-de-ulua-de-templo-indigena-a-baluarte-colonial",
+        "https://revistas.inah.gob.mx/index.php/ollin/article/view/18300"
+      ],
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "PORTOBELO",
+      "port_name": "波托韦洛",
+      "research_id": "CULT-PORTOBELO-01",
+      "cutoff": 1632,
+      "history": "西班牙美洲殖民贸易体系的加勒比转运港。",
+      "historical_story": "1597年建城取代Nombre de Dios；跨地峡陆路与查格雷斯河混合运输并存。",
+      "landmark_candidates": "波托韦洛湾天然港；1590年代起的早期港防遗址对应原址（具体1632结构待考）。",
+      "story": "雨季改走河陆联运的历史运输实践有UNESCO证据；当地传说待考。",
+      "story_status": "历史实践或宗教传统初核；具体地方传说待考",
+      "original_game_quest": "雨季的货队：在道路延误与河运换装之间权衡，记录货损和劳动报酬。",
+      "environment_spec": "湾内锚地、货物临时集散、跨地峡道路；圣洛伦索位于另一处河口，不应塞进同一城。",
+      "trade_npc_candidates": "银、欧洲货物、补给粮（候选）；骡队领班、河船工、商人、仓储文书。",
+      "exclusions": "排除18世纪重建炮台及后建海关建筑；不把现代遗址当1632完整城防。",
+      "sources": [
+        "https://whc.unesco.org/en/list/135",
+        "https://whc.unesco.org/fr/list/135/"
+      ],
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "YUEGANG",
+      "port_name": "月港",
+      "research_id": "CULT-YUEGANG-01",
+      "cutoff": 1632,
+      "history": "明福建漳州府海澄县，九龙江南岸潮汐河港。",
+      "historical_story": "1566置县，1567有限开海；督饷馆改名年代有1572与1593两说，暂采学术研究1593为候选。",
+      "landmark_candidates": "督饷馆明代基址；九龙江潮汐河港。",
+      "story": "出航祈福、回港谢神见现代口述，1632具体仪式待考。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "河岸卸货、后仓、征饷文书；岸线需古图复原。",
+      "trade_npc_candidates": "瓷器、布匹、白银；书吏、窑工、船户（候选）。",
+      "original_game_quest": "一纸船引：货单与许可冲突。",
+      "exclusions": "不照搬现存码头及现代海关。",
+      "sources": [
+        "https://crlhd.xmu.edu.cn/info/1037/76202.htm",
+        "https://fujian.gov.cn/zwgk/ztzl/sczl/zhxx/202305/t20230519_6172363.htm",
+        "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202606/t20260626_7168142.htm",
+        "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202508/t20250801_6985393.htm"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://crlhd.xmu.edu.cn/info/1037/76202.htm",
+          "support": "置县、开海、1593督饷馆与海商呈文",
+          "confidence": "高"
+        },
+        {
+          "url": "https://fujian.gov.cn/zwgk/ztzl/sczl/zhxx/202305/t20230519_6172363.htm",
+          "support": "河港及1572异说",
+          "confidence": "中"
+        },
+        {
+          "url": "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202606/t20260626_7168142.htm",
+          "support": "明代考古基址",
+          "confidence": "较高"
+        },
+        {
+          "url": "https://www.fj.gov.cn/zwgk/ztzl/sxzygwzxsgzx/flsxkmh/202508/t20250801_6985393.htm",
+          "support": "现代口述祈福",
+          "confidence": "中"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "XIAMEN",
+      "port_name": "厦门（中左所）",
+      "research_id": "CULT-XIAMEN-01",
+      "cutoff": 1632,
+      "history": "明同安县嘉禾屿，中左所；岛屿与大陆隔水。",
+      "historical_story": "1394中左千户所移驻筑城；1655改思明州。",
+      "landmark_candidates": "明代卫所城；嘉禾屿天然岸线。",
+      "story": "渔船候潮与卫所查验为生活推断，具体仪式待考。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "城内军户、城外渔船与小型货栈；城门位置待考。",
+      "trade_npc_candidates": "鱼干、木料、粮食；军户、渔民、船匠（候选）。",
+      "original_game_quest": "城外的船：军户与船主争用泊位。",
+      "exclusions": "不提前使用思明州及现代填海。",
+      "sources": [
+        "https://xm.fjdsfzw.org.cn/2024-09-05/content_151781.html",
+        "https://xm.fjdsfzw.org.cn/2024-09-05/content_151776.html"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://xm.fjdsfzw.org.cn/2024-09-05/content_151781.html",
+          "support": "1394筑城、1655改名",
+          "confidence": "高"
+        },
+        {
+          "url": "https://xm.fjdsfzw.org.cn/2024-09-05/content_151776.html",
+          "support": "嘉禾屿与同安县隶属",
+          "confidence": "高"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "FUZHOU",
+      "port_name": "福州",
+      "research_id": "CULT-FUZHOU-01",
+      "cutoff": 1632,
+      "history": "明福建省城，闽江水运与琉球贡使接待节点。",
+      "historical_story": "成化年间设柔远驿；1472/1474始建异说，1667/1668重建异说。",
+      "landmark_candidates": "明代柔远驿；闽江河道。",
+      "story": "中琉使团依海岛标识航行；具体1632船次待考。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "驿馆、翻译、贡货仓与河船转运；不套用现存馆舍平面。",
+      "trade_npc_candidates": "棉布、瓷器、药材；通事、贡使随员、船工（候选）。",
+      "original_game_quest": "远方的贡使：寻找遗失的译文。",
+      "exclusions": "排除清代重建与1992修复形态。",
+      "sources": [
+        "https://fz.fjdsfzw.org.cn/wap/2023-06-02/content_126069.html",
+        "https://fz.fjdsfzw.org.cn/wap/2025-03-25/content_156865.html",
+        "https://fz.fjdsfzw.org.cn/2025-08-26/content_164710.html"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://fz.fjdsfzw.org.cn/wap/2023-06-02/content_126069.html",
+          "support": "1474、1668及接待职能",
+          "confidence": "高"
+        },
+        {
+          "url": "https://fz.fjdsfzw.org.cn/wap/2025-03-25/content_156865.html",
+          "support": "1472、1667异说",
+          "confidence": "中"
+        },
+        {
+          "url": "https://fz.fjdsfzw.org.cn/2025-08-26/content_164710.html",
+          "support": "中琉航路与货品",
+          "confidence": "较高"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "GUANGZHOU",
+      "port_name": "广州",
+      "research_id": "CULT-GUANGZHOU-01",
+      "cutoff": 1632,
+      "history": "明广东省城，珠江河运枢纽。",
+      "historical_story": "怀圣寺光塔反映早期伊斯兰海贸；唐建与宋建存在争论。",
+      "landmark_candidates": "怀圣寺光塔早期塔身；珠江古河岸。",
+      "story": "塔顶悬灯导航为地方志所列一说，不能当确定史实。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "商铺、翻译与礼拜空间；历史岸线和番商居住范围待考。",
+      "trade_npc_candidates": "丝绸、瓷器、香料；牙商、译员、商人（候选）。",
+      "original_game_quest": "光塔下的风信：比较商人口述。",
+      "exclusions": "排除1695看月楼、1935礼拜殿及1934塔刹。",
+      "sources": [
+        "https://www.gdwsw.gov.cn/shsy/content/post_29696.html",
+        "https://www.gzsqw.org.cn/c/sdfzpc/ycls/2492.jhtml"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.gdwsw.gov.cn/shsy/content/post_29696.html",
+          "support": "唐宋始建争论",
+          "confidence": "较高"
+        },
+        {
+          "url": "https://www.gzsqw.org.cn/c/sdfzpc/ycls/2492.jhtml",
+          "support": "建筑重建年代与导航传说",
+          "confidence": "较高"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "TAMSUI",
+      "port_name": "淡水",
+      "research_id": "CULT-TAMSUI-01",
+      "cutoff": 1632,
+      "history": "西班牙据点与当地原住民族社会并存，淡水河口。",
+      "historical_story": "1628进入河口，1629建圣多明哥城的记载与1628启建说并存。",
+      "landmark_candidates": "圣多明哥城早期工事；淡水河口。",
+      "story": "当地跨河交换与航行习俗待原始档案核实。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "山岗工事、河口锚泊与独立原住民聚落，不画成完整殖民城市。",
+      "trade_npc_candidates": "鹿皮、鱼货、粮食；本地商人、译员、船工（候选）。",
+      "original_game_quest": "河口的约定：协商向导报酬。",
+      "exclusions": "排除1642后荷兰堡与英国领事馆。",
+      "sources": [
+        "https://twh.boch.gov.tw/tw18/index13.htm",
+        "https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://twh.boch.gov.tw/tw18/index13.htm",
+          "support": "1628启建及荷兰新堡",
+          "confidence": "高"
+        },
+        {
+          "url": "https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf",
+          "support": "1628远征、1629筑城及旧工事",
+          "confidence": "高"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "KEELUNG",
+      "port_name": "鸡笼",
+      "research_id": "CULT-KEELUNG-01",
+      "cutoff": 1632,
+      "history": "西班牙北台湾据点，社寮岛及周边天然港湾。",
+      "historical_story": "1626自菲律宾进入鸡笼并建圣萨尔瓦多城；和平岛考古有宗教遗存。",
+      "landmark_candidates": "圣萨尔瓦多城候选；社寮岛天然岸线。",
+      "story": "跨海传教与贸易有资料，具体当地海俗待考。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "岛上据点、海峡小艇、当地聚落分开；教堂形态待考。",
+      "trade_npc_candidates": "鱼货、粮食、输入布匹；本地向导、菲律宾水手、商人（候选）。",
+      "original_game_quest": "岛上的来信：跨语言转交家信。",
+      "exclusions": "排除现代港工及后世炮台。",
+      "sources": [
+        "https://www.ner.gov.tw/Program/Episode/26061412031469975/",
+        "https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.ner.gov.tw/Program/Episode/26061412031469975/",
+          "support": "1626建城及考古概况",
+          "confidence": "中"
+        },
+        {
+          "url": "https://www.tshs.ntpc.gov.tw/files/file_pool/1/0L285384230904242355/%E3%80%90%E5%85%A7%E6%96%87%E3%80%91%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%AF%9B%E5%9F%8E%E5%8F%A4%E8%B9%9F%E5%8D%80%E4%BF%9D%E5%AD%98%E8%A8%88%E7%95%AB.pdf",
+          "support": "1626圣救主城",
+          "confidence": "高"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "EDO",
+      "port_name": "江户",
+      "research_id": "CULT-EDO-01",
+      "cutoff": 1632,
+      "history": "德川幕府治下江户，1632年将军交替时期；江户湾内水运与城下町。",
+      "historical_story": "1610允许供应幕府后剩余鱼货售予町民，形成日本桥鱼市。",
+      "landmark_candidates": "1603日本桥早期木桥；江户城早期城郭。",
+      "story": "鱼货优先供应幕府再出售的历史贸易实践，具体渔祭待考。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "城郭、武家地、町人地分区；河岸小船卸货，湾岸填海逐年考据。",
+      "trade_npc_candidates": "鲜鱼、米、木料；鱼商、船工、幕府供货人（候选）。",
+      "original_game_quest": "剩下的鱼：在供货义务与市民需求间安排货物。",
+      "exclusions": "排除现代石桥、筑地市场、后世商号及1657后填海。",
+      "sources": [
+        "https://www.mlit.go.jp/tagengo-db/en/R3-00557.html",
+        "https://edo-tokyo-museum.or.jp/en/p-exhibition/",
+        "https://www.nihonbashi-tokyo.jp/en/revitalization/history/"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.mlit.go.jp/tagengo-db/en/R3-00557.html",
+          "support": "1610鱼市起源",
+          "confidence": "高"
+        },
+        {
+          "url": "https://edo-tokyo-museum.or.jp/en/p-exhibition/",
+          "support": "1590及1603城下町发展",
+          "confidence": "高"
+        },
+        {
+          "url": "https://www.nihonbashi-tokyo.jp/en/revitalization/history/",
+          "support": "1603桥与1604道路起点",
+          "confidence": "较高"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "BUSAN",
+      "port_name": "釜山浦",
+      "research_id": "CULT-BUSAN-01",
+      "cutoff": 1632,
+      "history": "朝鲜王朝仁祖时期，东莱府釜山浦；对马贸易受管理。",
+      "historical_story": "1607豆毛浦倭馆设立，1678才迁草梁。",
+      "landmark_candidates": "豆毛浦倭馆早期址；釜山湾天然岸线。",
+      "story": "1607起朝鲜通信使外交航行有档案；不是自由贸易港。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "受限居留区、东莱官署与岸边装卸分区；不把倭馆当日本领土。",
+      "trade_npc_candidates": "米、布、输入银（候选）；东莱译官、对马商人、朝鲜船工。",
+      "original_game_quest": "两种译文：核对交易条件与通行许可。",
+      "exclusions": "排除1678草梁倭馆、1876后租界及填海。",
+      "sources": [
+        "https://www.busan.go.kr/junggu",
+        "https://www.busan.go.kr/eng/history-of-busan",
+        "https://www.busan.go.kr/eng/bsnews01/1302040"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.busan.go.kr/junggu",
+          "support": "1607豆毛浦与1678迁址",
+          "confidence": "高"
+        },
+        {
+          "url": "https://www.busan.go.kr/eng/history-of-busan",
+          "support": "东莱官员外交职责",
+          "confidence": "高"
+        },
+        {
+          "url": "https://www.busan.go.kr/eng/bsnews01/1302040",
+          "support": "1607起通信使档案",
+          "confidence": "高"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "HANGZHOU",
+      "port_name": "杭州（钱塘江航运）",
+      "research_id": "CULT-HANGZHOU-01",
+      "cutoff": 1632,
+      "history": "明浙江省城，钱塘江及运河水运节点，非直接海洋深水港。",
+      "historical_story": "南宋1165重建六和塔；南宋已有观潮与水军展示传统。",
+      "landmark_candidates": "六和塔宋代砖塔核心；西湖及钱塘潮。",
+      "story": "观潮传统有宋代证据；钱王射潮为传说，当前版本最早文本待核。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "河船与海船转运，潮汐决定靠岸窗口；西湖景观与港口分区。",
+      "trade_npc_candidates": "丝织品、茶、纸（候选）；船户、织工、观潮向导。",
+      "original_game_quest": "潮来之前：赶在潮水前完成转运。",
+      "exclusions": "排除现代钱塘江大桥及未经核实的塔外木檐。",
+      "sources": [
+        "https://www.ehangzhou.gov.cn/2018-06/14/c_242884.htm",
+        "https://whc.unesco.org/en/list/1334",
+        "https://www.ezhejiang.gov.cn/2017-10/09/c_106374_2.htm",
+        "https://www.ehangzhou.gov.cn/2018-08/16/c_271336.htm"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.ehangzhou.gov.cn/2018-06/14/c_242884.htm",
+          "support": "1165重建",
+          "confidence": "较高"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/1334",
+          "support": "西湖历史文化景观",
+          "confidence": "高"
+        },
+        {
+          "url": "https://www.ezhejiang.gov.cn/2017-10/09/c_106374_2.htm",
+          "support": "宋代观潮传统",
+          "confidence": "较高"
+        },
+        {
+          "url": "https://www.ehangzhou.gov.cn/2018-08/16/c_271336.htm",
+          "support": "钱王射潮现代传说版本",
+          "confidence": "中"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "ACEH",
+      "port_name": "亚齐",
+      "research_id": "CULT-ACEH-01",
+      "cutoff": 1632,
+      "history": "苏门答腊北端亚齐苏丹国，伊斯坎达尔·穆达在位。",
+      "historical_story": "1613征服彭亨；王室花园传统与彭亨王妃相关。",
+      "landmark_candidates": "亚齐河口自然景观；Gunongan王室花园候选（1607—1636建造区间跨1632，暂不放成品）。",
+      "story": "王妃思乡造山为地方叙事，1632前文本未核；不作为确定史实。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "河港与王宫园林分区；胡椒集散与本地商人网络，避免仅画欧洲商馆。",
+      "trade_npc_candidates": "胡椒、布匹、粮食（候选）；亚齐商人、河船工、宫廷工匠。",
+      "original_game_quest": "故乡的山：从工匠视角探访王室园林传闻。",
+      "exclusions": "排除1641后陵墓及19世纪重建大清真寺；Gunongan精确开工时间未证。",
+      "sources": [
+        "https://budaya.data.kemdikbud.go.id/cagarbudaya/objek/KB000003",
+        "https://repositori.kemendikdasmen.go.id/32371/",
+        "https://museum.acehprov.go.id/berita/kategori/pameran/kilau-abadi-dari-kandang-gunongan-kisah-lempeng-emas-sultan-iskandar-tsani"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://budaya.data.kemdikbud.go.id/cagarbudaya/objek/KB000003",
+          "support": "王室花园年代区间与Daroy河",
+          "confidence": "高"
+        },
+        {
+          "url": "https://repositori.kemendikdasmen.go.id/32371/",
+          "support": "1613彭亨及王妃叙事",
+          "confidence": "较高"
+        },
+        {
+          "url": "https://museum.acehprov.go.id/berita/kategori/pameran/kilau-abadi-dari-kandang-gunongan-kisah-lempeng-emas-sultan-iskandar-tsani",
+          "support": "1636及1641继位",
+          "confidence": "高"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "TERNATE",
+      "port_name": "特尔纳特",
+      "research_id": "CULT-TERNATE-01",
+      "cutoff": 1632,
+      "history": "北马鲁古特尔纳特苏丹国与VOC据点并存；西班牙仍在区域内活动。",
+      "historical_story": "1607荷兰获准修建奥兰治堡；1619 VOC行政中心迁巴达维亚。",
+      "landmark_candidates": "奥兰治堡早期阶段；Gamalama火山及丁香种植坡地。",
+      "story": "丁香种植与跨海贸易传统有历史研究支持；环岛祭仪早期版本待核。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "火山岛坡地、种植园、海岸仓储、苏丹政治中心与VOC据点分区。",
+      "trade_npc_candidates": "丁香、输入棉布、粮食（候选）；种植户、苏丹使者、VOC采购员。",
+      "original_game_quest": "丁香的价钱：种植户与独占采购合同冲突。",
+      "exclusions": "不套用现代王宫或修复后的堡垒轮廓。",
+      "sources": [
+        "https://www.dtphn.org/ternate",
+        "https://journal.ugm.ac.id/v3/janus/article/view/11866",
+        "https://whc.unesco.org/en/tentativelists/6828"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.dtphn.org/ternate",
+          "support": "1607堡与1619迁行政中心、丁香贸易",
+          "confidence": "较高"
+        },
+        {
+          "url": "https://journal.ugm.ac.id/v3/janus/article/view/11866",
+          "support": "堡垒跨世纪变化研究",
+          "confidence": "较高"
+        },
+        {
+          "url": "https://whc.unesco.org/en/tentativelists/6828",
+          "support": "17世纪丁香生产传统与火山坡地；预备名录非正式列名",
+          "confidence": "较高"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "BANDARABBAS",
+      "port_name": "阿巴斯港",
+      "research_id": "CULT-BANDARABBAS-01",
+      "cutoff": 1632,
+      "history": "萨法维波斯阿巴斯港，亦称Gamron/Gombroon，霍尔木兹海峡大陆岸。",
+      "historical_story": "1622波斯与英方合作夺取霍尔木兹，1623 VOC在Gamron设商馆。",
+      "landmark_candidates": "浅水大陆岸及岛间锚地；1623 VOC早期商馆候选。",
+      "story": "浅岸需小艇转运，属地理支持的运输实践；1632具体流程待档案。",
+      "story_status": "初核；地方传说的1632前文本未核",
+      "environment_spec": "离岸锚泊、小艇卸货、商馆与通往内陆的货运节点；不做现代深水码头。",
+      "trade_npc_candidates": "波斯丝、羊毛、玫瑰香精；波斯经纪人、船工、英荷商馆人员（候选）。",
+      "original_game_quest": "两家商馆：比较丝货报价与贸易特许。",
+      "exclusions": "排除17世纪末地震后重建商馆及现代港区。",
+      "sources": [
+        "https://www.iranicaonline.org/articles/bandar-e-abbasi/",
+        "https://www.atlasofmutualheritage.nl/page/5710/bandar-e-abbas",
+        "https://etheses.dur.ac.uk/9521/1/9521_6267-vol1.PDF"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.iranicaonline.org/articles/bandar-e-abbasi/",
+          "support": "浅岸、锚地、内陆交通",
+          "confidence": "高"
+        },
+        {
+          "url": "https://www.atlasofmutualheritage.nl/page/5710/bandar-e-abbas",
+          "support": "1623商馆、贸易品与后期重建",
+          "confidence": "高"
+        },
+        {
+          "url": "https://etheses.dur.ac.uk/9521/1/9521_6267-vol1.PDF",
+          "support": "1622后英方商馆谈判",
+          "confidence": "较高"
+        }
+      ],
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "PATANI",
+      "port_name": "北大年",
+      "research_id": "CULT-PATANI-01",
+      "cutoff": 1632,
+      "history": "马来穆斯林王国；河口贸易，女王姓名待核",
+      "historical_story": "1629拒绝向暹罗进贡；1634冲突属于未来事件",
+      "landmark_candidates": "北大年河口；格雷塞清真寺历史址（施工年代待核）",
+      "story": "跨语言贡贸交涉，具体礼仪待核",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "胡椒、布；译官、船商",
+      "environment_spec": "马来穆斯林王国；河口贸易，女王姓名待核；北大年河口；格雷塞清真寺历史址（施工年代待核）",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "不恢复已撤英荷商馆",
+      "sources": [
+        "https://www.jstage.jst.go.jp/article/sea1959/1959/1/1959_1_56/_article/-char/en"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.jstage.jst.go.jp/article/sea1959/1959/1/1959_1_56/_article/-char/en",
+          "support": "1629拒绝向暹罗进贡；1634冲突属于未来事件",
+          "confidence": "前轮报告转录，未重新访问",
+          "period": "1632前后，见历史故事",
+          "pending": "不恢复已撤英荷商馆"
+        }
+      ],
+      "status": "前轮补存；待重新核源",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "BRUNEI",
+      "port_name": "文莱",
+      "research_id": "CULT-BRUNEI-01",
+      "cutoff": 1632,
+      "history": "文莱苏丹国；河流与水上聚落",
+      "historical_story": "15世纪末至16世纪初沉船陶瓷反映跨海贸易",
+      "landmark_candidates": "哥打峇都历史址；文莱河水上聚落",
+      "story": "小艇通勤候选，1632流程待核",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "陶瓷、林产；船匠、水上商贩",
+      "environment_spec": "文莱苏丹国；河流与水上聚落；哥打峇都历史址；文莱河水上聚落",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "不照搬现代水村",
+      "sources": [
+        "https://www.jmm.gov.bn/1660-2/"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.jmm.gov.bn/1660-2/",
+          "support": "15世纪末至16世纪初沉船陶瓷反映跨海贸易",
+          "confidence": "前轮报告转录，未重新访问",
+          "period": "1632前后，见历史故事",
+          "pending": "不照搬现代水村"
+        }
+      ],
+      "status": "前轮补存；待重新核源",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "TIDORE",
+      "port_name": "蒂多雷",
+      "research_id": "CULT-TIDORE-01",
+      "cutoff": 1632,
+      "history": "蒂多雷苏丹国与伊比利亚势力交错",
+      "historical_story": "1578三王堡开工",
+      "landmark_candidates": "三王堡历史址；基马塔布火山",
+      "story": "岛际香料运输候选",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "丁香、粮食；经纪、种植户",
+      "environment_spec": "蒂多雷苏丹国与伊比利亚势力交错；三王堡历史址；基马塔布火山",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "堡垒1632保存状态待核",
+      "sources": [
+        "https://hpip.org/en/Heritage/Details/1660"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://hpip.org/en/Heritage/Details/1660",
+          "support": "1578三王堡开工",
+          "confidence": "前轮报告转录，未重新访问",
+          "period": "1632前后，见历史故事",
+          "pending": "堡垒1632保存状态待核"
+        }
+      ],
+      "status": "前轮补存；待重新核源",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "AMBON",
+      "port_name": "安汶",
+      "research_id": "CULT-AMBON-01",
+      "cutoff": 1632,
+      "history": "荷兰公司据点与本地社会并存",
+      "historical_story": "1605接管葡萄牙堡垒",
+      "landmark_candidates": "早期维多利亚堡；安汶湾",
+      "story": "丁香收购转运候选",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "丁香、布；商人、文书",
+      "environment_spec": "荷兰公司据点与本地社会并存；早期维多利亚堡；安汶湾",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "排除1754后重建形态",
+      "sources": [
+        "https://www.dtphn.org/ambon"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.dtphn.org/ambon",
+          "support": "1605接管葡萄牙堡垒",
+          "confidence": "前轮报告转录，未重新访问",
+          "period": "1632前后，见历史故事",
+          "pending": "排除1754后重建形态"
+        }
+      ],
+      "status": "前轮补存；待重新核源",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "MOCHA",
+      "port_name": "摩卡",
+      "research_id": "CULT-MOCHA-01",
+      "cutoff": 1632,
+      "history": "也门红海港；1632具体控制权待核",
+      "historical_story": "16世纪后半叶咖啡进入区域贸易网络（前轮线索）",
+      "landmark_candidates": "红海浅岸；沿海平原",
+      "story": "商队与离岸转运候选",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "咖啡、布；商队领队",
+      "environment_spec": "也门红海港；1632具体控制权待核；红海浅岸；沿海平原",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "不照搬18世纪版画",
+      "sources": [],
+      "source_evidence": [],
+      "status": "前轮补存；待重新核源",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "ADEN",
+      "port_name": "亚丁",
+      "research_id": "CULT-ADEN-01",
+      "cutoff": 1632,
+      "history": "也门火山口港；1632政权待核",
+      "historical_story": "长期蓄水工程应对干旱与洪水",
+      "landmark_candidates": "塔维拉蓄水系统历史址；火山口山地",
+      "story": "船舶淡水补给候选",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "水、粮；水商、船工",
+      "environment_spec": "也门火山口港；1632政权待核；塔维拉蓄水系统历史址；火山口山地",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "排除19世纪改建",
+      "sources": [
+        "https://whc.unesco.org/en/tentativelists/6858/"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://whc.unesco.org/en/tentativelists/6858/",
+          "support": "长期蓄水工程应对干旱与洪水",
+          "confidence": "前轮报告转录，未重新访问",
+          "period": "1632前后，见历史故事",
+          "pending": "排除19世纪改建"
+        }
+      ],
+      "status": "前轮补存；待重新核源",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "JAFFNA",
+      "port_name": "贾夫纳",
+      "research_id": "CULT-JAFFNA-01",
+      "cutoff": 1632,
+      "history": "葡萄牙控制下的泰米尔地区；潟湖岸，城镇与渔村相邻",
+      "historical_story": "1658荷兰接管，之后改建原四边形堡垒",
+      "landmark_candidates": "葡萄牙四边形堡址；贾夫纳潟湖",
+      "story": "浅水小艇与渔业候选，未核具体仪式",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "鱼、盐、棕榈制品；泰米尔渔民、译员、商人",
+      "environment_spec": "葡萄牙控制下的泰米尔地区；潟湖岸，城镇与渔村相邻；葡萄牙四边形堡址；贾夫纳潟湖",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "禁止1792完成的五边形外防御；1658后才切换荷兰阶段",
+      "sources": [
+        "https://www.cambridge.org/core/journals/antiquity/article/antiquity-of-jaffna-fort-new-evidence-from-postdisaster-archaeological-investigations-in-northern-sri-lanka/C55CDA3934CC5C18EE40B903734C7215"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/antiquity-of-jaffna-fort-new-evidence-from-postdisaster-archaeological-investigations-in-northern-sri-lanka/C55CDA3934CC5C18EE40B903734C7215",
+          "support": "1658荷兰接管，之后改建原四边形堡垒",
+          "confidence": "较高（历史研究或机构资料）；细节待核",
+          "period": "1632前后，见历史故事",
+          "pending": "禁止1792完成的五边形外防御；1658后才切换荷兰阶段"
+        }
+      ],
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "HUGLI",
+      "port_name": "胡格利",
+      "research_id": "CULT-HUGLI-01",
+      "cutoff": 1632,
+      "history": "莫卧儿孟加拉境内葡萄牙商人聚落；恒河三角洲支流河港",
+      "historical_story": "1632莫卧儿攻占聚落，教堂毁坏；年内需区分前后",
+      "landmark_candidates": "1599班德尔教堂历史址；胡格利河岸",
+      "story": "河运转驳候选；圣母护航传说早期文本待核",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "棉布、米；孟加拉船户、葡裔商人、修士",
+      "environment_spec": "莫卧儿孟加拉境内葡萄牙商人聚落；恒河三角洲支流河港；1599班德尔教堂历史址；胡格利河岸",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "1660/1661重建教堂不得提前；重建日期异说",
+      "sources": [
+        "https://upload.wikimedia.org/wikipedia/commons/1/1f/A_brief_history_of_the_Hughli_district_%28IA_briefhistoryofhu00crawrich%29.pdf",
+        "https://www.catholic.com/encyclopedia/archdiocese-of-calcutta"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/A_brief_history_of_the_Hughli_district_%28IA_briefhistoryofhu00crawrich%29.pdf",
+          "support": "1632莫卧儿攻占聚落，教堂毁坏；年内需区分前后",
+          "confidence": "较高（历史研究或机构资料）；细节待核",
+          "period": "1632前后，见历史故事",
+          "pending": "1660/1661重建教堂不得提前；重建日期异说"
+        },
+        {
+          "url": "https://www.catholic.com/encyclopedia/archdiocese-of-calcutta",
+          "support": "1632事件及1660重建；宗教百科",
+          "confidence": "中至较高",
+          "pending": "原始档案待核"
+        }
+      ],
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "BALASORE",
+      "port_name": "巴拉索尔",
+      "research_id": "CULT-BALASORE-01",
+      "cutoff": 1632,
+      "history": "莫卧儿奥里萨；布拉巴兰加河口贸易，沙洲岸线待古图",
+      "historical_story": "地方政府记英人1634定居、1640商馆；海事研究另记1633商馆，葡萄牙1625贸易点",
+      "landmark_candidates": "布拉巴兰加河口；Barabati河岸候选",
+      "story": "河口引航候选，季节水深待核",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "棉布、米；船户、织工、经纪",
+      "environment_spec": "莫卧儿奥里萨；布拉巴兰加河口贸易，沙洲岸线待古图；布拉巴兰加河口；Barabati河岸候选",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "1632不设英商馆；后续按异说标注",
+      "sources": [
+        "https://balasore.odisha.gov.in/en/about-district/history",
+        "https://www.academia.edu/82751046/Iron_anchors_of_Northern_Odisha_east_coast_India_Maritime_contacts_with_European_countries"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://balasore.odisha.gov.in/en/about-district/history",
+          "support": "地方政府记英人1634定居、1640商馆；海事研究另记1633商馆，葡萄牙1625贸易点",
+          "confidence": "较高（历史研究或机构资料）；细节待核",
+          "period": "1632前后，见历史故事",
+          "pending": "1632不设英商馆；后续按异说标注"
+        },
+        {
+          "url": "https://www.academia.edu/82751046/Iron_anchors_of_Northern_Odisha_east_coast_India_Maritime_contacts_with_European_countries",
+          "support": "1625葡萄牙贸易点、1633英商馆异说；论文转载",
+          "confidence": "中至较高",
+          "pending": "原始档案待核"
+        }
+      ],
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "BASRA",
+      "port_name": "巴士拉",
+      "research_id": "CULT-BASRA-01",
+      "cutoff": 1632,
+      "history": "巴士拉地方统治与奥斯曼名义宗主关系，具体1632官职待核；阿拉伯河水网",
+      "historical_story": "1604 Teixeira记录通霍尔木兹与巴格达的航运，1639 Tavernier记多地商人",
+      "landmark_candidates": "阿拉伯河；历史运河水网（具体走向待核）",
+      "story": "河海联运有历史依据，具体换船流程待核",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "椰枣、布；河船船主、阿拉伯经纪；芦苇屋与泥砖屋",
+      "environment_spec": "巴士拉地方统治与奥斯曼名义宗主关系，具体1632官职待核；阿拉伯河水网；阿拉伯河；历史运河水网（具体走向待核）",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "不使用现代深水港；1639商人名单不直接回填1632",
+      "sources": [
+        "https://www.iranicaonline.org/articles/basra/"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.iranicaonline.org/articles/basra/",
+          "support": "1604 Teixeira记录通霍尔木兹与巴格达的航运，1639 Tavernier记多地商人",
+          "confidence": "较高（历史研究或机构资料）；细节待核",
+          "period": "1632前后，见历史故事",
+          "pending": "不使用现代深水港；1639商人名单不直接回填1632"
+        }
+      ],
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "SUAKIN",
+      "port_name": "苏阿金",
+      "research_id": "CULT-SUAKIN-01",
+      "cutoff": 1632,
+      "history": "奥斯曼红海港Sevvakin；珊瑚岛与大陆相邻",
+      "historical_story": "1541起奥斯曼时期考古证实远及东亚的贸易联系",
+      "landmark_candidates": "苏阿金岛；珊瑚礁与岛岸",
+      "story": "红海跨区域航运有考古依据，具体引航习惯待核",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "布、陶瓷、粮；贝贾向导、商人、石匠",
+      "environment_spec": "奥斯曼红海港Sevvakin；珊瑚岛与大陆相邻；苏阿金岛；珊瑚礁与岛岸",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "现存珊瑚建筑逐栋核年代；不套用19世纪街区",
+      "sources": [
+        "https://doi.org/10.5871/bacad/9780197264423.003.0024",
+        "https://www.wmf.org/monuments/suakin"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://doi.org/10.5871/bacad/9780197264423.003.0024",
+          "support": "1541起奥斯曼时期考古证实远及东亚的贸易联系",
+          "confidence": "较高（历史研究或机构资料）；细节待核",
+          "period": "1632前后，见历史故事",
+          "pending": "现存珊瑚建筑逐栋核年代；不套用19世纪街区"
+        },
+        {
+          "url": "https://www.wmf.org/monuments/suakin",
+          "support": "岛港、珊瑚建筑与奥斯曼时期",
+          "confidence": "中至较高",
+          "pending": "原始档案待核"
+        }
+      ],
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "ZANZIBAR",
+      "port_name": "桑给巴尔",
+      "research_id": "CULT-ZANZIBAR-01",
+      "cutoff": 1632,
+      "history": "Unguja岛斯瓦希里社会与葡萄牙势力并存；西岸岬角港",
+      "historical_story": "17世纪葡萄牙乡村商业据点考古显示殖民活动不均衡",
+      "landmark_candidates": "石头城西岸岬角；Fukuchani历史址（1632占用待核）",
+      "story": "季风贸易与跨海交往有区域历史研究支持",
+      "story_status": "航海实践与候选区分；无已核早期地方传说",
+      "trade_npc_candidates": "鱼、椰子、输入布；斯瓦希里船主、农户",
+      "environment_spec": "Unguja岛斯瓦希里社会与葡萄牙势力并存；西岸岬角港；石头城西岸岬角；Fukuchani历史址（1632占用待核）",
+      "original_game_quest": "原创：当地船商因运输或政权变化发生交货争议，主角协助核对货单；非史实。",
+      "exclusions": "禁止18—19世纪老堡、宫殿及丁香种植园经济提前",
+      "sources": [
+        "https://academic.oup.com/florida-scholarship-online/book/56797/chapter-abstract/453540175",
+        "https://whc.unesco.org/en/list/173",
+        "https://doi.org/10.1093/acrefore/9780190277734.013.669"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://academic.oup.com/florida-scholarship-online/book/56797/chapter-abstract/453540175",
+          "support": "17世纪葡萄牙乡村商业据点考古显示殖民活动不均衡",
+          "confidence": "较高（历史研究或机构资料）；细节待核",
+          "period": "1632前后，见历史故事",
+          "pending": "禁止18—19世纪老堡、宫殿及丁香种植园经济提前"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/173",
+          "support": "主要现存建筑为18—19世纪",
+          "confidence": "中至较高",
+          "pending": "原始档案待核"
+        },
+        {
+          "url": "https://doi.org/10.1093/acrefore/9780190277734.013.669",
+          "support": "季风贸易历史",
+          "confidence": "中至较高",
+          "pending": "原始档案待核"
+        }
+      ],
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "CADIZ",
+      "port_name": "加的斯",
+      "research_id": "CULT-CADIZ-01",
+      "cutoff": 1632,
+      "history": "西班牙哈布斯堡王朝；半岛与海湾，塞维利亚海外贸易体系的海湾节点。",
+      "historical_story": "1596年遭英荷舰队劫掠，随后王室委托工程师罗哈斯加强港防。",
+      "story": "16世纪起美洲航运采用结队护航制度；属于有据航运惯例，不是地方传说。",
+      "story_status": "航运实践初核；地方传说未核",
+      "landmark_candidates": "圣卡塔利娜堡早期形态；拉卡莱塔海湾",
+      "trade_npc_candidates": "银、布匹、酒；货栈、船舶补给；装卸工、商号文书。",
+      "environment_spec": "半岛街巷与海湾锚泊分开，商人等待船队消息。",
+      "original_game_quest": "《迟到的船队》：商人面对货物滞留与船员薪资。",
+      "exclusions": "1680船队总部转移、1717贸易机构迁入均不得提前；堡内后建部分待核。",
+      "sources": [
+        "https://turismo.cadiz.es/es/cultura/edad-moderna",
+        "https://turismo.cadiz.es/es/rutas-y-visitas-en-cadiz/castillo-de-santa-catalina"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://turismo.cadiz.es/es/cultura/edad-moderna",
+          "support": "16—17世纪船队制度、1596事件及后续贸易中心迁移",
+          "confidence": "高",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        },
+        {
+          "url": "https://turismo.cadiz.es/es/rutas-y-visitas-en-cadiz/castillo-de-santa-catalina",
+          "support": "1596后堡垒工程与海湾位置；具体竣工铭文年代待核",
+          "confidence": "高",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        }
+      ],
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "MALAGA",
+      "port_name": "马拉加",
+      "research_id": "CULT-MALAGA-01",
+      "cutoff": 1632,
+      "history": "西班牙王国地中海港，瓜达尔梅迪纳河口泥沙与风暴影响港池。",
+      "historical_story": "1588年1月3日举行港工奠基仪式，由主教祝祷。",
+      "story": "秋季vendeja装运葡萄干和酒的季节性贸易，以及1588港工祝祷均有港务史依据；不能推断每次出航均举行仪式。",
+      "story_status": "航运实践初核；地方传说未核",
+      "landmark_candidates": "阿尔卡萨瓦城堡；瓜达尔梅迪纳河口",
+      "trade_npc_candidates": "葡萄干、酒；季节货栈、装卸点；葡萄农、桶匠、外商。",
+      "environment_spec": "秋季农货集中上市，河口淤积影响装卸；街道与码头形态待古图。",
+      "original_game_quest": "《一场西风》：货物到港却因泥沙延误。",
+      "exclusions": "1588工程到1632的完成比例未知；不使用现代防波堤。",
+      "sources": [
+        "https://www.puertomalaga.com/en/history/",
+        "https://alcazabaygibralfaro.malaga.eu/es/alcazaba/historia/",
+        "https://hispania.revistas.csic.es/index.php/hispania/article/view/353"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.puertomalaga.com/en/history/",
+          "support": "1500航运、1588奠基与祝祷、秋季贸易和河口泥沙",
+          "confidence": "高",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        },
+        {
+          "url": "https://alcazabaygibralfaro.malaga.eu/es/alcazaba/historia/",
+          "support": "中世纪城堡及山坡位置",
+          "confidence": "高",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        },
+        {
+          "url": "https://hispania.revistas.csic.es/index.php/hispania/article/view/353",
+          "support": "17世纪英商与葡萄干出口，具体1632规模待核",
+          "confidence": "高",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        }
+      ],
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "RIBEIRAGRANDE",
+      "port_name": "里贝拉格兰德",
+      "research_id": "CULT-RIBEIRAGRANDE-01",
+      "cutoff": 1632,
+      "history": "葡萄牙殖民据点，处伊比利亚联合王朝时期；圣地亚哥岛南岸河谷。",
+      "historical_story": "1466王室特许当地居民参与奴隶贸易，1533设主教区；跨洋贸易与强迫迁徙塑造克里奥尔社会。",
+      "story": "16—17世纪跨洋船只停靠、交换补给和植物种苗的实践有据；具体船员仪式及早期口传文本待核。",
+      "story_status": "航运实践初核；地方传说未核",
+      "landmark_candidates": "16世纪示众柱广场；河谷与南岸锚地",
+      "trade_npc_candidates": "淡水、农产、种苗；补给点、教会；自由克里奥尔居民、被奴役者、船工。",
+      "environment_spec": "河谷农业与港岸转运相连，呈现强迫劳动与家庭离散，不将人口买卖娱乐化。",
+      "original_game_quest": "《河谷里的名字》：协助失散家属寻访亲人，原创。",
+      "exclusions": "不使用18世纪末Cidade Velha作为1632正式名称；现存堡垒及教堂分期另核。",
+      "sources": [
+        "https://whc.unesco.org/en/list/1310",
+        "https://whc.unesco.org/document/152321"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://whc.unesco.org/en/list/1310",
+          "support": "15—17世纪殖民港、跨洋贸易、16世纪示众柱与克里奥尔社会",
+          "confidence": "高",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        },
+        {
+          "url": "https://whc.unesco.org/document/152321",
+          "support": "1466特许、1533主教区、植物交流及港口停靠",
+          "confidence": "高",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        }
+      ],
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "LUANDA",
+      "port_name": "罗安达",
+      "research_id": "CULT-LUANDA-01",
+      "cutoff": 1632,
+      "history": "São Paulo da Assumpção de Loanda；葡萄牙殖民据点，伊比利亚联合王朝时期；周边非洲政治社会并非全部受其控制。",
+      "historical_story": "1575—1576殖民聚落形成，逐渐成为跨大西洋奴隶贸易中心。",
+      "story": "与巴西相连的强迫人口运输有历史依据，但不是民俗；本地航海习俗尚无合格证据。",
+      "story_status": "习俗缺证",
+      "landmark_candidates": "圣保罗山早期防御址；罗安达海湾",
+      "trade_npc_candidates": "粮食、淡水、布匹候选；港岸补给、文书机构；姆本杜居民、自由商人、被奴役者。",
+      "environment_spec": "呈现非洲居民、殖民商人与强迫劳动者的不同处境；不得将奴隶作为普通商品奖励。",
+      "original_game_quest": "《没有回信的人》：追查失散家属的去向，原创。",
+      "exclusions": "1634才开始更系统堡垒工程；1641—1648荷兰占领，1648后恢复葡萄牙控制；现存圣米格尔堡不得照搬。",
+      "sources": [
+        "https://academic.oup.com/edited-volume/61663/chapter-abstract/553377371",
+        "https://visiteluanda.com/en/locais-interesse/fortaleza-sao-miguel.html",
+        "https://www.hoteisangola.com/en/nao-perder/luanda/fortaleza-sao-miguel.html"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://academic.oup.com/edited-volume/61663/chapter-abstract/553377371",
+          "support": "1575聚落与跨大西洋奴隶贸易",
+          "confidence": "高",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        },
+        {
+          "url": "https://visiteluanda.com/en/locais-interesse/fortaleza-sao-miguel.html",
+          "support": "1576早期防御、1634工程、1641—1648政权变化",
+          "confidence": "中",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        },
+        {
+          "url": "https://www.hoteisangola.com/en/nao-perder/luanda/fortaleza-sao-miguel.html",
+          "support": "1616防御缺口及1629提议，1632具体形态待核",
+          "confidence": "中",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        }
+      ],
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "ACAPULCO",
+      "port_name": "阿卡普尔科",
+      "research_id": "CULT-ACAPULCO-01",
+      "cutoff": 1632,
+      "history": "新西班牙总督区太平洋港；山地围绕天然海湾。",
+      "historical_story": "1565起马尼拉大帆船航线连接亚洲与美洲，亚洲货物经墨西哥陆路转运。",
+      "story": "从马尼拉返航的tornavuelta及跨陆转运为有据航运惯例；具体1632船期、集市规则待核。",
+      "story_status": "航运实践初核；地方传说未核",
+      "landmark_candidates": "圣迭戈堡历史址（早期形态待核）；阿卡普尔科湾",
+      "trade_npc_candidates": "丝绸、瓷器、银；货栈、骡队转运；墨西哥商人、菲律宾水手、搬运工。",
+      "environment_spec": "到船时商贸集中，平日聚落规模待查；不同语言的商人和船员共处。",
+      "original_game_quest": "《两只瓷碗》：追查同批亚洲货物的不同去向。",
+      "exclusions": "不直接使用现存五角堡外形；早期堡具体始建与重建年代另核。",
+      "sources": [
+        "https://www.metmuseum.org/de/essays/the-manila-galleon-trade-1565-1815",
+        "https://inah.gob.mx/museos/museo-historico-de-acapulco-fuerte-de-san-diego"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://www.metmuseum.org/de/essays/the-manila-galleon-trade-1565-1815",
+          "support": "1565—1815航线、银与亚洲货品、墨西哥陆路转运",
+          "confidence": "高",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        },
+        {
+          "url": "https://inah.gob.mx/museos/museo-historico-de-acapulco-fuerte-de-san-diego",
+          "support": "堡垒保护返航船只的历史功能；未支持1632具体形态",
+          "confidence": "高",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        }
+      ],
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "CALLAO",
+      "port_name": "卡亚俄",
+      "research_id": "CULT-CALLAO-01",
+      "cutoff": 1632,
+      "history": "秘鲁总督区，利马的太平洋门户；海湾与近海岛屿。",
+      "historical_story": "1586年利马—卡亚俄地震海啸；具体损毁以原始档案再核。",
+      "story": "南海舰队将银运至巴拿马再跨地峡转运的实践有研究线索；具体1632班次未核。",
+      "story_status": "航运实践初核；地方传说未核",
+      "landmark_candidates": "卡亚俄湾；圣洛伦索岛自然轮廓（历史岸线待核）",
+      "trade_npc_candidates": "银、粮食、输入布匹；转运货栈、陆路运输；骡队领班、船员、港口文书。",
+      "environment_spec": "利马与海港分离，货物经陆路转运；不套用现代港池。",
+      "original_game_quest": "《山路与海路》：货主协调陆运与船期。",
+      "exclusions": "1640—1647城墙工程不得提前；1746灾害后兴建的皇家费利佩堡完全排除。",
+      "sources": [
+        "https://whc.unesco.org/en/tentativelists/6647",
+        "https://en.wikipedia.org/wiki/1586_Lima%E2%80%93Callao_earthquake",
+        "https://www.academia.edu/181774946/Daring_Trade_An_Archaeology_of_the_Slave_Trade_in_Late_Seventeenth_Century_Panama_1663_1674_"
+      ],
+      "source_evidence": [
+        {
+          "url": "https://whc.unesco.org/en/tentativelists/6647",
+          "support": "地震背景、1640—1647城墙、1746后堡垒",
+          "confidence": "高",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/1586_Lima%E2%80%93Callao_earthquake",
+          "support": "1586灾害线索，待原始档案复核",
+          "confidence": "低",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        },
+        {
+          "url": "https://www.academia.edu/181774946/Daring_Trade_An_Archaeology_of_the_Slave_Trade_in_Late_Seventeenth_Century_Panama_1663_1674_",
+          "support": "16世纪以来卡亚俄—巴拿马—加勒比转运背景，待原刊核验",
+          "confidence": "中",
+          "period": "见支持事实所列年代；1632具体状态待核"
+        }
+      ],
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false,
+      "atlas_available": false
+    },
+    {
+      "port_id": "CALICUT",
+      "port_name": "卡利卡特（Kozhikode；旧港址与贝波尔地理关系待辨）",
+      "research_id": "HIST-CALICUT-01",
+      "cutoff": 1632,
+      "history": "马拉巴尔海岸重要贸易城市，扎莫林（Sāmudiri）政权与港口贸易长期相互支撑。1632应表现为本地统治者与商人维持开放交易、与葡萄牙科钦据点存在竞争及冲突的多方海贸环境；不可把1663年VOC驱逐葡萄牙后的局面提前。2022年环境史研究提出历史文献中的“卡利卡特”可能涉及贝波尔与Kozhikode两个不同港址，并推测早期港址遭地震/海啸影响，属学术假说，不得直接当作定论。",
+      "political_status": "扎莫林统治的马拉巴尔地方政权；1632具体在位者姓名需进一步以同期文书核定，不以Manavikrama等常见王族名直接指定。葡萄牙据点主要在南方科钦，不能把卡利卡特画成葡萄牙直辖堡垒。",
+      "trade": "胡椒为核心外销品；马皮拉（Mappila）穆斯林商人与来自古吉拉特、波斯、阿拉伯等地的商人构成重要海贸网络。1632年不应套用1660年代后VOC通行证强制垄断政策。",
+      "story": "历史故事候选：葡萄牙人1498年抵达后与扎莫林朝廷、当地商人之间的外交与贸易摩擦；作为历史背景，不写成1632仍在发生的同一事件。",
+      "story_status": "有学术研究支持；具体场景与人物需按年代拆分。",
+      "maritime_custom": "马拉巴尔沿岸季风航行、港口中介与马皮拉船商网络可作为生活系统；具体船歌、祈风仪式或节庆版本尚未找到足以限定1632的早期文本。",
+      "maritime_custom_status": "航运社会结构有证据；民间传说/船歌待考，不编造。",
+      "landmark_candidates": "Kozhikode旧城港湾与海岸线（须区分古今岸线）；Kappad登陆纪念地点（纪念性现代设施不得进入1632场景，只可研究海岸地貌与1498叙事地理）。",
+      "goods": "马拉巴尔胡椒、椰子制品、槟榔及沿岸纺织品；逐项贸易量与1632出口港需再查。",
+      "original_game_quest": "《谁能卖给谁》：玩家与不同商人谈判，发现扎莫林不愿把全港贸易交给单一外商；任务表现多方商路，不预演1663年后的VOC冲突。",
+      "environment_spec": "港口外景3D采用低平海岸、河口/浅水锚地、沿岸仓屋与市场；不要凭现代海滨大道复刻。室内全部2D原画。贝波尔与Kozhikode两个历史港址的对应关系设为待考数据开关。",
+      "sources": [
+        "https://kozhikode.nic.in/en/about-district/history/",
+        "https://journals.sagepub.com/doi/10.1177/08438714241272506",
+        "https://research.usc.edu.au/esploro/outputs/journalArticle/A-once-capacious-haven-What-happened/99696656502621"
+      ],
+      "confidence": "中；政权与贸易结构较稳，1632个别港址、王名及地方习俗仍需同期材料。",
+      "unresolved": [
+        "1632扎莫林在位者的可靠姓名与准确称号",
+        "贝波尔与Kozhikode历史港址变迁的最终证据",
+        "1632可直接引用的本地民间传说、船歌或港口节俗"
+      ],
+      "status": "HIST-R051初核；无可证1632民俗文本，禁止以现代节庆补入。",
+      "implemented": false,
+      "atlas_available": false,
+      "implementation_scope": "仅研究台账；未制作正式美术。"
+    },
+    {
+      "port_id": "CAMBAY",
+      "port_name": "坎贝（Khambhat）",
+      "research_id": "HIST-CAMBAY-01",
+      "cutoff": 1632,
+      "history": "古吉拉特湾北端的重要历史港市，16世纪末至17世纪初逐渐受到苏拉特崛起与海湾泥沙淤积影响。1632仍有棉、丝织品制造与出口，但大船需在更远水域停泊，小船随潮汐转运；不能按现代深水港表现。",
+      "political_status": "莫卧儿帝国古吉拉特省范围内的港市；港务管理、关税与商人网络相互交织。港口官员mutasaddi及其与商人、欧洲公司关系可作为剧情机制。",
+      "trade": "棉布、丝织品、刺绣、玛瑙与红玉髓工艺品；与Diu、Goa、波斯湾、Mocha及亚齐等市场存在联系。部分远程流向需按具体年份核实。",
+      "story": "历史故事候选：苏拉特逐渐取代坎贝成为古吉拉特主要外贸港，既有政治和公司网络因素，也有海湾淤积、锚地条件变化；不应写成单一原因。",
+      "story_status": "有历史地理及贸易研究支持；适合做长期衰变/转型事件。",
+      "maritime_custom": "潮汐决定小船靠岸与大船转驳，是可直接转化为航行与装卸玩法的环境规则；地方节庆和民间传说尚无1632限定证据。",
+      "maritime_custom_status": "潮汐与转驳有历史材料支持；民俗待考。",
+      "landmark_candidates": "坎贝湾潮滩、旧城商街与传统工艺作坊；古城具体17世纪城门/建筑形制需地方考古资料复核。",
+      "goods": "棉织物、丝织物、刺绣、玛瑙与红玉髓珠饰。",
+      "original_game_quest": "《退潮之后》：玩家的大船无法直接靠岸，需雇用本地小船转运货物，并在商人间选择继续投资坎贝或转往苏拉特。",
+      "environment_spec": "港外3D表现宽阔潮滩、浅水航道、远锚地和小艇转驳；不要把大帆船直接停在现代港池。室内工坊、商馆用2D原画。",
+      "sources": [
+        "https://academic.oup.com/book/32336/chapter-abstract/268583559",
+        "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/the-sea-and-the-world-of-the-mutasaddi-a-profile-of-port-officials-from-mughal-gujarat-c-16001650/742BD73A249472B8074B6B2FA5D995C7",
+        "https://ignca.gov.in/Asi_data/17325.pdf",
+        "https://assets.cambridge.org/97805218/41191/excerpt/9780521841191_excerpt.pdf"
+      ],
+      "confidence": "中高；贸易与淤积趋势证据较好，具体街区和建筑需补原始地图。",
+      "unresolved": [
+        "1632港务官姓名与关税细则",
+        "具体古城地标在1632的建筑形态",
+        "不同织物/珠饰在坎贝本地制造与外地转运的比例"
+      ],
+      "status": "HIST-R051初核；可进入贸易与潮汐转运任务候选。",
+      "implemented": false,
+      "atlas_available": false,
+      "implementation_scope": "仅研究台账；未制作正式美术。"
+    },
+    {
+      "port_id": "MASULIPATNAM",
+      "port_name": "马苏利帕特南（Machilipatnam）",
+      "research_id": "HIST-MASULIPATNAM-01",
+      "cutoff": 1632,
+      "history": "克里希纳河三角洲北缘的科罗曼德尔海岸贸易中心，16世纪后期已发展为印度洋重要港市。1632处于戈尔康达库特布沙希政权之下，港口连接孟加拉湾、波斯湾及东南亚航线，商人群体包括本地泰卢固、泰米尔、印度穆斯林及波斯、阿拉伯、亚齐、马来、欧洲商人。",
+      "political_status": "戈尔康达苏丹国统治下的港口；1632苏丹为阿卜杜拉·库特布沙（1626—1672在位），其母Hayat Bakhsh Begum在早年摄政并具有重要政治影响。1635年后莫卧儿对戈尔康达的压力变化不得提前。",
+      "trade": "科罗曼德尔棉布、染织品、粮食及区域转口贸易；与Pegu、Aceh、下缅甸、波斯湾和印度西岸网络连接。当地船主可不依赖葡萄牙cartaz系统开展区域贸易。",
+      "story": "历史故事候选：当地穆斯林船主与商人不依赖葡萄牙通行证，维持孟加拉湾区域贸易，并与葡萄牙势力发生冲突；可作为商路自主权主题。",
+      "story_status": "有Cambridge学术论文与区域研究支持；应按1590—1665分期，不把后期事件提前。",
+      "maritime_custom": "季风、三角洲河口和沿岸港群构成多段航行；港口不是单一城市孤岛，而是周边织造中心、河运和海运的网络。地方节庆细节待考。",
+      "maritime_custom_status": "港群贸易结构有证据；民俗待考。",
+      "landmark_candidates": "旧港河口与海岸沙洲；通往戈尔康达的商路/驿道（须复核具体17世纪路线）；旧城织造与染布聚落候选。",
+      "goods": "印花棉布、染色棉布、白棉布、粮食；染料品种与本地生产链需再核。",
+      "original_game_quest": "《一匹布走过三片海》：追踪棉布从内陆织造村到马苏利帕特南，再经孟加拉湾转运的货主、税费和船主关系。",
+      "environment_spec": "港外景3D采用河口浅滩、外锚地、货栈与小船转运；室内织坊、染坊、商人会面全部2D原画。不可把后建殖民堡垒或18世纪城市格局提前。",
+      "sources": [
+        "https://www.cambridge.org/core/journals/modern-asian-studies/article/persians-pilgrims-and-portuguese-the-travails-of-masulipatnam-shipping-in-the-western-indian-ocean-15901665/BF0FEC112B138DFB6A5A8E50FF5B0B71",
+        "https://iias.asia/the-newsletter/article/european-private-trade-masulipatnam-intercultural-dynamics-pre-modern",
+        "https://teluguhistory.org/en/themes/european-enclaves/",
+        "https://journal.southindianhistorycongress.org/journals/articles/2015/SIHC_2015_V35_171.pdf"
+      ],
+      "confidence": "高；港口地位与跨区域贸易有学术论文支持，具体染织品工艺分布需继续查。",
+      "unresolved": [
+        "1632当地具体港务税率与外商特许条款",
+        "三角洲港池与河道在1632的精确位置",
+        "可直接引用的当地船歌、节俗和民间传说"
+      ],
+      "status": "HIST-R051初核；贸易网络与织物风物可进入候选。",
+      "implemented": false,
+      "atlas_available": false,
+      "implementation_scope": "仅研究台账；未制作正式美术。"
+    },
+    {
+      "port_id": "COLOMBO",
+      "port_name": "科伦坡（Columbo / Kolontota）",
+      "research_id": "HIST-COLOMBO-01",
+      "cutoff": 1632,
+      "history": "葡萄牙在科伦坡的军事与商贸据点。1550年代形成的城防边界在1620年代继续加固；1632可表现葡萄牙控制下的城堡、关税与港口社区。城内Fort/Pettah等现代分区名称不可直接当作1632街区名。葡萄牙总督/军政中心与财政机构分布需按具体时期区别：早17世纪总督曾居Malwana，财政机构设于Colombo。",
+      "political_status": "葡萄牙Estado da Índia在锡兰西南沿海的据点；内陆康提王国仍独立对抗葡萄牙，1632国王Senarat在位。不可把全岛画成葡萄牙殖民地。",
+      "trade": "锡兰肉桂、槟榔、宝石、象及输入的织物、稻米等；港口兼具军事补给、海关与区域贸易功能。肉桂生产与采集涉及当地劳工及政治控制，不能只做奢侈品图标。",
+      "story": "历史故事候选：1565年葡萄牙与其扶植的科提王权撤离旧都后，Colombo逐步承担新的政治军事功能；1632防御工事仍在1620年代加固后的形态上。",
+      "story_status": "葡萄牙扩张史与建筑史资料支持；须区分政治中心、财政机构和城堡驻军。",
+      "maritime_custom": "西南季风、海岸堡垒、内陆运输和肉桂采集构成港口生活。当地民间故事及具体仪式需从僧伽罗、泰米尔和葡萄牙文本另行核验。",
+      "maritime_custom_status": "民俗未核实；不得把现代旅游表演当作1632传统。",
+      "landmark_candidates": "葡萄牙时期城防线及堡垒（1620年代加固）；圣方济各教堂旧址（1543）；旧港与河道；具体教堂遗址现存状况与17世纪形态需考古核实。",
+      "goods": "锡兰肉桂、槟榔、宝石、象及区域输入纺织品。",
+      "original_game_quest": "《一卷肉桂的价钱》：玩家须区分产地采集、地方征收、港口税关和葡萄牙军需，追查一批肉桂的真实成本与劳工报酬。",
+      "environment_spec": "外景3D按1620年代加固后的葡萄牙城防和自然海岸表现；不得使用1656年荷兰攻占后重建的城墙与街区布局。所有教堂内景、总督厅、仓库内景用2D原画。",
+      "sources": [
+        "https://hpip.org/en/Contents/Place/501",
+        "https://hpip.org/en/Asia/SriLanka",
+        "https://eve.fcsh.unl.pt/en/places/city-colombo",
+        "https://eprints.soas.ac.uk/33808/1/11010598.pdf"
+      ],
+      "confidence": "高；城防、政治地位和贸易品种有可靠机构资料，具体港口街区仍需地图对照。",
+      "unresolved": [
+        "1632城防工事各段高度、材料和维修进度",
+        "Malwana与Colombo行政职能在1632的具体划分",
+        "肉桂采集劳动组织与具体地方节俗的同期记录"
+      ],
+      "status": "HIST-R051初核；仅采用葡萄牙时期形态，不引入1656年后荷兰改造。",
+      "implemented": false,
+      "atlas_available": false,
+      "implementation_scope": "仅研究台账；未制作正式美术。"
+    },
+    {
+      "port_id": "ROTTERDAM",
+      "port_name": "鹿特丹",
+      "research_id": "HIST-ROTTERDAM-01",
+      "cutoff": 1632,
+      "history": "荷兰共和国的重要区域商港，但1632尚非19世纪以后那种全球最大港口。城市由河道、堤坝和三角形水城扩展，港区包括Leuvehaven、Wijnhaven、Scheepmakershaven等。VOC鹿特丹分部自1602年成立；1632在Scheepmakershaven建造自有东印度船船厂，是可精确落实的城市建设节点。",
+      "political_status": "荷兰共和国的自治城市，参与VOC六个商馆之一，并通过Maas商馆参与1621年成立的WIC。VOC与WIC的商业、殖民及军事活动应呈现其劳动和暴力代价。",
+      "trade": "鲱鱼、法国葡萄酒、木材、盐、糖、烟草、香料、靛蓝、丝棉织物、硝石、硫磺、瓷器等；VOC与WIC贸易需按各商馆权限与实际航次区分。",
+      "story": "历史故事候选：1632年鹿特丹VOC商馆建立Scheepmakershaven船厂；城市商人、船匠、绳索制造者和仓储业围绕海外航行形成工作网络。",
+      "story_status": "鹿特丹城市档案馆明确记载，年份可用于游戏建设事件。",
+      "maritime_custom": "莱茵—马斯河三角洲内河驳运、港池装卸、船厂与绳索作坊是可证港口日常；不能套用现代Nieuwe Waterweg深水航道（19世纪工程）。",
+      "maritime_custom_status": "城市档案与港口史支持；具体船歌或行会仪式待考。",
+      "landmark_candidates": "Leuvehaven、Wijnhaven、Scheepmakershaven及1575—1578年城市地图所示三角形水城；1632船厂为建设中项目。",
+      "goods": "鲱鱼、法国葡萄酒、盐、木材；海外转口香料、糖、烟草、靛蓝、丝棉织物、瓷器等。",
+      "original_game_quest": "《一座船厂的账》：玩家为东印度船准备木料、帆布、绳索、硝石与工匠工钱，同时发现海外利润与殖民暴力、奴役劳动之间的联系。",
+      "environment_spec": "外景3D为17世纪三角形水城与旧港池，限制大型远洋船进入浅水港池；1632 Scheepmakershaven船厂只呈现当年新建阶段。不得出现Nieuwe Waterweg、现代港区或后建建筑。",
+      "sources": [
+        "https://stadsarchief.rotterdam.nl/voc-en-wic-rotterdam",
+        "https://stadsarchief.rotterdam.nl/en/rotterdam-en",
+        "https://www.canonvannederland.nl/en/havenvanrotterdam",
+        "https://portusonline.org/rotterdam-a-historical-perspective-for-the-future/"
+      ],
+      "confidence": "高；城市档案明确记载VOC商馆、船厂年份和港区；各类商品需区分本地生产与转口。",
+      "unresolved": [
+        "1632船厂精确平面、尺寸与当年已建部分",
+        "不同商品在鹿特丹本地消费与转口的比例",
+        "具体行会仪式、船歌和民间故事早期文本"
+      ],
+      "status": "HIST-R051初核；1632船厂应按施工状态呈现，不做完整后世建筑。",
+      "implemented": false,
+      "atlas_available": false,
+      "implementation_scope": "仅研究台账；未制作正式美术。"
+    },
+    {
+      "port_id": "HAMBURG",
+      "port_name": "汉堡",
+      "research_id": "HIST-HAMBURG-01",
+      "cutoff": 1632,
+      "history": "北海与易北河水系的自治商贸城市，旧有汉萨贸易传统。1585年安特卫普陷落后，荷兰及塞法迪犹太商人将资本、知识和商业网络转入汉堡，推动其与波罗的海、北海、伊比利亚和地中海市场的联系。1632可表现其作为跨区域市场的繁荣，但不把它写成19世纪后期的全球金融中心。",
+      "political_status": "神圣罗马帝国框架下的自由帝国城市/自治城市；不能将其等同荷兰共和国城市，也不能将其当作现代德国国家港口。宗教与市民身份制度影响商人定居与交易。",
+      "trade": "葡萄干、糖、烟草、盐、铁、皮革等在跨区域网络中交易；荷兰、塞法迪、德意志、波罗的海和伊比利亚商人构成多元商贸群体。",
+      "story": "历史故事候选：安特卫普陷落后的商人迁移与资本重组，显示战争与宗教迫害如何改变欧洲贸易网络；具体人物须另据汉堡商人档案建立。",
+      "story_status": "Oxford与Cambridge学术研究支持总体趋势；个别商人迁移故事需进一步核档。",
+      "maritime_custom": "易北河航运、仓储、行会与多语种商人中介构成港口生活；具体1632民间船歌、节庆尚待本地档案。",
+      "maritime_custom_status": "贸易网络有证据；民俗待考。",
+      "landmark_candidates": "易北河港口与仓储区、老城商街、汉萨商贸建筑传统；具体单体建筑需核对1632建成年代，不以现存后建建筑替代。",
+      "goods": "糖、烟草、盐、铁、皮革、葡萄干等；部分为进口转口商品，不能统称汉堡本地产物。",
+      "original_game_quest": "《安特卫普来客》：玩家接触迁居汉堡的商人家庭，面对资本、宗教身份、语言、信用与地方市民权限制。",
+      "environment_spec": "港外景3D采用易北河码头、仓库和城市防御边界；所有商馆、会所和私人住宅内景使用2D原画。建筑逐栋核对年代。",
+      "sources": [
+        "https://academic.oup.com/reference/62416/reference-article-abstract/555931652",
+        "https://www.cambridge.org/core/journals/comparative-studies-in-society-and-history/article/rise-of-hamburg-as-a-global-marketplace-in-the-seventeenth-century-a-comparative-political-economy-perspective/68D721383C6326B5E7BA2B4F41D17E8D"
+      ],
+      "confidence": "中高；商人迁移和贸易网络有学术研究支持，具体建筑与个人案例仍待档案核实。",
+      "unresolved": [
+        "1632市政与宗教身份对塞法迪商人的具体限制",
+        "单体仓库、交易所、行会建筑的准确年代",
+        "个别商人家族与可拜访人物名单"
+      ],
+      "status": "HIST-R051初核；不把现代汉堡港口设施或后期建筑提前。",
+      "implemented": false,
+      "atlas_available": false,
+      "implementation_scope": "仅研究台账；未制作正式美术."
+    },
+    {
+      "port_id": "CHAOZHOU",
+      "port_name": "潮州",
+      "research_id": "HIST-CHAOZHOU-01",
+      "cutoff": 1632,
+      "history": "明朝潮州府；应理解为府城—韩江水运—下游出海口复合网络，不能等同现代汕头港。 韩江水系连接内陆与海湾；广济桥跨韩江，桥中浮桥可开启通航。府城不是直接面向外海的深水港。",
+      "landmark_candidates": "广济桥（1171始建；1435重建更名；1530形成明代重要桥型）；韩江及广济桥水道（自然水系）",
+      "story": "明代潮州盐商缴纳税费并取得盐业销售资格，盐税收入与军费、地方河工存在联系；盐商与水商具有不同运输和销售路径。",
+      "story_status": "历史制度可证；地方传说有明代文本线索",
+      "original_game_quest": "《十八梭船开桥时》：安排盐船、陶瓷货船通过广济桥，协调桥商、船户和盐务票引。",
+      "environment_spec": "外景3D表现府城东门、韩江、广济桥、河岸市集与城墙；商铺、盐商会面、官署室内采用2D原画。",
+      "sources": [
+        "https://schina-publication.hkust.edu.hk/en/node/2239",
+        "https://schina-publication.hkust.edu.hk/sites/default/files/pubs/Jour-13.2.A02.pdf",
+        "https://www.mdpi.com/2077-1444/15/12/1523",
+        "https://www.gdfao.gov.cn/zwgk/zdly/czs/content/post_1333422.html",
+        "https://ioc.ntou.edu.tw/var/file/50/1050/attach/69/pta_51085_836885_36905.pdf"
+      ],
+      "status": "HIST-R053初核；研究记录已建立，未制作正式美术。",
+      "implemented": false,
+      "atlas_available": true,
+      "research_round": "HIST-R053",
+      "polity_1632": "明朝潮州府；应理解为府城—韩江水运—下游出海口复合网络，不能等同现代汕头港。",
+      "geography_1632": "韩江水系连接内陆与海湾；广济桥跨韩江，桥中浮桥可开启通航。府城不是直接面向外海的深水港。",
+      "urban_form_1632": "府城城郭、城门、广济桥、河岸货运点、盐商、窑业与糖业作坊共同组成内河商埠。潮州盐商网络跨粤闽赣边界；窑业分布于大埔、饶平、海阳等地。",
+      "trade_1632": "海盐、陶瓷、土糖、渔盐、水果、夏布、木雕等经水路和沿海商路集散；具体1632出海口、货量待核。",
+      "communities": "府县官吏、盐商、水商、桥商、船户、窑工、糖业与渔业劳动者、闽粤赣商旅。",
+      "landmark_dossiers": [
+        {
+          "name": "广济桥",
+          "date": "1171始建；1435重建更名；1530形成明代重要桥型",
+          "status": "1632可按明嘉靖定型阶段呈现；中段浮桥由木船连接，可开启通船。历代修缮细节待核。"
+        },
+        {
+          "name": "韩江及广济桥水道",
+          "date": "自然水系",
+          "status": "河运、潮汐与船只通行的核心空间；不得使用现代堤岸和港区。"
+        }
+      ],
+      "historical_episode_verified": "明代潮州盐商缴纳税费并取得盐业销售资格，盐税收入与军费、地方河工存在联系；盐商与水商具有不同运输和销售路径。",
+      "local_story_or_seafaring_custom": "韩愈祈江、江水数日枯竭以便修桥的故事至少有明代文本线索，属于地方传说而非桥梁工程史实。广济桥浮桥段可开启通航，桥商与船户需协调过桥与河运。",
+      "folklore_verification_status": "潮州韩愈祈江传说有明代文本线索，版本演变仍待校读；不把传说当史实。",
+      "asset_cautions": [
+        "不把潮州府城等同现代汕头港。",
+        "不将清代或近代街区形态倒置到1632。",
+        "潮州窑器外销有私人海商渠道，不能一概标为官营出口。",
+        "桥体历代多次修缮，今天所有石构细节不等于1632原貌。"
+      ]
+    },
+    {
+      "port_id": "DENGZHOU",
+      "port_name": "登州",
+      "research_id": "HIST-DENGZHOU-01",
+      "cutoff": 1632,
+      "history": "明朝登州府及登州卫海防体系；1631年孔有德兵变夺取登州，1632年前后处于叛军控制、明军反攻与战后恢复的变动期。 山东半岛北岸，黄海与渤海交通节点；丹崖山、画河入海口、长山群岛及登州水道构成海防和辽东交通空间。",
+      "landmark_candidates": "登州水城（1376始建；1596加固改建）；丹崖山/蓬莱阁区域（蓬莱阁始建1061；丹崖山为自然地貌）；画河河口与长山群岛航道（自然地理与传统航道）",
+      "story": "1631年孔有德率兵哗变并攻占登州，短暂建立军事控制；明廷随后出兵平乱，城市设施与民生遭严重破坏。学术研究将事件与渤海湾移民、军事化和地方经济危机联系起来。",
+      "story_status": "兵变为可证历史事件；民间传说留缺",
+      "original_game_quest": "《破城后的潮汐表》：在兵变余波中协助船户辨认可用泊位、寻找失散军需船员并护送平民。",
+      "environment_spec": "外景3D表现水城、城郭、丹崖山、画河、外海与长山群岛；按1631兵变及1632日期切换城防损毁状态；官署和军帐室内2D。",
+      "sources": [
+        "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/port-city-in-northeast-china-dengzhou-in-the-long-eighteenth-century/74E598454EE3857A3E8B0A30AFBB9B2B",
+        "https://ecommons.udayton.edu/hst_fac_pub/159/",
+        "https://shandong-chorography.org/database/c6a/section/1/article/452/",
+        "https://shandong-chorography.org/database/f6/section/1/article/23/",
+        "https://en.chinaculture.org/gb/en_travel/2003-09/24/content_32404.htm",
+        "https://www.dpm.org.cn/Uploads/File/2020/03/26/u5e7c267a16857.pdf"
+      ],
+      "status": "HIST-R053初核；研究记录已建立，未制作正式美术。",
+      "implemented": false,
+      "atlas_available": true,
+      "research_round": "HIST-R053",
+      "polity_1632": "明朝登州府及登州卫海防体系；1631年孔有德兵变夺取登州，1632年前后处于叛军控制、明军反攻与战后恢复的变动期。",
+      "geography_1632": "山东半岛北岸，黄海与渤海交通节点；丹崖山、画河入海口、长山群岛及登州水道构成海防和辽东交通空间。",
+      "urban_form_1632": "登州水城、府城、卫所和水师设施依山、河、海布局。1596年海防加固后，水城墙体包砖石并增设敌台、炮台与护城河；1631兵变及战事造成城市严重破坏。",
+      "trade_1632": "传统承担辽东军需海运、兵员转运及山东沿海航运；1630年有天津运兵八千人及家属抵登州的记载。1620年代旱灾、饥荒和移民流动加剧社会压力。",
+      "communities": "登州卫军户、水师官兵、军需役夫、渔民、船户、辽东移民与难民、地方士绅及府县官员。",
+      "landmark_dossiers": [
+        {
+          "name": "登州水城",
+          "date": "1376始建；1596加固改建",
+          "status": "明代海防形态；兵变损毁与修复须按具体月份区分。"
+        },
+        {
+          "name": "丹崖山/蓬莱阁区域",
+          "date": "蓬莱阁始建1061；丹崖山为自然地貌",
+          "status": "可作海上识别地标；不得出现清代及现代增建景区设施。"
+        },
+        {
+          "name": "画河河口与长山群岛航道",
+          "date": "自然地理与传统航道",
+          "status": "表现水城与海口、群岛之间航行关系；精确明末岸线待古地图复核。"
+        }
+      ],
+      "historical_episode_verified": "1631年孔有德率兵哗变并攻占登州，短暂建立军事控制；明廷随后出兵平乱，城市设施与民生遭严重破坏。学术研究将事件与渤海湾移民、军事化和地方经济危机联系起来。",
+      "local_story_or_seafaring_custom": "未找到可确认属于1632登州港的民间传说文本。可证航运制度线索为登州作为辽东军需与兵员海运节点，船舶沿登州水道、长山群岛及天津方向分段航行。宋代“刀鱼舡”仅作历史船型背景，不冒充1632现行船制。",
+      "folklore_verification_status": "登州港特有民间传说待核；不以现代旅游版本“八仙过海”冒充港口口述史。",
+      "asset_cautions": [
+        "1631兵变须按游戏日期触发。",
+        "1636清军占领登州不得提前。",
+        "不得把今日蓬莱阁景区建筑群当1632原貌。",
+        "1632街区损毁范围尚无完整地图。"
+      ]
+    },
+    {
+      "port_id": "PULICAT",
+      "port_name": "普利卡特",
+      "research_id": "HIST-PULICAT-01",
+      "cutoff": 1632,
+      "history": "科罗曼德尔地方奈克政权与荷兰VOC并存；Pulicat为VOC重要据点，但不是荷兰主权殖民地。 普利卡特潟湖与孟加拉湾之间的浅水海岸，港口依赖潟湖、沙洲与沿岸小船；远洋船按季风、浅滩和锚地安排装卸。",
+      "landmark_candidates": "Fort Geldria（1610—1613年间建立，1613年获地方统治者许可建堡）；普利卡特潟湖（自然地理）；VOC造币所（1615设立）",
+      "story": "1617年Pulicat成为荷兰科罗曼德尔治理中心之一，VOC依赖本地商人采购棉布。Achyutappa在1620年代利用地区战争和王权关系拓展商贸与外交活动，1626年其商船曾运货前往Pegu。",
+      "story_status": "贸易故事可证；民间传说留缺",
+      "original_game_quest": "《一匹布的三种命运》：在织工、Chetti商人与VOC订货人之间核对布样、染料、长度和付款。",
+      "environment_spec": "外景3D表现潟湖、沙洲、Fort Geldria、商馆和沿岸船；织坊、商馆议价、造币所室内2D。",
+      "sources": [
+        "https://research.unl.pt/ws/portalfiles/portal/26468474/The_Global_Eye.pdf",
+        "https://www.academia.edu/98158393/The_Coromandel_trade_in_the_17th_century",
+        "https://www.academia.edu/31855013/THE_DUTCH_EAST_INDIA_COMPANY_SETTLEMENTS_IN_TAMIL_NADU_1602_1825_A_STUDY_IN_POLITICAL_ECONOMY_Supervisor_and_Guide",
+        "https://govtmuseumchennai.org/uploads/topics/16527876138299.pdf"
+      ],
+      "status": "HIST-R053初核；研究记录已建立，未制作正式美术。",
+      "implemented": false,
+      "atlas_available": true,
+      "research_round": "HIST-R053",
+      "polity_1632": "科罗曼德尔地方奈克政权与荷兰VOC并存；Pulicat为VOC重要据点，但不是荷兰主权殖民地。",
+      "geography_1632": "普利卡特潟湖与孟加拉湾之间的浅水海岸，港口依赖潟湖、沙洲与沿岸小船；远洋船按季风、浅滩和锚地安排装卸。",
+      "urban_form_1632": "Fort Geldria、VOC商馆、造币设施、仓储、印度织工和商人聚落、宗教场所及潟湖岸线共同组成港市。1665—1668年城市图不可直接当1632现场图。",
+      "trade_1632": "VOC采购棉布，尤其面向马鲁古群岛的pintadoes等彩绘/印花棉布；地方商人Chetti Achyutappa作为首席商人和外交中介，参与跨港贸易。",
+      "communities": "地方奈克官员、泰米尔商人、Chetti商人、织工与染工、VOC职员、葡萄牙商人、穆斯林海商、船户与造币工匠。",
+      "landmark_dossiers": [
+        {
+          "name": "Fort Geldria",
+          "date": "1610—1613年间建立，1613年获地方统治者许可建堡",
+          "status": "1632已存在，为VOC贸易与防御中心；不可将公司据点等同整座城市。"
+        },
+        {
+          "name": "普利卡特潟湖",
+          "date": "自然地理",
+          "status": "浅水转运、渔业和沿岸航行的关键地貌。"
+        },
+        {
+          "name": "VOC造币所",
+          "date": "1615设立",
+          "status": "可作为铸造铜kas钱币的设施线索；厂房具体布局待档案确认。"
+        }
+      ],
+      "historical_episode_verified": "1617年Pulicat成为荷兰科罗曼德尔治理中心之一，VOC依赖本地商人采购棉布。Achyutappa在1620年代利用地区战争和王权关系拓展商贸与外交活动，1626年其商船曾运货前往Pegu。",
+      "local_story_or_seafaring_custom": "港口特有古老传说未核实。可证地方贸易习惯是织工按海外市场制作不同规格、织法和图案的棉布，商人通过预订、样布、质量分级和跨港赊购组织贸易；潟湖浅水促使货物由小船转运。",
+      "folklore_verification_status": "地方传说待核；贸易与航运习惯有研究证据。",
+      "asset_cautions": [
+        "1665—1668年地图不得当作1632现状。",
+        "1615造币所可出现，具体建筑形态待核。",
+        "不得抹去地方奈克权力。",
+        "Achyutappa于1634年去世，须设出现期限。"
+      ]
+    },
+    {
+      "port_id": "NAGAPATTINAM",
+      "port_name": "纳加帕蒂南",
+      "research_id": "HIST-NAGAPATTINAM-01",
+      "cutoff": 1632,
+      "history": "坦贾武尔奈克王权与葡萄牙商贸据点并存；1632仍非荷兰控制港。1632年地方奈克势力攻击葡萄牙据点，显示葡萄牙商贸地位依赖地方政治关系。 科罗曼德尔海岸南段、卡维里河三角洲东缘浅岸港口；腹地连接稻米产区、内河渠道和沿海航线。",
+      "landmark_candidates": "纳加帕蒂南浅岸锚地（历史自然地理；精确17世纪岸线待考）；卡维里河三角洲水道网络（自然与农业水利体系）；葡萄牙商贸聚落（位置待核）（17世纪前期有葡萄牙贸易活动）",
+      "story": "1632年坦贾武尔奈克势力攻击纳加帕蒂南葡萄牙据点；1645葡萄牙海关条例、1658荷兰夺港均属于后续时间线。",
+      "story_status": "1632地方军事冲突可证；民间传说留缺",
+      "original_game_quest": "《三角洲的米船》：在稻米丰歉、潮汐、港税与船期之间安排货运，处理奈克官员与葡萄牙商人的货权争议。",
+      "environment_spec": "外景3D表现浅岸、三角洲水道、近海渔船和货船；城镇建筑只按证据呈现；官署与商馆室内2D。",
+      "sources": [
+        "https://journal.southindianhistorycongress.org/journals/articles/2020/SIHC_2020_321.pdf",
+        "https://www.academia.edu/37943408/_One_thing_leads_to_another_Indian_Textiles_and_the_Early_Globalization_of_Style_",
+        "https://www.lse.ac.uk/Economic-History/Assets/Documents/Research/GEHN/Helsinki/HELSINKIPrakash.pdf",
+        "https://www.tnhc.org.in/docs/proceedings/Pollachi-2010.pdf"
+      ],
+      "status": "HIST-R053初核；研究记录已建立，未制作正式美术。",
+      "implemented": false,
+      "atlas_available": true,
+      "research_round": "HIST-R053",
+      "polity_1632": "坦贾武尔奈克王权与葡萄牙商贸据点并存；1632仍非荷兰控制港。1632年地方奈克势力攻击葡萄牙据点，显示葡萄牙商贸地位依赖地方政治关系。",
+      "geography_1632": "科罗曼德尔海岸南段、卡维里河三角洲东缘浅岸港口；腹地连接稻米产区、内河渠道和沿海航线。",
+      "urban_form_1632": "海岸锚地、地方商人聚落、葡萄牙贸易活动区、稻米集散和近海小船构成港口功能。尚无足够可靠图像复原1632城墙、教堂或海关建筑外观。",
+      "trade_1632": "纳加帕蒂南是卡维里三角洲稻米贸易的重要出口口岸，并与斯里兰卡、马来半岛和东南亚保持贸易联系。科罗曼德尔棉布是区域出口重要品类。",
+      "communities": "坦贾武尔奈克官员、葡萄牙商人和船员、泰米尔稻米商、织工、穆斯林海商、地方渔民和船户。",
+      "landmark_dossiers": [
+        {
+          "name": "纳加帕蒂南浅岸锚地",
+          "date": "历史自然地理；精确17世纪岸线待考",
+          "status": "以浅水、沙岸和近海小船转运表现，不用现代港池。"
+        },
+        {
+          "name": "卡维里河三角洲水道网络",
+          "date": "自然与农业水利体系",
+          "status": "作为稻米集散腹地和沿岸交通背景；1632河口分汊需进一步核对。"
+        },
+        {
+          "name": "葡萄牙商贸聚落（位置待核）",
+          "date": "17世纪前期有葡萄牙贸易活动",
+          "status": "仅作低密度商业空间，不虚构城堡或宏大教堂。"
+        }
+      ],
+      "historical_episode_verified": "1632年坦贾武尔奈克势力攻击纳加帕蒂南葡萄牙据点；1645葡萄牙海关条例、1658荷兰夺港均属于后续时间线。",
+      "local_story_or_seafaring_custom": "未核实纳加帕蒂南特有民间传说。可证港口习惯是稻米和棉布经浅岸小船与河道分段集运，地方官员、税吏和商人通过关税及通行许可协商；1645海关规章只能作为未来档案线索。",
+      "folklore_verification_status": "民间传说待核；地方港俗仅记录贸易、税务与浅岸转运制度。",
+      "asset_cautions": [
+        "1632仍处奈克王权与葡萄牙势力互动期，不提前1658荷兰占领。",
+        "1645海关条例不得放入1632。",
+        "不得提前荷兰堡垒和殖民城市规划。",
+        "本轮未找到足够证据复原具体街区和两处人工地标。"
+      ]
+    },
+    {
+      "port_id": "DAMAN",
+      "port_name": "达曼",
+      "research_id": "HIST-DAMAN-01",
+      "cutoff": 1632,
+      "history": "葡萄牙Estado da Índia控制下的沿海据点；1573年阿克巴与葡萄牙方面达成安排并承认葡萄牙对达曼的控制。达曼不是莫卧儿直属港，也不应夸大为葡萄牙垄断整个西海岸。 Damanganga河入海口两侧分布Moti Daman与Nani Daman；河口、沙洲和阿拉伯海沿岸航线构成港口地理。",
+      "landmark_candidates": "Moti Daman Fort（1559开工，1581完成）；Fort of St Jerome（Nani Daman）（1614开工，1672完成）；Damanganga河口（自然地理）",
+      "story": "1559年葡萄牙重新夺取达曼并修建城防；1573年阿克巴与葡萄牙总督谈判，以敕令承认葡萄牙对达曼的控制，并约定邻近区域的宗教与贸易安排。",
+      "story_status": "1573外交事件可证；港口民俗留缺",
+      "original_game_quest": "《未完工的河口堡》：在堡垒施工、河口贸易与地方商人通行之间斡旋。",
+      "environment_spec": "外景3D表现河口两岸、Moti Daman完整堡垒、St Jerome早期施工区与沿岸船只；教堂、官署、商馆室内2D。",
+      "sources": [
+        "https://ignca.gov.in/Asi_data/7681.pdf",
+        "https://www.incredibleindia.gov.in/en/dadra-and-nagar-haveli-and-daman-and-diu/daman/fort-of-moti-daman",
+        "https://upload.wikimedia.org/wikipedia/commons/b/bd/Proceedings_of_the_Asiatic_Society_of_Bengal_%28IA_proceedingsofasi1874asia%29.pdf",
+        "https://www.indiacinehub.gov.in/index.php/location/st-jerome-fort-daman-daman-diu",
+        "https://www.icm.gov.mo/rc/viewer/pdfViewerParts/40036/3300"
+      ],
+      "status": "HIST-R053初核；研究记录已建立，未制作正式美术。",
+      "implemented": false,
+      "atlas_available": true,
+      "research_round": "HIST-R053",
+      "polity_1632": "葡萄牙Estado da Índia控制下的沿海据点；1573年阿克巴与葡萄牙方面达成安排并承认葡萄牙对达曼的控制。达曼不是莫卧儿直属港，也不应夸大为葡萄牙垄断整个西海岸。",
+      "geography_1632": "Damanganga河入海口两侧分布Moti Daman与Nani Daman；河口、沙洲和阿拉伯海沿岸航线构成港口地理。",
+      "urban_form_1632": "Moti Daman城堡1559开工、1581完成；Nani Daman圣杰罗姆堡1614开工、1672才完成，1632只能表现施工中的早期堡垒，具体进度未知。",
+      "trade_1632": "17世纪初达曼贸易规模相对苏拉特有限；是葡萄牙据点、地方商品集散和沿岸贸易节点。棉布、粮食、木材等须区分达曼本地产、古吉拉特腹地输入与过境货物。",
+      "communities": "葡萄牙驻军与官员、古吉拉特商人、织工、渔民、船户、教会人员及邻近城镇居民。",
+      "landmark_dossiers": [
+        {
+          "name": "Moti Daman Fort",
+          "date": "1559开工，1581完成",
+          "status": "1632已存在；不使用现代政府建筑和旅游修复设施。"
+        },
+        {
+          "name": "Fort of St Jerome（Nani Daman）",
+          "date": "1614开工，1672完成",
+          "status": "1632为施工阶段，不能建成后完整城门、围墙与教堂；当年进度待核。"
+        },
+        {
+          "name": "Damanganga河口",
+          "date": "自然地理",
+          "status": "表现河口两岸港口与小船转运环境；现代河堤码头不得提前。"
+        }
+      ],
+      "historical_episode_verified": "1559年葡萄牙重新夺取达曼并修建城防；1573年阿克巴与葡萄牙总督谈判，以敕令承认葡萄牙对达曼的控制，并约定邻近区域的宗教与贸易安排。",
+      "local_story_or_seafaring_custom": "未找到可确证的1632达曼特有民间传说或固定航海仪式。可证背景是西海岸沿岸贸易与苏拉特等更大商港间的货物流动；具体船型、引水与季风出航日程待查葡萄牙航海日志。",
+      "folklore_verification_status": "港口特有民俗待核；不将现代节庆或教会传说直接前置。",
+      "asset_cautions": [
+        "St Jerome堡1632尚未完工，1672才完成。",
+        "达曼贸易规模不应夸大到苏拉特水平。",
+        "现代政府建筑、灯塔、旅游修复景观不得提前。",
+        "区域商品不等于达曼本地产。"
+      ]
+    },
+    {
+      "port_id": "AXIM",
+      "port_name": "阿克西姆",
+      "research_id": "HIST-AXIM-01",
+      "cutoff": 1632,
+      "history": "黄金海岸Akyem/Axim一带Akan、Nzema、Ahanta等地方共同体与葡萄牙Fort St Anthony据点并存；地方首领、商人和社群掌握内陆贸易网络，欧洲堡垒不等于对腹地主权统治。1642荷兰夺堡不得提前。 几内亚湾西部海岸，Fort St Anthony位于岩石岬角，邻近Ankobra河口；河谷连接内陆金产区与沿海交易点。沿岸航行依赖本地独木舟和熟悉河口的引水者。",
+      "landmark_candidates": "Fort St Anthony（1515葡萄牙建堡）；Ankobra河口与岩石岬角（自然地理）；Ankobra内陆黄金商路（早期近代持续使用的河陆网络）",
+      "story": "1503年葡萄牙曾在Ankobra河附近设贸易点，因当地人持续攻击而放弃，后于1515年在更利于防守的岩岬建Fort St Anthony。堡垒长期依赖当地贸易伙伴和地方权力合作；1642年才被荷兰夺取。",
+      "story_status": "历史事件与河口航海知识有来源；民间传说留缺",
+      "original_game_quest": "《谁认得河口》：雇用当地引水员，协商通过河口浅水，将货物送往内陆市场，并处理欧洲商人对黄金贸易的控制企图与地方自主权。",
+      "environment_spec": "外景3D表现岩岬堡、河口、独木舟、沿岸聚落与内陆绿林；交易谈判、商人住宅和堡内室内2D。",
+      "sources": [
+        "https://gmmb.gov.gh/fort-st-anthony-san-antonio-axim-1515/",
+        "https://doi.org/10.5871/bacad/9780197267066.003.0001",
+        "https://research.manchester.ac.uk/files/192090331/Accepted_Akan_Relations.pdf",
+        "https://www.academia.edu/4108816/The_Ankobra_Gold_Route_Project_Studies_in_the_historical_relationship_between_Western_Ghana_and_the_Dutch",
+        "https://www.dokumen.pub/africas-gold-coast-through-portuguese-sources-1469-1680-0197267068-9780197267066.html"
+      ],
+      "status": "HIST-R053初核；研究记录已建立，未制作正式美术。",
+      "implemented": false,
+      "atlas_available": true,
+      "research_round": "HIST-R053",
+      "polity_1632": "黄金海岸Akyem/Axim一带Akan、Nzema、Ahanta等地方共同体与葡萄牙Fort St Anthony据点并存；地方首领、商人和社群掌握内陆贸易网络，欧洲堡垒不等于对腹地主权统治。1642荷兰夺堡不得提前。",
+      "geography_1632": "几内亚湾西部海岸，Fort St Anthony位于岩石岬角，邻近Ankobra河口；河谷连接内陆金产区与沿海交易点。沿岸航行依赖本地独木舟和熟悉河口的引水者。",
+      "urban_form_1632": "葡萄牙Fort St Anthony、沿海市场、当地聚落、Ankobra河口与内陆商路构成复合贸易系统；堡垒与地方首领之间存在协商关系。",
+      "trade_1632": "黄金是核心高价值货物，来自内陆金产区，经Akan商人与河陆网络流向海岸；本地盐、棕榈油、独木舟及日用品也参与区域贸易。欧洲商人以布匹、金属器、玻璃珠等换金，奴隶贸易与强制劳动需正面呈现。",
+      "communities": "Akan、Axim/Nzema及Ahanta地方共同体、黄金商人、沿海渔民与独木舟船户、葡萄牙堡垒官兵和商人、翻译及中介人。",
+      "landmark_dossiers": [
+        {
+          "name": "Fort St Anthony",
+          "date": "1515葡萄牙建堡",
+          "status": "1632仍由葡萄牙控制；1642年2月9日荷兰夺取前不得出现VOC占领形态。"
+        },
+        {
+          "name": "Ankobra河口与岩石岬角",
+          "date": "自然地理",
+          "status": "河口和岬角控制沿岸及内陆贸易通道；本地引水员和小船对河运至关重要。"
+        },
+        {
+          "name": "Ankobra内陆黄金商路",
+          "date": "早期近代持续使用的河陆网络",
+          "status": "以路线与商人网络表达，不提前后世殖民矿区或工业采矿设备。"
+        }
+      ],
+      "historical_episode_verified": "1503年葡萄牙曾在Ankobra河附近设贸易点，因当地人持续攻击而放弃，后于1515年在更利于防守的岩岬建Fort St Anthony。堡垒长期依赖当地贸易伙伴和地方权力合作；1642年才被荷兰夺取。",
+      "local_story_or_seafaring_custom": "17世纪初葡萄牙材料指出欧洲船只难以直接进入河道，必须依靠当地引水员；沿岸贸易仍大量由本地渔民和独木舟/almadias承担。此为有档案研究支持的航海知识，不是民间传说。",
+      "folklore_verification_status": "Axim港1632特有民间传说未核实；保留本地引水、独木舟和河陆商路知识。",
+      "asset_cautions": [
+        "1642荷兰夺堡不得提前。",
+        "矿源、采矿权和沿海交易点必须分开。",
+        "不把Akan/Nzema/Ahanta共同体附属于欧洲堡垒。",
+        "奴隶贸易须呈现被奴役者的主体性与伤害。"
+      ]
+    }
+  ],
+  "port_coverage": [
+    {
+      "port_id": "ANPING",
+      "port_name": "福建安平（安海）",
+      "culture_research_id": "CULT-ANPING-01",
+      "status": "停泊任务、主场景缩尺地标及点击巡览已接入；未实现角色步行",
+      "implemented": true
+    },
+    {
+      "port_id": "MACAU",
+      "port_name": "澳门",
+      "culture_research_id": "CULT-MACAU-01",
+      "status": "停泊任务、主场景缩尺地标及点击巡览已接入；未实现角色步行",
+      "implemented": true
+    },
+    {
+      "port_id": "YUEGANG",
+      "port_name": "月港",
+      "culture_research_id": "CULT-YUEGANG-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "QUANZHOU",
+      "port_name": "泉州",
+      "culture_research_id": "CULT-QUANZHOU-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "XIAMEN",
+      "port_name": "厦门（中左所）",
+      "culture_research_id": "CULT-XIAMEN-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "FUZHOU",
+      "port_name": "福州",
+      "culture_research_id": "CULT-FUZHOU-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "NINGBO",
+      "port_name": "宁波",
+      "culture_research_id": "CULT-NINGBO-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "GUANGZHOU",
+      "port_name": "广州",
+      "culture_research_id": "CULT-GUANGZHOU-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "CHAOZHOU",
+      "port_name": "潮州",
+      "culture_research_id": "HIST-CHAOZHOU-01",
+      "status": "HIST-R053初核；已建研究记录，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "DENGZHOU",
+      "port_name": "登州",
+      "culture_research_id": "HIST-DENGZHOU-01",
+      "status": "HIST-R053初核；已建研究记录，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "TAIYUAN",
+      "port_name": "大员",
+      "culture_research_id": "CULT-TAIYUAN-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "TAMSUI",
+      "port_name": "淡水",
+      "culture_research_id": "CULT-TAMSUI-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "KEELUNG",
+      "port_name": "鸡笼",
+      "culture_research_id": "CULT-KEELUNG-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "NAGASAKI",
+      "port_name": "长崎",
+      "culture_research_id": "CULT-NAGASAKI-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "HIRADO",
+      "port_name": "平户",
+      "culture_research_id": "CULT-HIRADO-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "OSAKA",
+      "port_name": "大坂",
+      "culture_research_id": "CULT-OSAKA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "EDO",
+      "port_name": "江户",
+      "culture_research_id": "CULT-EDO-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "NAHA",
+      "port_name": "那霸",
+      "culture_research_id": "CULT-NAHA-01",
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false
+    },
+    {
+      "port_id": "BUSAN",
+      "port_name": "釜山浦",
+      "culture_research_id": "CULT-BUSAN-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "HANGZHOU",
+      "port_name": "杭州（钱塘江航运）",
+      "culture_research_id": "CULT-HANGZHOU-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "MANILA",
+      "port_name": "马尼拉",
+      "culture_research_id": "CULT-MANILA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "HOIAN",
+      "port_name": "会安",
+      "culture_research_id": "CULT-HOIAN-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "MALACCA",
+      "port_name": "马六甲",
+      "culture_research_id": "CULT-MALACCA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "BATAVIA",
+      "port_name": "巴达维亚",
+      "culture_research_id": "CULT-BATAVIA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "MAKASSAR",
+      "port_name": "望加锡",
+      "culture_research_id": "CULT-MAKASSAR-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "BANTEN",
+      "port_name": "万丹",
+      "culture_research_id": "CULT-BANTEN-01",
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false
+    },
+    {
+      "port_id": "AYUTTHAYA",
+      "port_name": "阿瑜陀耶",
+      "culture_research_id": "CULT-AYUTTHAYA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "PATANI",
+      "port_name": "北大年",
+      "culture_research_id": "CULT-PATANI-01",
+      "status": "前轮补存；待重新核源",
+      "implemented": false
+    },
+    {
+      "port_id": "ACEH",
+      "port_name": "亚齐",
+      "culture_research_id": "CULT-ACEH-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "BRUNEI",
+      "port_name": "文莱",
+      "culture_research_id": "CULT-BRUNEI-01",
+      "status": "前轮补存；待重新核源",
+      "implemented": false
+    },
+    {
+      "port_id": "TERNATE",
+      "port_name": "特尔纳特",
+      "culture_research_id": "CULT-TERNATE-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "TIDORE",
+      "port_name": "蒂多雷",
+      "culture_research_id": "CULT-TIDORE-01",
+      "status": "前轮补存；待重新核源",
+      "implemented": false
+    },
+    {
+      "port_id": "AMBON",
+      "port_name": "安汶",
+      "culture_research_id": "CULT-AMBON-01",
+      "status": "前轮补存；待重新核源",
+      "implemented": false
+    },
+    {
+      "port_id": "BANDA",
+      "port_name": "班达群岛",
+      "culture_research_id": "CULT-BANDA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "GRESIK",
+      "port_name": "锦石",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "GOA",
+      "port_name": "果阿",
+      "culture_research_id": "CULT-GOA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "COCHIN",
+      "port_name": "科钦",
+      "culture_research_id": "CULT-COCHIN-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "CALICUT",
+      "port_name": "卡利卡特",
+      "culture_research_id": "HIST-CALICUT-01",
+      "status": "HIST-R051初核；研究记录已建立，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "SURAT",
+      "port_name": "苏拉特",
+      "culture_research_id": "CULT-SURAT-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "CAMBAY",
+      "port_name": "坎贝",
+      "culture_research_id": "HIST-CAMBAY-01",
+      "status": "HIST-R051初核；研究记录已建立，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "DIU",
+      "port_name": "第乌",
+      "culture_research_id": "CULT-DIU-01",
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false
+    },
+    {
+      "port_id": "DAMAN",
+      "port_name": "达曼",
+      "culture_research_id": "HIST-DAMAN-01",
+      "status": "HIST-R053初核；已建研究记录，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "MASULIPATNAM",
+      "port_name": "马苏利帕特南",
+      "culture_research_id": "HIST-MASULIPATNAM-01",
+      "status": "HIST-R051初核；研究记录已建立，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "PULICAT",
+      "port_name": "普利卡特",
+      "culture_research_id": "HIST-PULICAT-01",
+      "status": "HIST-R053初核；已建研究记录，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "NAGAPATTINAM",
+      "port_name": "纳加帕蒂南",
+      "culture_research_id": "HIST-NAGAPATTINAM-01",
+      "status": "HIST-R053初核；已建研究记录，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "COLOMBO",
+      "port_name": "科伦坡",
+      "culture_research_id": "HIST-COLOMBO-01",
+      "status": "HIST-R051初核；研究记录已建立，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "GALLE",
+      "port_name": "加勒",
+      "culture_research_id": "CULT-GALLE-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "JAFFNA",
+      "port_name": "贾夫纳",
+      "culture_research_id": "CULT-JAFFNA-01",
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "HUGLI",
+      "port_name": "胡格利",
+      "culture_research_id": "CULT-HUGLI-01",
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "BALASORE",
+      "port_name": "巴拉索尔",
+      "culture_research_id": "CULT-BALASORE-01",
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "MUSCAT",
+      "port_name": "马斯喀特",
+      "culture_research_id": "CULT-MUSCAT-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "BANDARABBAS",
+      "port_name": "阿巴斯港",
+      "culture_research_id": "CULT-BANDARABBAS-01",
+      "status": "历史初核；精确形态与地方习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "BASRA",
+      "port_name": "巴士拉",
+      "culture_research_id": "CULT-BASRA-01",
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "MOCHA",
+      "port_name": "摩卡",
+      "culture_research_id": "CULT-MOCHA-01",
+      "status": "前轮补存；待重新核源",
+      "implemented": false
+    },
+    {
+      "port_id": "ADEN",
+      "port_name": "亚丁",
+      "culture_research_id": "CULT-ADEN-01",
+      "status": "前轮补存；待重新核源",
+      "implemented": false
+    },
+    {
+      "port_id": "JEDDAH",
+      "port_name": "吉达",
+      "culture_research_id": "CULT-JEDDAH-01",
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false
+    },
+    {
+      "port_id": "SUAKIN",
+      "port_name": "苏阿金",
+      "culture_research_id": "CULT-SUAKIN-01",
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "MOMBASA",
+      "port_name": "蒙巴萨",
+      "culture_research_id": "CULT-MOMBASA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "ZANZIBAR",
+      "port_name": "桑给巴尔",
+      "culture_research_id": "CULT-ZANZIBAR-01",
+      "status": "本轮初核；形态及习俗待深化",
+      "implemented": false
+    },
+    {
+      "port_id": "MOZAMBIQUE",
+      "port_name": "莫桑比克岛",
+      "culture_research_id": "CULT-MOZAMBIQUE-01",
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "LISBON",
+      "port_name": "里斯本",
+      "culture_research_id": "CULT-LISBON-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "CADIZ",
+      "port_name": "加的斯",
+      "culture_research_id": "CULT-CADIZ-01",
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false
+    },
+    {
+      "port_id": "SEVILLE",
+      "port_name": "塞维利亚",
+      "culture_research_id": "CULT-SEVILLE-01",
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "MALAGA",
+      "port_name": "马拉加",
+      "culture_research_id": "CULT-MALAGA-01",
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false
+    },
+    {
+      "port_id": "BARCELONA",
+      "port_name": "巴塞罗那",
+      "culture_research_id": "CULT-BARCELONA-01",
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "MARSEILLE",
+      "port_name": "马赛",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "GENOA",
+      "port_name": "热那亚",
+      "culture_research_id": "CULT-GENOA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "LIVORNO",
+      "port_name": "里窝那",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "NAPLES",
+      "port_name": "那不勒斯",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PALERMO",
+      "port_name": "巴勒莫",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "VENICE",
+      "port_name": "威尼斯",
+      "culture_research_id": "CULT-VENICE-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "RAGUSA",
+      "port_name": "拉古萨",
+      "culture_research_id": "CULT-RAGUSA-01",
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "CONSTANTINOPLE",
+      "port_name": "君士坦丁堡",
+      "culture_research_id": "CULT-CONSTANTINOPLE-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "SMYRNA",
+      "port_name": "士麦那",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ALEXANDRIA",
+      "port_name": "亚历山大",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "AMSTERDAM",
+      "port_name": "阿姆斯特丹",
+      "culture_research_id": "CULT-AMSTERDAM-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "ROTTERDAM",
+      "port_name": "鹿特丹",
+      "culture_research_id": "HIST-ROTTERDAM-01",
+      "status": "HIST-R051初核；研究记录已建立，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "LONDON",
+      "port_name": "伦敦",
+      "culture_research_id": "CULT-LONDON-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "HAMBURG",
+      "port_name": "汉堡",
+      "culture_research_id": "HIST-HAMBURG-01",
+      "status": "HIST-R051初核；研究记录已建立，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "COPENHAGEN",
+      "port_name": "哥本哈根",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "FUNCHAL",
+      "port_name": "丰沙尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ANGRA",
+      "port_name": "安格拉",
+      "culture_research_id": "CULT-ANGRA-01",
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "LASPALMAS",
+      "port_name": "拉斯帕尔马斯",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "RIBEIRAGRANDE",
+      "port_name": "里贝拉格兰德",
+      "culture_research_id": "CULT-RIBEIRAGRANDE-01",
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false
+    },
+    {
+      "port_id": "ELMINA",
+      "port_name": "埃尔米纳",
+      "culture_research_id": "CULT-ELMINA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "AXIM",
+      "port_name": "阿克西姆",
+      "culture_research_id": "HIST-AXIM-01",
+      "status": "HIST-R053初核；已建研究记录，未制作正式美术。",
+      "implemented": false
+    },
+    {
+      "port_id": "LUANDA",
+      "port_name": "罗安达",
+      "culture_research_id": "CULT-LUANDA-01",
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false
+    },
+    {
+      "port_id": "BENGUELA",
+      "port_name": "本格拉",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SAOTOME",
+      "port_name": "圣多美",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CACHEU",
+      "port_name": "卡谢乌",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HAVANA",
+      "port_name": "哈瓦那",
+      "culture_research_id": "CULT-HAVANA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "VERACRUZ",
+      "port_name": "韦拉克鲁斯",
+      "culture_research_id": "CULT-VERACRUZ-01",
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false
+    },
+    {
+      "port_id": "CARTAGENA",
+      "port_name": "卡塔赫纳",
+      "culture_research_id": "CULT-CARTAGENA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "ACAPULCO",
+      "port_name": "阿卡普尔科",
+      "culture_research_id": "CULT-ACAPULCO-01",
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false
+    },
+    {
+      "port_id": "PANAMA",
+      "port_name": "巴拿马旧城",
+      "culture_research_id": "CULT-PANAMA-01",
+      "status": "海图资料可读；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "PORTOBELO",
+      "port_name": "波托韦洛",
+      "culture_research_id": "CULT-PORTOBELO-01",
+      "status": "HIST-R044 初核；精确形态及地方传说待考",
+      "implemented": false
+    },
+    {
+      "port_id": "CALLAO",
+      "port_name": "卡亚俄",
+      "culture_research_id": "CULT-CALLAO-01",
+      "status": "HIST-R050 初核；非详核",
+      "implemented": false
+    },
+    {
+      "port_id": "RECIFE",
+      "port_name": "累西腓",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SALVADOR",
+      "port_name": "萨尔瓦多",
+      "culture_research_id": "CULT-SALVADOR-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "BUENOSAIRES",
+      "port_name": "布宜诺斯艾利斯",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SHANTOU",
+      "port_name": "樟林外海（澄海沿岸）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HUIZHOU",
+      "port_name": "归善（惠州）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "DONGGUAN",
+      "port_name": "东莞（虎门水域）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "XINAN",
+      "port_name": "新安（南头）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TUNMEN",
+      "port_name": "屯门湾",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "YANGJIANG",
+      "port_name": "阳江",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "DIANBAI",
+      "port_name": "电白沿岸",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LEIZHOU",
+      "port_name": "雷州（海康）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "XUWEN",
+      "port_name": "徐闻",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HAIKOU",
+      "port_name": "海口（琼州外港）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "WENCHANG",
+      "port_name": "文昌沿岸",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "DANZHOU",
+      "port_name": "儋州（中和水路）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BEIHAI",
+      "port_name": "合浦（廉州沿岸）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "QINZHOU",
+      "port_name": "钦州",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PUTIAN",
+      "port_name": "莆田（涵江）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "FUQING",
+      "port_name": "福清（海口镇）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PINGTAN",
+      "port_name": "海坛岛锚地",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LIANJIANG",
+      "port_name": "连江（黄岐湾）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "FUNING",
+      "port_name": "福宁州（三沙湾）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "WENZHOU",
+      "port_name": "温州",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LINHAI",
+      "port_name": "台州（临海）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SHIPU",
+      "port_name": "石浦",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "DINGHAI",
+      "port_name": "舟山（定海旧港）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ZHENJIANG",
+      "port_name": "镇江",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LIUJIAGANG",
+      "port_name": "浏家港（太仓）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TIANJIN",
+      "port_name": "天津卫",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SHIMONOSEKI",
+      "port_name": "下关（赤间关）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HAKATA",
+      "port_name": "博多",
+      "culture_research_id": "CULT-HAKATA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "SAKAI",
+      "port_name": "堺",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "KAGOSHIMA",
+      "port_name": "鹿儿岛",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SONGKHLA",
+      "port_name": "宋卡（Singora）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LIGOR",
+      "port_name": "洛坤（六昆）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CHAIYA",
+      "port_name": "柴亚",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PETCHABURI",
+      "port_name": "碧武里",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BANGKOK",
+      "port_name": "曼谷（河口关卡）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "MERGUI",
+      "port_name": "丹老",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TENASSERIM",
+      "port_name": "丹那沙林",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TAVOY",
+      "port_name": "土瓦",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "MARTABAN",
+      "port_name": "莫塔马",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PEGU",
+      "port_name": "勃固",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SYRIAM",
+      "port_name": "丁因（沙廉）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "MRAUKU",
+      "port_name": "妙乌（若开水路）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HUETHUAN",
+      "port_name": "顺化外港（顺安）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "DANANG",
+      "port_name": "岘港湾（历史名称待核）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "QUYNHON",
+      "port_name": "归仁（施耐湾）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HANOI",
+      "port_name": "升龙（红河水路）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PHOHIEN",
+      "port_name": "庯宪（献南）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "VANDON",
+      "port_name": "云屯",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PHNOMPENH",
+      "port_name": "金边",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "JOHORLAMA",
+      "port_name": "柔佛旧城",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LINGGA",
+      "port_name": "林加岛",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "KEDAH",
+      "port_name": "吉打（瓜拉吉打）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PERAK",
+      "port_name": "霹雳河口",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PALEMBANG",
+      "port_name": "巨港",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "JAMBI",
+      "port_name": "占碑",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BANGKA",
+      "port_name": "邦加岛（蒙托克锚地）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "INDRAPURA",
+      "port_name": "因陀罗补罗",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PRIAMAN",
+      "port_name": "帕里亚曼",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PADANG",
+      "port_name": "巴东",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CIREBON",
+      "port_name": "井里汶",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CHITTAGONG",
+      "port_name": "吉大港",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SATGAON",
+      "port_name": "萨特冈",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "DHAKA",
+      "port_name": "达卡",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SONARGAON",
+      "port_name": "索纳尔冈",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PIPILI",
+      "port_name": "皮皮利（奥里萨旧河口）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CUTTACK",
+      "port_name": "克塔克",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PURI",
+      "port_name": "普里",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BHEEMILI",
+      "port_name": "比姆利",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "KAKINADA",
+      "port_name": "科林加（戈达瓦里口）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "NIZAMPATNAM",
+      "port_name": "尼扎姆帕特南（佩塔波利）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SANTHOME",
+      "port_name": "圣多美（梅拉普尔）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SADRAS",
+      "port_name": "萨德拉斯旧聚落",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PORTONOVO",
+      "port_name": "帕兰吉佩泰",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TRANQUEBAR",
+      "port_name": "特兰奎巴",
+      "culture_research_id": "CULT-TRANQUEBAR-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "KARAIKAL",
+      "port_name": "卡赖卡尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TUTICORIN",
+      "port_name": "杜蒂戈林",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "KAYAL",
+      "port_name": "旧卡亚尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "KOLLAM",
+      "port_name": "奎隆",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PURAKKAD",
+      "port_name": "普拉卡德",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PONNANI",
+      "port_name": "波纳尼",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CANNANORE",
+      "port_name": "坎纳诺尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "MANGALORE",
+      "port_name": "芒格洛尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HONAVAR",
+      "port_name": "霍纳瓦尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BASSEIN",
+      "port_name": "巴塞因（瓦赛）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CHAUL",
+      "port_name": "乔尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HORMUZ",
+      "port_name": "霍尔木兹岛",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "QESHM",
+      "port_name": "格什姆岛",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BAHRAIN",
+      "port_name": "巴林（旧港）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "QATIF",
+      "port_name": "盖提夫",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "JULFAR",
+      "port_name": "朱尔法尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SOHAR",
+      "port_name": "苏哈尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "QURAYAT",
+      "port_name": "古赖亚特",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SUR_OMAN",
+      "port_name": "苏尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "DHOFAR",
+      "port_name": "佐法尔（古港区）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SHIHR",
+      "port_name": "舍赫尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SOFALA",
+      "port_name": "索法拉",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HODEIDA",
+      "port_name": "荷台达旧海岸聚落",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "YAMBU",
+      "port_name": "延布",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SUEZ",
+      "port_name": "苏伊士",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "MASSAWA",
+      "port_name": "马萨瓦",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ZEILA",
+      "port_name": "泽拉",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BERBERA",
+      "port_name": "柏培拉",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "MOGADISHU",
+      "port_name": "摩加迪沙",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LAMU",
+      "port_name": "拉穆",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "KILWA",
+      "port_name": "基尔瓦",
+      "culture_research_id": "CULT-KILWA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "PORTO",
+      "port_name": "波尔图",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "STOCKHOLM",
+      "port_name": "斯德哥尔摩",
+      "culture_research_id": "CULT-STOCKHOLM-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "TALLINN",
+      "port_name": "雷瓦尔（塔林）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SETUBAL",
+      "port_name": "塞图巴尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TURKU",
+      "port_name": "奥布（图尔库）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ARKHANGELSK",
+      "port_name": "阿尔汉格尔斯克",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TOULON",
+      "port_name": "土伦",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SANLUCAR",
+      "port_name": "桑卢卡尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "GIBRALTAR",
+      "port_name": "直布罗陀",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CAGLIARI",
+      "port_name": "卡利亚里",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CARTAGENA_ES",
+      "port_name": "卡塔赫纳（西班牙）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ALICANTE",
+      "port_name": "阿利坎特",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "VALENCIA",
+      "port_name": "瓦伦西亚",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "VALLETTA",
+      "port_name": "瓦莱塔",
+      "culture_research_id": "CULT-VALLETTA-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "PALMA",
+      "port_name": "帕尔马",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "MESSINA",
+      "port_name": "墨西拿",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CORUNA",
+      "port_name": "拉科鲁尼亚",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BILBAO",
+      "port_name": "毕尔巴鄂",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ANCONA",
+      "port_name": "安科纳",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BAYONNE",
+      "port_name": "巴约讷",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BORDEAUX",
+      "port_name": "波尔多",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LAROCHELLE",
+      "port_name": "拉罗谢尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "NANTES",
+      "port_name": "南特",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SAINTMALO",
+      "port_name": "圣马洛",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BREST",
+      "port_name": "布雷斯特",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ROUEN",
+      "port_name": "鲁昂",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LEHAVRE",
+      "port_name": "勒阿弗尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CORFU",
+      "port_name": "科孚",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "DUNKIRK",
+      "port_name": "敦刻尔克",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "OSTEND",
+      "port_name": "奥斯坦德",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ANTWERP",
+      "port_name": "安特卫普",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "MIDDELBURG",
+      "port_name": "米德尔堡",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "VLISSINGEN",
+      "port_name": "弗利辛恩",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HOORN",
+      "port_name": "霍恩",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ENKHUIZEN",
+      "port_name": "恩克赫伊曾",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HERAKLION",
+      "port_name": "坎迪亚（克里特）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BRISTOL",
+      "port_name": "布里斯托尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PLYMOUTH",
+      "port_name": "普利茅斯",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "RHODES",
+      "port_name": "罗得岛",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PORTSMOUTH",
+      "port_name": "朴次茅斯",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SOUTHAMPTON",
+      "port_name": "南安普敦",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "DOVER",
+      "port_name": "多佛",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "HULL",
+      "port_name": "赫尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "NEWCASTLE",
+      "port_name": "纽卡斯尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LEITH",
+      "port_name": "利斯",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ABERDEEN",
+      "port_name": "阿伯丁",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "DUBLIN",
+      "port_name": "都柏林",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CORK",
+      "port_name": "科克",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "THESSALONIKI",
+      "port_name": "塞萨洛尼基",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ALGIERS",
+      "port_name": "阿尔及尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BERGEN",
+      "port_name": "卑尔根",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TRONDHEIM",
+      "port_name": "特隆赫姆",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LUBECK",
+      "port_name": "吕贝克",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "GDANSK",
+      "port_name": "但泽",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "RIGA",
+      "port_name": "里加",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TANGIER",
+      "port_name": "丹吉尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CEUTA",
+      "port_name": "休达",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TETOUAN",
+      "port_name": "得土安",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SALE",
+      "port_name": "萨累",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "MAZAGAN",
+      "port_name": "马扎冈",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SAFI",
+      "port_name": "萨菲",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "AGADIR",
+      "port_name": "阿加迪尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SANTACRUZ_TF",
+      "port_name": "圣克鲁斯（特内里费）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TUNIS",
+      "port_name": "突尼斯（拉古莱特）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PONTADELGADA",
+      "port_name": "蓬塔德尔加达",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TABLEBAY",
+      "port_name": "桌湾（好望角锚地）",
+      "culture_research_id": "CULT-TABLEBAY-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "ARGUIN",
+      "port_name": "阿尔金岛",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "JOAL",
+      "port_name": "若阿勒",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ACCRA",
+      "port_name": "阿克拉旧聚落",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BENIN_GWATO",
+      "port_name": "瓜托（贝宁王国水路）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BOSTON",
+      "port_name": "波士顿",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SALEM",
+      "port_name": "塞勒姆",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PLYMOUTH_US",
+      "port_name": "普利茅斯（新英格兰）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "NEWAMSTERDAM",
+      "port_name": "新阿姆斯特丹",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "FORTORANGE",
+      "port_name": "奥兰治堡",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "QUEBEC",
+      "port_name": "魁北克",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "TADOUSSAC",
+      "port_name": "塔杜萨克",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "PORTROYAL_NS",
+      "port_name": "皇家港（阿卡迪亚）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "STJOHNS_NL",
+      "port_name": "圣约翰斯（纽芬兰）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CUPIDS",
+      "port_name": "库皮兹",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "JAMESTOWN",
+      "port_name": "詹姆斯敦",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "STGEORGE_BM",
+      "port_name": "圣乔治（百慕大）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BASSETERRE_KN",
+      "port_name": "巴斯特尔（圣基茨）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "BRIDGETOWN",
+      "port_name": "布里奇敦旧聚落",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SANTODOMINGO",
+      "port_name": "圣多明各",
+      "culture_research_id": "CULT-SANTODOMINGO-01",
+      "status": "海图资料可读；历史细节待逐项核证；发现任务未实装",
+      "implemented": false
+    },
+    {
+      "port_id": "SANTJUAN_PR",
+      "port_name": "圣胡安（波多黎各）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SANTIAGO_CU",
+      "port_name": "圣地亚哥（古巴）",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "ARICA",
+      "port_name": "阿里卡",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "CAMPECHE",
+      "port_name": "坎佩切",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "GUAYAQUIL",
+      "port_name": "瓜亚基尔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "LA_GUAIRA",
+      "port_name": "拉瓜伊拉",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "VALPARAISO",
+      "port_name": "瓦尔帕莱索",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SANTAMARTA",
+      "port_name": "圣玛尔塔",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "RIODEJANEIRO",
+      "port_name": "里约热内卢",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    },
+    {
+      "port_id": "SANTOS",
+      "port_name": "桑托斯",
+      "culture_research_id": null,
+      "status": "待研究",
+      "implemented": false
+    }
+  ],
+  "construction_projects": [
+    {
+      "id": "BUILD-MACAU-MATERDEI",
+      "port_id": "MACAU",
+      "name": "圣母教堂（圣保禄教堂）",
+      "start": 1602,
+      "end": 1640,
+      "phase1632": "主体1603年已重新开放；石立面尚未完成，1632具体施工高度待考。",
+      "during": "教堂主体可使用，立面及附属工程仍在推进；具体形态待考。",
+      "after": "立面与台阶工程按1637—1640阶段完工；保留完整教堂，不出现1835年火灾后的遗址。",
+      "sources": [
+        "https://www.wh.mo/en/site/detail/18",
+        "https://www.icm.gov.mo/rc/viewer/20017/984",
+        "https://www.icm.gov.mo/rc/viewer/20036/1329"
+      ]
+    },
+    {
+      "id": "BUILD-VENICE-SALUTE",
+      "port_id": "VENICE",
+      "name": "安康圣母圣殿",
+      "start": 1631,
+      "end": 1687,
+      "phase1632": "1631开工，1632为早期施工；不得显示最终圆顶，具体进度待考。",
+      "during": "仍在建设中；各年工程细节须另查，不按线性比例编造。",
+      "after": "1687竣工，超出游戏1662截止年。",
+      "sources": [
+        "https://www.italia.it/en/veneto/venice/basilica-of-madonna-della-salute"
+      ]
+    },
+    {
+      "id": "BUILD-AMSTERDAM-LUTHER",
+      "port_id": "AMSTERDAM",
+      "name": "旧路德宗教堂",
+      "start": 1632,
+      "end": 1633,
+      "phase1632": "1632开工；准确月份未知，按年级别显示施工候选。",
+      "during": "施工中，具体形态待核。",
+      "after": "1633年建成；后代改建不得提前。",
+      "sources": [
+        "https://whc.unesco.org/en/urban-heritage-atlas/amsterdam/"
+      ]
+    }
+  ],
+  "implementation_summary": {
+    "research_records": 62,
+    "docked_panel_quests": 2,
+    "landmark_assets": 4,
+    "landmarks_placed_in_world": 4,
+    "new_research_records": 12,
+    "walkable_landmarks": 0
+  },
+  "history_research_summary": {
+    "catalog": 300,
+    "records": 92,
+    "new_initial_review": 6,
+    "new_detailed_final_review": 0,
+    "new_historical_story_candidates": 6,
+    "new_local_legends_verified": 1,
+    "new_landmark_candidates": 17,
+    "baseline_sha256": "77fdd03fadb76f5443f1f7cbed66164aeeebbcef9da375f6cde4591275b4c8f3",
+    "legacy_quality": "本轮仅6港初核；故事候选为历史叙事线索，未验证民间传说；地标为候选，不等于已完成建筑考据。",
+    "r052_substantive_expansions": [
+      "GOA",
+      "SURAT",
+      "COCHIN",
+      "MALACCA",
+      "MANILA",
+      "BATAVIA"
+    ],
+    "r052_claim": "六港完成多源历史扩展；地方传说仍有缺口，故不计为完全民俗详核。",
+    "r053_ports": [
+      "CHAOZHOU",
+      "DENGZHOU",
+      "PULICAT",
+      "NAGAPATTINAM",
+      "DAMAN",
+      "AXIM"
+    ],
+    "r053_claim": "六港初核；潮州韩愈祈江传说有明代文本线索，其余地方民俗不强行补齐。"
+  }
+}
