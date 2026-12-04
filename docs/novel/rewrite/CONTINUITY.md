@@ -63,3 +63,7 @@
 - 新第四章结尾：陈海生仍不能确认“陈二”指谁；眼下先完成福顺号修船和郭家船份安排。
 - 下一轮：旧第9+10章合并重构为候选新第五章，目标3,500—4,500非空白字符；承接初五船钱与未归船，推进海上规矩、福顺号修缮/试水/出海准备；不得重复第四章的查账场景。新剧情第16章继续暂停。
 - GitHub候选文件：RWA-RESTRUCTURE-01-ch01.txt、RWA-RESTRUCTURE-02-ch02.txt、RWA-RESTRUCTURE-03-ch03.txt、RWA-RESTRUCTURE-03-cumulative-ch01-03.txt、RWA-RESTRUCTURE-03-report.md、RWA-RESTRUCTURE-03-SHA256SUMS.txt、RWA-RESTRUCTURE-04-ch04.txt、RWA-RESTRUCTURE-04-cumulative-ch01-04.txt、RWA-RESTRUCTURE-04-report.md、RWA-RESTRUCTURE-04-mapping.md。
+
+
+## RWA-07 九章重构候选（2026-12-04）
+旧1—12合并为新1—6，旧13—15仅改编号为新7—9。逐章非空白字符：4422、4480、4437、4377、4279、3991、3869、4092、4389；累计38336。候选累计：RWA-RESTRUCTURE-07-cumulative-ch01-09.txt。原CUMULATIVE.txt保留不变。新9结尾为异常四次灯号；原第16—18章计划对应未来新10—12章。正式切换前仍需完整连续性复核、SHA256及Library离线备份。
