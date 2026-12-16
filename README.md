@@ -68,3 +68,7 @@ GitHub main备份源码、研究数据、测试和小说正文；大型完整DEM
 [十二章阅读入口](docs/novel/rewrite/reviews/EDIT-01/INDEX.md) · [累计 TXT](docs/novel/rewrite/reviews/EDIT-01/CUMULATIVE.txt) · [故事总纲（含拟定谜底）](docs/novel/rewrite/reviews/EDIT-01/大航海1632_故事总纲_审校版.md)
 
 基于 RWA-08 已有的第一至十二章独立审校，共 49,381 个非空白字符。旧十五章与各轮候选仍可追溯。审校稿待作者确认，本轮未续写。
+
+## 小说跳写选章 · 海上三折 · 2026-12-16
+
+[NOVEL-JUMP-R001](docs/novel/rewrite/specials/NOVEL-JUMP-R001/INDEX.md) 收入《第五条船》《满山塘的陈圆圆》《金陵开市》，共 13,451 个非空白字符。三处相逢为历史小说虚构。跨卷选章独立存放，EDIT-01 和原连载均保持原进度。
