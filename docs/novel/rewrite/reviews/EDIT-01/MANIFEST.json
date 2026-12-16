@@ -1,0 +1,239 @@
+{
+  "book": "大航海1632",
+  "volume": "闽海起风",
+  "edition": "EDIT-01",
+  "date": "2026-12-16",
+  "status": "独立审校候选，未覆盖原正典",
+  "repo": "zkyscraper/SailWorld1632",
+  "base_commit": "813510d06afcf80afc51062a76a3d74d5b2b252a",
+  "directory": "docs/novel/rewrite/reviews/EDIT-01/",
+  "source_files": [
+    {
+      "path": "docs/novel/rewrite/RWA-RESTRUCTURE-08-cumulative-ch01-09.txt",
+      "blob_sha": "d4e584c58f69e974b8be45e0bee3e639493e623c",
+      "bytes": 117843,
+      "sha256": "100a2b6814941af1974881e2c896091c3215e567423d948df2a1fa3d04617024"
+    },
+    {
+      "path": "docs/novel/rewrite/RWA-RESTRUCTURE-08-ch10.txt",
+      "blob_sha": "dc1d29c070abf3bcf74bdef948dc095fe27a6709",
+      "bytes": 13087,
+      "sha256": "e22e81185f8d27d0e54a18e68fc737424c32e50f9bea51ac4f431918c95fbae5"
+    },
+    {
+      "path": "docs/novel/rewrite/RWA-RESTRUCTURE-08-ch11.txt",
+      "blob_sha": "1d568e04f69f94e05cc10effe52f5c01d13141c2",
+      "bytes": 12281,
+      "sha256": "f9b27b3353f29779139295fe28b7d7e3b323e9a236131ff0b07f6aadbac0d5f6"
+    },
+    {
+      "path": "docs/novel/rewrite/RWA-RESTRUCTURE-08-ch12.txt",
+      "blob_sha": "220918978609ba964659798ffd68740b0cdfdd09",
+      "bytes": 13416,
+      "sha256": "5f5fafd9d5fe6cf92f2dfcbe798485446b418b4b5191b6d0f6dbb56d7927ecb5"
+    }
+  ],
+  "preserve": {
+    "path": "docs/novel/rewrite/CUMULATIVE.txt",
+    "blob_sha": "b598a600e7fc3bd9ea93463ba0b3723ab1928da7",
+    "bytes": 103212,
+    "sha256": "735f500df43202c7fc193294a3020ae0c42b304f96713af29f64eb2ef1623f6b"
+  },
+  "count_method": "UTF-8 按 Unicode 字符排除空白，含章题、标点、数字",
+  "source_total": 51000,
+  "edited_total": 49381,
+  "delta": -1619,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "第一章　死人欠的银子",
+      "file": "chapters/ch01.txt",
+      "rwa08": 4422,
+      "edited": 4254,
+      "delta": -168,
+      "passes": true
+    },
+    {
+      "number": 2,
+      "title": "第二章　认得这四个字的人",
+      "file": "chapters/ch02.txt",
+      "rwa08": 4480,
+      "edited": 4430,
+      "delta": -50,
+      "passes": true
+    },
+    {
+      "number": 3,
+      "title": "第三章　纸上的富贵",
+      "file": "chapters/ch03.txt",
+      "rwa08": 4437,
+      "edited": 4385,
+      "delta": -52,
+      "passes": true
+    },
+    {
+      "number": 4,
+      "title": "第四章　初五的船钱",
+      "file": "chapters/ch04.txt",
+      "rwa08": 4377,
+      "edited": 4113,
+      "delta": -264,
+      "passes": true
+    },
+    {
+      "number": 5,
+      "title": "第五章　海上的规矩",
+      "file": "chapters/ch05.txt",
+      "rwa08": 4279,
+      "edited": 4107,
+      "delta": -172,
+      "passes": true
+    },
+    {
+      "number": 6,
+      "title": "第六章　契上没有写的名字",
+      "file": "chapters/ch06.txt",
+      "rwa08": 3991,
+      "edited": 3917,
+      "delta": -74,
+      "passes": true
+    },
+    {
+      "number": 7,
+      "title": "第七章　一船两验",
+      "file": "chapters/ch07.txt",
+      "rwa08": 3869,
+      "edited": 3767,
+      "delta": -102,
+      "passes": true
+    },
+    {
+      "number": 8,
+      "title": "第八章　印信与潮水",
+      "file": "chapters/ch08.txt",
+      "rwa08": 4095,
+      "edited": 4154,
+      "delta": 59,
+      "passes": true
+    },
+    {
+      "number": 9,
+      "title": "第九章　海门外的回声",
+      "file": "chapters/ch09.txt",
+      "rwa08": 4389,
+      "edited": 3888,
+      "delta": -501,
+      "passes": true
+    },
+    {
+      "number": 10,
+      "title": "第十章　四灯之后",
+      "file": "chapters/ch10.txt",
+      "rwa08": 4280,
+      "edited": 4073,
+      "delta": -207,
+      "passes": true
+    },
+    {
+      "number": 11,
+      "title": "第十一章　谁在等船",
+      "file": "chapters/ch11.txt",
+      "rwa08": 3994,
+      "edited": 4057,
+      "delta": 63,
+      "passes": true
+    },
+    {
+      "number": 12,
+      "title": "第十二章　未归之名",
+      "file": "chapters/ch12.txt",
+      "rwa08": 4387,
+      "edited": 4236,
+      "delta": -151,
+      "passes": true
+    }
+  ],
+  "files": {
+    "CONTINUITY.md": {
+      "bytes": 9594,
+      "sha256": "53fe72f799d4864c11a21fddc37010e9e8c26e2a831104884a248c77cb50480f"
+    },
+    "CUMULATIVE.txt": {
+      "bytes": 151781,
+      "sha256": "ba9de3cfc0632e19fdf507bcfd0e262509ef4843af289e0445ea9e804296cf7d"
+    },
+    "INDEX.md": {
+      "bytes": 1166,
+      "sha256": "bf6229502f96df5d63949b5ba22b9023685705e41028ce1fec18ebc15be034dc"
+    },
+    "MAPPING.md": {
+      "bytes": 3234,
+      "sha256": "a299a46428ce5f8cbeee3b5b5403ff2a8f1483408aac4f43c1df84a563094951"
+    },
+    "chapters/ch01.txt": {
+      "bytes": 13070,
+      "sha256": "30b112a0fc654d676f884716a7d73c456f757be89c0260ffcc9d70fbc17d0ea7"
+    },
+    "chapters/ch02.txt": {
+      "bytes": 13622,
+      "sha256": "8f944b7c76ec03b74237e887572f0fe345b4b50035754e83bcf224dcc660cd9a"
+    },
+    "chapters/ch03.txt": {
+      "bytes": 13509,
+      "sha256": "8d4a35ce75f3e9046a8f9057421804c2ed45a5905fb89c921d1eac52f9063fa7"
+    },
+    "chapters/ch04.txt": {
+      "bytes": 12683,
+      "sha256": "0a333723d1e68b981f81e2a93fdd12c1dab87c6de923e2bcf4c8fee7a172429a"
+    },
+    "chapters/ch05.txt": {
+      "bytes": 12651,
+      "sha256": "26de7304629ba13f03be769d9955bc8605d3ab2e315c6eef9fddd2b686615df1"
+    },
+    "chapters/ch06.txt": {
+      "bytes": 12073,
+      "sha256": "1cdd4d44507119022131e141022ce534ca16471de76eabdbfb16d1c9a33eac7e"
+    },
+    "chapters/ch07.txt": {
+      "bytes": 11539,
+      "sha256": "fc693f4b1bdaf1651deedaa753c91b3ef352ae7c994f451dade9e48e5d145b39"
+    },
+    "chapters/ch08.txt": {
+      "bytes": 12728,
+      "sha256": "4909308b23fbe650e67794e6958ffd18baac18587c52ec5ffdb63be6cdceb26c"
+    },
+    "chapters/ch09.txt": {
+      "bytes": 11932,
+      "sha256": "16fe7f8332bcf31630ce859551999bb7798060c7c4583fbc66bcf9e2a04d159e"
+    },
+    "chapters/ch10.txt": {
+      "bytes": 12499,
+      "sha256": "15c04fc4374a74e253e18e3e8982cb5f62e8b630bb702f82ffa9cedb22281ac2"
+    },
+    "chapters/ch11.txt": {
+      "bytes": 12469,
+      "sha256": "29be65d03d8a68c5b199c4cf6db8bfabbf519dda33e1ee2252ef320463787c36"
+    },
+    "chapters/ch12.txt": {
+      "bytes": 12984,
+      "sha256": "91624fbb8f0d9bea815fa23b02a9a641afbde429396ec2d8e94cdb0f656f7285"
+    },
+    "大航海1632_十二章修订对照.html": {
+      "bytes": 304400,
+      "sha256": "25ada4b273f4847103239d72c3b8b3943d8e41340c0bc466a9ce992e8fbcc8d8"
+    },
+    "大航海1632_审稿与修订记录.md": {
+      "bytes": 9239,
+      "sha256": "9ce2574629a9eef335f70acb47d2bf0363a21c79f52776576b25a85bf0e0b713"
+    },
+    "大航海1632_故事总纲_审校版.md": {
+      "bytes": 15166,
+      "sha256": "5506bf5cac906948e807be872471262dcbc362265695d705082beefc6a454535"
+    },
+    "大航海1632_第一卷_第01至12章_审校版.epub": {
+      "bytes": 83846,
+      "sha256": "a065e2f12d67a0f661dde776b4bd63fa20acd528b85241b4b38750259b1d31f9"
+    }
+  },
+  "note": "清单不计自身与内外校验文件。SHA256SUMS.txt 含本清单。包外校验另列。"
+}

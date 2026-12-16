@@ -62,3 +62,9 @@ GitHub main备份源码、研究数据、测试和小说正文；大型完整DEM
 - 接续台账：`docs/novel/rewrite/CONTINUITY.md`；索引与校验：`INDEX.md`、`MANIFEST.json`、`SHA256SUMS-R005.txt`。
 - 下一轮：REWRITE-R006，第16—18章；每章约4,000字，每轮三章。旧NOVEL-R007继续单独封存，不得混入。
 - 本轮新稿待用户审阅，不视为用户定稿。
+
+## 小说审校稿 EDIT-01 · 2026-12-16
+
+[十二章阅读入口](docs/novel/rewrite/reviews/EDIT-01/INDEX.md) · [累计 TXT](docs/novel/rewrite/reviews/EDIT-01/CUMULATIVE.txt) · [故事总纲（含拟定谜底）](docs/novel/rewrite/reviews/EDIT-01/大航海1632_故事总纲_审校版.md)
+
+基于 RWA-08 已有的第一至十二章独立审校，共 49,381 个非空白字符。旧十五章与各轮候选仍可追溯。审校稿待作者确认，本轮未续写。
