@@ -92,3 +92,7 @@ GitHub main备份源码、研究数据、测试和小说正文；大型完整DEM
 ## 小说跳写选章 · 先到十年的信 · 2026-12-17
 
 [NOVEL-JUMP-R006](docs/novel/rewrite/specials/NOVEL-JUMP-R006/INDEX.md) 收入《请替我找牛顿爵士》《伽利略的船》《犹大追上了船》，共 13,368 个非空白字符。附审校十二章与六册跳写十八篇合读本。跨卷独立候选，原连载和审校稿不变。
+
+## 小说跳写选章 · 陛下，船要开了 · 2026-12-17
+
+[NOVEL-JUMP-R007](docs/novel/rewrite/specials/NOVEL-JUMP-R007/INDEX.md) 收入《王承恩的船钱》《天下只剩一条船》《把巴黎开回来》，共 13,419 个非空白字符。另附架空番外《我跟牛顿谈量子力学》4,399 字与[牛顿双篇](docs/novel/rewrite/specials/NOVEL-JUMP-R007/大航海1632_牛顿双篇.txt)。三篇收入审校十二章附跳写二十一篇合读本，番外单列。旧稿不变。

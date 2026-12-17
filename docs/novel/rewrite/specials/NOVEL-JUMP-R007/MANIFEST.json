@@ -1,0 +1,102 @@
+{
+  "title": "大航海1632 · 陛下，船要开了",
+  "version": "NOVEL-JUMP-R007",
+  "date": "2026-12-17",
+  "type": "跨卷独立候选",
+  "series_counter_increment": 0,
+  "base_commit": "294778a012819b8391fc0029d279d53eeeb6a06a",
+  "base_text": "docs/novel/rewrite/reviews/EDIT-01/CUMULATIVE.txt",
+  "base_sha256": "ba9de3cfc0632e19fdf507bcfd0e262509ef4843af289e0445ea9e804296cf7d",
+  "base_non_whitespace": 49381,
+  "additional_non_whitespace": 13419,
+  "counterfactual_non_whitespace": 4399,
+  "counterfactual_in_reading_total": false,
+  "newton_pair_first_story_sha256": "5bcab2a00826326d461c531521d2c921edf430bf6989c9374d079c1ecdca0c17",
+  "prior_special_non_whitespace": [
+    13451,
+    13349,
+    13212,
+    13296,
+    13268,
+    13368
+  ],
+  "prior_special_sha256": [
+    "5371fb9d379250408b4085db5dc19a5c56658002df6c9fd31a55996871c4d603",
+    "fe8446b4d867f9aef785aa6516325ca909845cadc9a2884b1b98fbe62cc27398",
+    "7e3842af6e0a7a1cf2c013bf56a9728a03b70c11d109ea5e568cd1c7aeb2dcf3",
+    "add971829a62f13410212dd377a0db1fb0e78b62cf29248c8a1fc57555a247d0",
+    "8e5d2334210139680d6cad1d8ea3dfb5b9108765ab0ec43ea4fd49ae4c1f2254",
+    "9046bae0a6e184d3692d24efa88dcfe008be867167c87bffa03466a1033d783d"
+  ],
+  "prior_combined_sha256": "c29e660590d0245e0d493a44456f3dea1b8047a9e2eafcec8296dd809a02adfb",
+  "reading_total_without_divider": 142744,
+  "encoding": "UTF-8 LF",
+  "folder": "docs/novel/rewrite/specials/NOVEL-JUMP-R007/",
+  "library": "/大航海1632/小说重构/NOVEL-JUMP-R007/",
+  "files": [
+    {
+      "path": "CONTINUITY.md",
+      "bytes": 5442,
+      "sha256": "3478c4d7a62a05ab1ec915a6a62e9863cba531e3e16f888cdfc1ca0d3f9b9873"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 2239,
+      "sha256": "716fb6cf4af7333a672bd1b67cb92194594afaeb4b22d19018039da08a9e239c"
+    },
+    {
+      "path": "chapters/J19_王承恩的船钱.txt",
+      "bytes": 13784,
+      "sha256": "ae768b661e87d8b6fa866a9259afd5778ece6d4a4c0c6c772b7db8513f3cfd00",
+      "non_whitespace": 4457,
+      "body_only_without_heading_or_date": 4440
+    },
+    {
+      "path": "chapters/J20_天下只剩一条船.txt",
+      "bytes": 13825,
+      "sha256": "ea7e2534cfe6ca226fdaa723140a2ddc0268dd9f9cd333cc1316da01134a08ff",
+      "non_whitespace": 4486,
+      "body_only_without_heading_or_date": 4468
+    },
+    {
+      "path": "chapters/J21_把巴黎开回来.txt",
+      "bytes": 13771,
+      "sha256": "2be94c1f93065ebe8b2f95df3f22bb8cc485ff0452f2fef47305279a816e0b25",
+      "non_whitespace": 4476,
+      "body_only_without_heading_or_date": 4459
+    },
+    {
+      "path": "史实与虚构.md",
+      "bytes": 5887,
+      "sha256": "f499709ecd656d6c1a2d515eadd34f62782969a3acb3ce8b122d94a2b73bd9bc"
+    },
+    {
+      "path": "合读本/大航海1632_审校十二章附跳写二十一篇.txt",
+      "bytes": 441213,
+      "sha256": "73c588db18c188a62a2ddf6152f37458c5a787f60f178e214fad7b4340c9b440"
+    },
+    {
+      "path": "大航海1632_牛顿双篇.txt",
+      "bytes": 27418,
+      "sha256": "4677f9ee69cb6b850f0e1f4230c09e8d050a15baa1656d23c76007e66f04695c"
+    },
+    {
+      "path": "大航海1632_陛下，船要开了.epub",
+      "bytes": 31783,
+      "sha256": "62aa35332ffed74231419859e1094c3a13b70293609185c418f1fcbaaaee5cd8"
+    },
+    {
+      "path": "大航海1632_陛下，船要开了.txt",
+      "bytes": 41384,
+      "sha256": "d3615a67c70c8d781e0035a22e2d9115c264724db0bcb2958d8de6fd3d0bca90",
+      "non_whitespace": 13419
+    },
+    {
+      "path": "番外/X01_我跟牛顿谈量子力学.txt",
+      "bytes": 13574,
+      "sha256": "0a9146888b708dd9cdc8b5c6f05dc14e66c85d1fabb19937c5feb60b727998f7",
+      "non_whitespace": 4399,
+      "body_only_without_heading_or_date": 4373
+    }
+  ]
+}
