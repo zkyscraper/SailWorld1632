@@ -1,0 +1,79 @@
+{
+  "title": "大航海1632 · 江海有信",
+  "version": "NOVEL-JUMP-R003",
+  "date": "2026-12-17",
+  "type": "跨卷独立候选",
+  "series_counter_increment": 0,
+  "base_commit": "8b8918b64dfee74340a325342ebc754e6cad9350",
+  "base_text": "docs/novel/rewrite/reviews/EDIT-01/CUMULATIVE.txt",
+  "base_sha256": "ba9de3cfc0632e19fdf507bcfd0e262509ef4843af289e0445ea9e804296cf7d",
+  "base_non_whitespace": 49381,
+  "additional_non_whitespace": 13212,
+  "prior_special_non_whitespace": [
+    13451,
+    13349
+  ],
+  "prior_special_sha256": [
+    "5371fb9d379250408b4085db5dc19a5c56658002df6c9fd31a55996871c4d603",
+    "fe8446b4d867f9aef785aa6516325ca909845cadc9a2884b1b98fbe62cc27398"
+  ],
+  "prior_combined_sha256": "ccc3881fd94290d9974baa3dc29a216c3f27af4088686f8ae64feee196841299",
+  "reading_total_without_divider": 89393,
+  "encoding": "UTF-8 LF",
+  "folder": "docs/novel/rewrite/specials/NOVEL-JUMP-R003/",
+  "library": "/大航海1632/小说重构/NOVEL-JUMP-R003/",
+  "files": [
+    {
+      "path": "CONTINUITY.md",
+      "bytes": 4904,
+      "sha256": "14121571bfd294338cc87210f08ca416c4a21a77ed0a7d82cede3499d15caefa"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 2105,
+      "sha256": "cf9a486a03d1ec574b69f930bf58ff2be2a23817a3b039306bda371c02bbc551"
+    },
+    {
+      "path": "chapters/J07_借我一面墙.txt",
+      "bytes": 13450,
+      "sha256": "2c61670c99ff809ae5b82407f3ec98e5b454324aaefd82eb407e6811604c1ff5",
+      "non_whitespace": 4369,
+      "body_only_without_heading_or_date": 4354
+    },
+    {
+      "path": "chapters/J08_今日听谁的.txt",
+      "bytes": 13504,
+      "sha256": "578027ddbe23ec1f3939a84455c35a407e95af8cd1ed7b4c0162df8eae143711",
+      "non_whitespace": 4387,
+      "body_only_without_heading_or_date": 4371
+    },
+    {
+      "path": "chapters/J09_请阁部下船.txt",
+      "bytes": 13783,
+      "sha256": "27459979ca2dda4a00f045693704632e9ce010e7e9e9b7c9cdbe03c720aaf11d",
+      "non_whitespace": 4456,
+      "body_only_without_heading_or_date": 4444
+    },
+    {
+      "path": "史实与虚构.md",
+      "bytes": 5288,
+      "sha256": "f41e2c6213fe2f5f53b4cc197c8bfb1cbf98302cd944ce0780acf43f513f05e9"
+    },
+    {
+      "path": "合读本/大航海1632_审校十二章附跳写九篇.txt",
+      "bytes": 275730,
+      "sha256": "10b1a2f8cf9bb7f799c133dd76f61e56d29e922ccf4239d6e477b1efbc9aa8b0"
+    },
+    {
+      "path": "大航海1632_江海有信.epub",
+      "bytes": 24129,
+      "sha256": "86dc4f4b6d0a62e121f3edc813ed82928f67d3ff78fb76598c5cfdfdd8186406"
+    },
+    {
+      "path": "大航海1632_江海有信.txt",
+      "bytes": 40741,
+      "sha256": "7e3842af6e0a7a1cf2c013bf56a9728a03b70c11d109ea5e568cd1c7aeb2dcf3",
+      "non_whitespace": 13212
+    }
+  ]
+}
