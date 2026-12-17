@@ -1,0 +1,83 @@
+{
+  "title": "大航海1632 · 追到天边",
+  "version": "NOVEL-JUMP-R005",
+  "date": "2026-12-17",
+  "type": "跨卷独立候选",
+  "series_counter_increment": 0,
+  "base_commit": "792166313a06499401b3f2a22ab0ddda2b818747",
+  "base_text": "docs/novel/rewrite/reviews/EDIT-01/CUMULATIVE.txt",
+  "base_sha256": "ba9de3cfc0632e19fdf507bcfd0e262509ef4843af289e0445ea9e804296cf7d",
+  "base_non_whitespace": 49381,
+  "additional_non_whitespace": 13268,
+  "prior_special_non_whitespace": [
+    13451,
+    13349,
+    13212,
+    13296
+  ],
+  "prior_special_sha256": [
+    "5371fb9d379250408b4085db5dc19a5c56658002df6c9fd31a55996871c4d603",
+    "fe8446b4d867f9aef785aa6516325ca909845cadc9a2884b1b98fbe62cc27398",
+    "7e3842af6e0a7a1cf2c013bf56a9728a03b70c11d109ea5e568cd1c7aeb2dcf3",
+    "add971829a62f13410212dd377a0db1fb0e78b62cf29248c8a1fc57555a247d0"
+  ],
+  "prior_combined_sha256": "5bffad3d2bc2bfd45f28dd19dbc67fb52a91e19cacf335ca3262201112775ea8",
+  "reading_total_without_divider": 115957,
+  "encoding": "UTF-8 LF",
+  "folder": "docs/novel/rewrite/specials/NOVEL-JUMP-R005/",
+  "library": "/大航海1632/小说重构/NOVEL-JUMP-R005/",
+  "files": [
+    {
+      "path": "CONTINUITY.md",
+      "bytes": 4517,
+      "sha256": "e387647f91d588c8f8f938d80ab09f2f4800fece11eee977d9953d76c42b76a7"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 2072,
+      "sha256": "2dc8dfce67c3d19eb45a2e829773fad24614c68163cf54b976f7255a966b0716"
+    },
+    {
+      "path": "chapters/J13_第二个阿姆斯特丹.txt",
+      "bytes": 13732,
+      "sha256": "75f6b980e9449e02afbd3f782b6596d5149c68489df761fd8069e4ace7f51afd",
+      "non_whitespace": 4471,
+      "body_only_without_heading_or_date": 4452
+    },
+    {
+      "path": "chapters/J14_好望角的回信.txt",
+      "bytes": 13298,
+      "sha256": "09fd25e21ce8bf5e1735bf66fad148b3462f5f2d27ec1f610341a68a599f1e8d",
+      "non_whitespace": 4322,
+      "body_only_without_heading_or_date": 4305
+    },
+    {
+      "path": "chapters/J15_追雨.txt",
+      "bytes": 13787,
+      "sha256": "5848eea96d435a4ce58ab3115c8bbe4c8f87249f76aca730af23aafaecbbd86d",
+      "non_whitespace": 4475,
+      "body_only_without_heading_or_date": 4464
+    },
+    {
+      "path": "史实与虚构.md",
+      "bytes": 4977,
+      "sha256": "56ee4591f449dcd7501516846641e3b07eb20eb6af5e033b1cadf590895c451c"
+    },
+    {
+      "path": "合读本/大航海1632_审校十二章附跳写十五篇.txt",
+      "bytes": 358059,
+      "sha256": "72c9ae96aa00d2ad407da932f7624b0605ebafe75adc4d80475cffa776177df2"
+    },
+    {
+      "path": "大航海1632_追到天边.epub",
+      "bytes": 24222,
+      "sha256": "c1dd5b3a30382691003873a7ca458cf3c1d9f77f241f7e630d301c0e820556af"
+    },
+    {
+      "path": "大航海1632_追到天边.txt",
+      "bytes": 40821,
+      "sha256": "8e5d2334210139680d6cad1d8ea3dfb5b9108765ab0ec43ea4fd49ae4c1f2254",
+      "non_whitespace": 13268
+    }
+  ]
+}
