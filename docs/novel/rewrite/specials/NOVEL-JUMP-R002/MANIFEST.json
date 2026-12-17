@@ -1,0 +1,73 @@
+{
+  "title": "大航海1632 · 万里同舟",
+  "version": "NOVEL-JUMP-R002",
+  "date": "2026-12-17",
+  "type": "跨卷独立候选",
+  "series_counter_increment": 0,
+  "base_commit": "cb7e20e07629d6c8b90e8ea8f3cbd9e8e67cbbb8",
+  "base_text": "docs/novel/rewrite/reviews/EDIT-01/CUMULATIVE.txt",
+  "base_sha256": "ba9de3cfc0632e19fdf507bcfd0e262509ef4843af289e0445ea9e804296cf7d",
+  "base_non_whitespace": 49381,
+  "additional_non_whitespace": 13349,
+  "prior_special_non_whitespace": 13451,
+  "prior_special_sha256": "5371fb9d379250408b4085db5dc19a5c56658002df6c9fd31a55996871c4d603",
+  "prior_combined_sha256": "d6fcb5f605e1f4b958b5253c1f5bd7360f3317bbcf3fd3da26ff53b009f91788",
+  "reading_total_without_divider": 76181,
+  "encoding": "UTF-8 LF",
+  "folder": "docs/novel/rewrite/specials/NOVEL-JUMP-R002/",
+  "library": "/大航海1632/小说重构/NOVEL-JUMP-R002/",
+  "files": [
+    {
+      "path": "CONTINUITY.md",
+      "bytes": 5763,
+      "sha256": "4202b478e8741aefa480b1dbe57614b165ead02aed22614f65b7b4a97508e8d6"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 2091,
+      "sha256": "0b5a1db5696c51033848fdb97202161597d6a3f6c58950bc87b3f6f0809738aa"
+    },
+    {
+      "path": "chapters/J04_请威尼斯干杯.txt",
+      "bytes": 13650,
+      "sha256": "a8e91aeea96147b060436fec363e1fa176ede6f6d3dcdc4c4049df1aa8425928",
+      "non_whitespace": 4446,
+      "body_only_without_heading_or_date": 4426
+    },
+    {
+      "path": "chapters/J05_比到家.txt",
+      "bytes": 13704,
+      "sha256": "baa03d00454c1293b6bf8db117cf11b46b931f6f9ddffb3d2fd7963ccd2e2426",
+      "non_whitespace": 4458,
+      "body_only_without_heading_or_date": 4440
+    },
+    {
+      "path": "chapters/J06_画里多了三个人.txt",
+      "bytes": 13678,
+      "sha256": "775ea3692fc0cd9fffe6feaae4bc494366c24f14d052c9d3c21a3362cb529465",
+      "non_whitespace": 4445,
+      "body_only_without_heading_or_date": 4426
+    },
+    {
+      "path": "史实与虚构.md",
+      "bytes": 5462,
+      "sha256": "f6b82c84fb16e309ae0539051905066ed808401008b3de60b18326f079cb70d3"
+    },
+    {
+      "path": "合读本/大航海1632_审校十二章附跳写六篇.txt",
+      "bytes": 234751,
+      "sha256": "ccc3881fd94290d9974baa3dc29a216c3f27af4088686f8ae64feee196841299"
+    },
+    {
+      "path": "大航海1632_万里同舟.epub",
+      "bytes": 24482,
+      "sha256": "454743e148f2983bd363e2b33a0f94cb25179178e942425800a69ce3eea0d74b"
+    },
+    {
+      "path": "大航海1632_万里同舟.txt",
+      "bytes": 41036,
+      "sha256": "fe8446b4d867f9aef785aa6516325ca909845cadc9a2884b1b98fbe62cc27398",
+      "non_whitespace": 13349
+    }
+  ]
+}
