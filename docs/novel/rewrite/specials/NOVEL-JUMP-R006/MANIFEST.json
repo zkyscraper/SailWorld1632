@@ -1,0 +1,85 @@
+{
+  "title": "大航海1632 · 先到十年的信",
+  "version": "NOVEL-JUMP-R006",
+  "date": "2026-12-17",
+  "type": "跨卷独立候选",
+  "series_counter_increment": 0,
+  "base_commit": "1781f231ad3d7576756f8b2bb068c78325c100f1",
+  "base_text": "docs/novel/rewrite/reviews/EDIT-01/CUMULATIVE.txt",
+  "base_sha256": "ba9de3cfc0632e19fdf507bcfd0e262509ef4843af289e0445ea9e804296cf7d",
+  "base_non_whitespace": 49381,
+  "additional_non_whitespace": 13368,
+  "prior_special_non_whitespace": [
+    13451,
+    13349,
+    13212,
+    13296,
+    13268
+  ],
+  "prior_special_sha256": [
+    "5371fb9d379250408b4085db5dc19a5c56658002df6c9fd31a55996871c4d603",
+    "fe8446b4d867f9aef785aa6516325ca909845cadc9a2884b1b98fbe62cc27398",
+    "7e3842af6e0a7a1cf2c013bf56a9728a03b70c11d109ea5e568cd1c7aeb2dcf3",
+    "add971829a62f13410212dd377a0db1fb0e78b62cf29248c8a1fc57555a247d0",
+    "8e5d2334210139680d6cad1d8ea3dfb5b9108765ab0ec43ea4fd49ae4c1f2254"
+  ],
+  "prior_combined_sha256": "72c9ae96aa00d2ad407da932f7624b0605ebafe75adc4d80475cffa776177df2",
+  "reading_total_without_divider": 129325,
+  "encoding": "UTF-8 LF",
+  "folder": "docs/novel/rewrite/specials/NOVEL-JUMP-R006/",
+  "library": "/大航海1632/小说重构/NOVEL-JUMP-R006/",
+  "files": [
+    {
+      "path": "CONTINUITY.md",
+      "bytes": 3524,
+      "sha256": "4b6b7d39de928cf669d67685927a51377990a52186c203f6dc350bfabbdb4bd7"
+    },
+    {
+      "path": "INDEX.md",
+      "bytes": 1834,
+      "sha256": "04cf9f066f132b645b215c74826388d79ec81abb06a6816fa9ace14234f9db5d"
+    },
+    {
+      "path": "chapters/J16_请替我找牛顿爵士.txt",
+      "bytes": 13688,
+      "sha256": "5bcab2a00826326d461c531521d2c921edf430bf6989c9374d079c1ecdca0c17",
+      "non_whitespace": 4467,
+      "body_only_without_heading_or_date": 4448
+    },
+    {
+      "path": "chapters/J17_伽利略的船.txt",
+      "bytes": 13701,
+      "sha256": "d78acd023798f6c57bf2afa8f238fa29ab191d85eae859e1b032188e01b87e78",
+      "non_whitespace": 4446,
+      "body_only_without_heading_or_date": 4423
+    },
+    {
+      "path": "chapters/J18_犹大追上了船.txt",
+      "bytes": 13704,
+      "sha256": "30a3095b41b655e2147ad7b1fb13b8f831169c659ad85073836fdac4268dc152",
+      "non_whitespace": 4455,
+      "body_only_without_heading_or_date": 4439
+    },
+    {
+      "path": "史实与虚构.md",
+      "bytes": 4884,
+      "sha256": "d1a23f2ae6658a30ef38a12813aaa88d8f564fb181fe6740d46479e8ef07be32"
+    },
+    {
+      "path": "合读本/大航海1632_审校十二章附跳写十八篇.txt",
+      "bytes": 399492,
+      "sha256": "c29e660590d0245e0d493a44456f3dea1b8047a9e2eafcec8296dd809a02adfb"
+    },
+    {
+      "path": "大航海1632_先到十年的信.epub",
+      "bytes": 24474,
+      "sha256": "92634ab3fed7522648522b4ccd33a548ce24233467012bcb772c79a7402ad2eb"
+    },
+    {
+      "path": "大航海1632_先到十年的信.txt",
+      "bytes": 41097,
+      "sha256": "9046bae0a6e184d3692d24efa88dcfe008be867167c87bffa03466a1033d783d",
+      "non_whitespace": 13368
+    }
+  ]
+}
